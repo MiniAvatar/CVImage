@@ -20,7 +20,7 @@ class Pages(build.Output):
         super().__init__(out,False,reserve=reserve)
         self.entries={}
         self.checked=set()
-        settings=SimpleNamespace(compact=True,plan=False,verify=True,hardlinks=True,media=self.media_root,max_files=19300)
+        settings=SimpleNamespace(compact=True,plan=False,verify=True,hardlinks=True,media=self.media_root,max_files=build.PAGE_BUDGET)
         self.manifest=build.assemble(self,settings)
         if self.manifest['counts']!=reference['counts']:raise ValueError('counts')
         save(release.receipt(site),self.manifest)

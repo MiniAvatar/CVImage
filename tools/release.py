@@ -153,14 +153,16 @@ def check(site,match=False,out=False,mapped=None):
             require({str(row[1]):papers[row[1]]for row in data['items']}==data['papers'],'filter papers '+path)
             return data['items']
         seen=set()
-        for year,venues,path in index['groups']:
+        owners={}
+        for i,(year,venues,path) in enumerate(index['groups']):
             for row in fragment(path):
                 entry=papers[row[1]]
                 require(entry[2]in venues and entry[3]==year and items[row[0]]==row and row[0]not in seen,'filter scope '+path)
+                owners[row[1]]=i
                 seen.add(row[0])
         require(seen=={r[0]for r in views['gallery']},'filter rows')
         models=index.get('models',{})
-        if models:
+        if models or cfg.get('routes'):
             import unicodedata
             def fields(values):
                 return '|'.join(re.sub(r'[\W_]','',unicodedata.normalize('NFKC',str(v)).lower()) for v in values)
@@ -172,6 +174,28 @@ def check(site,match=False,out=False,mapped=None):
                 require(re.fullmatch('[a-z]+[0-9][a-z0-9]*',word),'model '+word)
                 expected=[r for i,r in enumerate(views['gallery'])if word in row_text[i] or word in paper_text[r[1]] or i in hits]
                 require(fragment(path)==expected,'search coverage '+word)
+        if cfg.get('routes'):
+            require(cfg['shards']==db['views'],'list shards')
+            routes={}
+            prefixes=collections.defaultdict(list)
+            for i,path in enumerate(cfg['routes']):
+                for word,groups in part(path).items():
+                    h=0
+                    for c in word:h=(h*31+ord(c))&0xffffffff
+                    require(h%len(cfg['routes'])==i and re.fullmatch('[a-z0-9]{5,36}',word),'route key '+word)
+                    require(groups and groups==sorted(set(groups)) and min(groups)>=0 and max(groups)<len(index['groups']),'route groups '+word)
+                    routes[word]=groups
+                    prefixes[word[:5]].append(word)
+            def check_field(value,group):
+                for i in range(len(value)-4):
+                    for word in prefixes.get(value[i:i+5],()):
+                        if value.startswith(word,i):require(group in routes[word],'missing title or figure '+word)
+            for p,group in owners.items():check_field(paper_text[p],group)
+            for r,text in zip(views['gallery'],row_text):check_field(text,owners[r[1]])
+            for path in db['terms']:
+                for word,ids in part(path).items():
+                    if word in routes:
+                        require(all(owners[views['gallery'][j][1]] in routes[word]for j in ids),'missing caption '+word)
         for name in ('posters','slides'):
             require(fragment(cfg['materials'][name])==views[name],'filter '+name)
     for term in db['terms']:

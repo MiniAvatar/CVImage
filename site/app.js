@@ -89,6 +89,11 @@ async function scopedRows(paths,token){
  }
  return rows
 }
+function bucketPath(files,word){
+ let h=0
+ for(const c of word)h=(Math.imul(h,31)+c.charCodeAt(0))>>>0
+ return files[h%files.length]
+}
 async function listOf(s,token){
  const name=s.v
  if(name==='picks')return cfg.home.map(x=>x[0])
@@ -101,6 +106,22 @@ async function listOf(s,token){
    if(Object.hasOwn(scopeIndex.models||{},parts[0])){
     const rows=await scopedRows([scopeIndex.models[parts[0]]],token)
     return key==='methods'?rows.filter(r=>r[3]==='方法主图'):rows
+   }
+  }
+  const word=parts[0]
+  if(cfg.routes?.length&&!s.venue&&!s.year&&parts.length===1&&/^[a-z0-9]{5,36}$/.test(word)&&!synonyms.some(g=>g.some(v=>norm(v)===word))){
+   try{
+    const [scope,hints]=await Promise.all([load(cfg.filters),load(bucketPath(cfg.routes,word))])
+    if(token!==serial)return []
+    scopeIndex??=scope
+    if(Object.hasOwn(hints,word)){
+     const paths=hints[word].map(i=>scope.groups[i][2])
+     const [rows]=await Promise.all([scopedRows(paths,token),load(bucketPath(scope.terms,word))])
+     rows.sort((a,b)=>a[9]-b[9])
+     return key==='methods'?rows.filter(r=>r[3]==='方法主图'):rows
+    }
+   }catch{
+    if(token!==serial)return []
    }
   }
  }
@@ -118,8 +139,9 @@ async function listOf(s,token){
  }
  if(!lists.has(key)){
   const read=async()=>{
-   const db=await index()
-   const rows=(await pool(db.views[key],load)).flat()
+   const paths=cfg.shards?.[key]||(await index()).views[key]
+   const [,parts]=await Promise.all([index(),pool(paths,load)])
+   const rows=parts.flat()
    rows.forEach(r=>usedRows.set(r[0],r))
    return rows
   }
@@ -411,9 +433,7 @@ async function search(rows,s,token){
   const files=(database||scopeIndex).terms
   await pool(keys,async word=>{
    if(token!==serial)return
-   let h=0
-   for(const c of word)h=(Math.imul(h,31)+c.charCodeAt(0))>>>0
-   const list=await load(files[h%files.length])
+   const list=await load(bucketPath(files,word))
    if(Object.hasOwn(list,word))captions.set(word,new Set(list[word]))
   })
  }

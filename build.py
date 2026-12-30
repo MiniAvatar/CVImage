@@ -11,6 +11,8 @@ WORDS=re.compile('[a-z0-9]{2,}')
 COMPOUND=re.compile(r'\b[a-z0-9]{1,20}(?:[-‐‑–_/][a-z0-9]{1,12}){1,4}\b')
 MODEL_VERSION=re.compile(r'\b(sam|dino|resnet|yolo|qwen|gpt|llava|llama|vgg|convnext|sd|swin|clip|gemini|flux|imagen|gemma|stable diffusion)[\s_\-‐‑–]*(v?\d{1,3}(?:\.\d{1,2})?[a-z]?)\b')
 MODEL_LIMIT=64
+SEARCH_BUCKETS=32
+PAGE_BUDGET=19300+SEARCH_BUCKETS
 
 def caption_terms(text):
     text=unicodedata.normalize('NFKC',text).lower()
@@ -131,6 +133,32 @@ def split_scopes(papers):
             count+=n
         if bucket:yield bucket
 
+def search_routes(out,meta,gallery,groups,tokens):
+    bits={}
+    words=set(tokens)
+    def add(values,flag):
+        for run in re.findall('[a-z0-9]{5,}',fields(values)):
+            for i in range(len(run)-4):
+                part=run[i:i+5]
+                bits[part]=bits.get(part,0)|flag
+    for i,p in enumerate(meta):
+        if not p[8]:continue
+        add([p[1],p[2],p[3],*p[4],*p[5],p[6]],1<<groups[i])
+        words.update(caption_terms(' | '.join([p[1],*p[5]])))
+    for r in gallery:
+        add([r[3],r[4],*r[8],'Fig. '+str(r[2]),r[0]],1<<groups[r[1]])
+    routes=[{} for _ in range(SEARCH_BUCKETS)]
+    for word in sorted(words):
+        if not re.fullmatch('[a-z0-9]{5,36}',word):continue
+        flags=bits.get(word[:5],0)
+        for i in range(1,len(word)-4):
+            flags&=bits.get(word[i:i+5],0)
+        for j in tokens.get(word,()):
+            flags|=1<<groups[gallery[j][1]]
+        if 1<=flags.bit_count()<=7:
+            routes[bucket(word,len(routes))][word]=[k for k in range(flags.bit_length())if flags>>k&1]
+    return [out.data('route'+str(i),d)for i,d in enumerate(routes)]
+
 def filter_sections(out,papers,meta,views,terms,tokens):
     by_paper=collections.defaultdict(list)
     for row in views['gallery']:by_paper[row[1]].append(row)
@@ -138,14 +166,17 @@ def filter_sections(out,papers,meta,views,terms,tokens):
     def fragment(name,rows):
         info={r[1]:meta[r[1]] for r in rows}
         return out.data(name,dict(papers=info,items=rows))
+    groups={}
     for i,indices in enumerate(split_scopes(papers)):
+        for j in indices:groups[j]=i
         rows=[r for index in indices for r in by_paper[index]]
         venues=sorted({meta[j][2]for j in indices})
         year=meta[indices[0]][3]
         chunks.append([year,venues,fragment('scope'+str(i),rows)])
     assets={name:fragment('filter'+name,views[name]) for name in ('posters','slides')}
     models={word:fragment('model'+str(i),rows)for i,(word,rows) in enumerate(version_views(meta,views['gallery'],tokens))}
-    return dict(filters=out.data('scopeIndex',dict(groups=chunks,terms=terms,models=models)),materials=assets)
+    routes=search_routes(out,meta,views['gallery'],groups,tokens)
+    return dict(routes=routes,filters=out.data('scopeIndex',dict(groups=chunks,terms=terms,models=models)),materials=assets)
 
 def compact_plan(papers,todo,keep,lengths,ceiling):
     keep.update(front_covers(papers))
@@ -167,7 +198,7 @@ def compact_plan(papers,todo,keep,lengths,ceiling):
     counts=[len(todo['full']),sum(f['category']=='方法主图' for p in papers for f in p['figures'])]
     counts.extend(sum(a['type']==kind for p in papers for a in p['assets']) for kind in ('poster','slides'))
     overhead=17+math.ceil(len(papers)/24)+term_count(counts[0])+sum(math.ceil(n/3200)+math.ceil(max(n-48,0)/144) for n in counts)
-    overhead+=3+MODEL_LIMIT+sum(1 for _ in split_scopes(sorted(papers,key=lambda p:p['id'])))
+    overhead+=3+MODEL_LIMIT+SEARCH_BUCKETS+sum(1 for _ in split_scopes(sorted(papers,key=lambda p:p['id'])))
     ranked.sort(reverse=True)
     def estimate(count):
         direct=keep.union(code for _,code in ranked[:count])
@@ -477,7 +508,7 @@ def generate(out,lib):
                 name=out.data('lead'+str(start//3),assets)
                 for code in assets:bundles[code]=name
     sections=filter_sections(out,papers,meta,views,text,toks)
-    return dict(counts=summary,home=picks,leads=bundles,index=db,first=first,directory=out.data('directory',directory),facets={k:sorted(v,reverse=k=='year') for k,v in facets.items()},**sections)
+    return dict(counts=summary,home=picks,leads=bundles,index=db,shards=chunks,first=first,directory=out.data('directory',directory),facets={k:sorted(v,reverse=k=='year') for k,v in facets.items()},**sections)
 
 def build(args):
     dest=ROOT/args.out
@@ -550,7 +581,7 @@ if __name__=='__main__':
     parser.add_argument('--verify',action='store_true')
     parser.add_argument('--hardlinks',action='store_true')
     parser.add_argument('--compact',action='store_true')
-    parser.add_argument('--max-files',type=int,default=19300)
+    parser.add_argument('--max-files',type=int,default=PAGE_BUDGET)
     parser.add_argument('--write-limit-mib',type=int,default=0)
     parser.add_argument('--reserve-gib',type=float,default=0)
     parser.add_argument('--plan',action='store_true')

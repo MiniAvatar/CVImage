@@ -5,7 +5,7 @@ import build
 import release
 
 class Layout(build.Output):
-    def __init__(self,source,max_files=19300):
+    def __init__(self,source,max_files=build.PAGE_BUDGET):
         super().__init__(None,False)
         self.entries={}
         self.media_root=source.resolve()
