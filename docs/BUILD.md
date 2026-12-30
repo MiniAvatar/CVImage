@@ -124,7 +124,18 @@ python tools/traffic.py --site publish/pages
 
 ## 对外发布
 
-仅将验收通过的 `pages/` 目录作为网站根目录。保留 `_headers` 和 `404.html`。每次访问重新验证入口 HTML，带版本的索引、WebP 和图包缓存一年。切版后老标签页若无法读取旧版分片，刷新网页即可加载当前版本。发布前核对[免费方案限制](https://developers.cloudflare.com/pages/platform/limits/)、目标仓库、域名、材料的使用条件和旧版回退点。无需服务端函数、数据库或对象存储。新版本上线后保留前一个已验证的部署，以便切回。
+验收 `publish/pages/` 后，可以直接发布它，也可以使用下方的首屏优化版。保留 `_headers` 和 `404.html`。每次访问重新验证入口 HTML，带版本的索引、WebP 和图包缓存一年。切版后老标签页若无法读取旧版分片，刷新网页即可加载当前版本。发布前核对[免费方案限制](https://developers.cloudflare.com/pages/platform/limits/)、目标仓库、域名、材料的使用条件和旧版回退点。无需服务端函数、数据库或对象存储。新版本上线后保留前一个已验证的部署，以便切回。
+
+## 手机首屏
+
+先核验 `publish/pages/`，再运行以下命令。首页会带上交互脚本和前三张精选图，宽屏需要的其他缩略图并行加载。
+
+```sh
+python tools/pages_entry.py publish/pages publish/deploy
+python preview.py --site publish/deploy --port 18943
+```
+
+预览后只发布 `publish/deploy/`。在同一磁盘上使用新目录，原版和部署版通过硬链接共用静态资源。只有 `index.html` 和 `_headers` 独立生成，请一起发布并保留脚本哈希。离线包仍使用原版。
 
 ## English
 
@@ -139,3 +150,5 @@ Match `counts` and `catalog_sha256` in both manifests. Each edition uses the fir
 Use the build commands above with a fresh output directory. The compact build prioritizes standalone WebP covers and bundles the remaining images. The client accepts byte ranges and complete file responses. Verify the catalog, references, frame order, image slices and checksums before deployment.
 
 Publish only the verified site root with `_headers` and `404.html`. Keep the previous deployment available. To switch the local preview, run `python tools/release.py restore versions/VERSION`. This saves the current preview first and leaves the working catalog and source evidence intact.
+
+For a faster mobile start, run `python tools/pages_entry.py publish/pages publish/deploy` after verification. Preview the new directory and deploy `publish/deploy/` with its updated HTML and CSP headers together. Use a fresh directory on the same volume. Both copies share unchanged files through hard links.

@@ -132,8 +132,10 @@ class Handler(BaseHTTPRequestHandler):
         permit=''
         if path=='index.html':
             policy=layout.entries.get('_headers',b'') if layout else (site/'_headers').read_bytes()
-            match=re.search(rb"script-src 'self' ('sha256-[a-zA-Z0-9+/]{43}=')",policy)
-            if match:permit+=' '+match[1].decode()
+            match=re.search(rb"script-src 'self'([^;\r\n]*)",policy)
+            if match:
+                for token in re.findall(rb"'sha256-[a-zA-Z0-9+/]{43}='",match[1]):
+                    permit+=' '+token.decode('ascii')
         if probe:
             script=(root/'tools/probe.js').read_bytes().replace(b'\r\n',b'\n')
             permit+=" 'sha256-"+base64.b64encode(hashlib.sha256(script).digest()).decode()+"'"
