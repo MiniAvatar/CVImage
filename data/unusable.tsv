@@ -1,0 +1,33 @@
+c135f7ecfc45b-4	5f2de6630982bb58	整张只有 Cityscapes Fog 句尾及从 critical finding 开头的正文，完全没有超参数敏感性图，图注更像正文中的图号引用。
+c0797bf740303-2	79ff8fbea79abe5b	右下及中下的 Cross-View Geo-Localization、Cross-View Image Synthesis 和 Target View 只剩上半截。
+c26db547d18ee-1	c5b78a242ab58b51	ARP 两组柱形在约 90 的刻度处同时消失，底线和所有横轴分组均缺失。
+c3c85b24dfed7-1	42720a47284eabba	底边 10 m 之后多个空间分辨率刻度只剩上半截，右下另一条轴的倾斜文字也有截断。
+c4514ca838266-1	82f3e496a244d860	最后一排六组 Negative 文字下半截缺失，上两排对应文字完整。
+c691ae248b07b-2	0860b891f96f5435	Blend 方块右侧连线直出边界，灰色分支的 Blend 被切成 Blen，输出部分缺失。图注也停在 I−。
+c5dbf2868b40f-2	53431bce816fde34	左端 Framework Overview 及首个噪声输入只剩后半，最右 Generated Noisy Image 的图和字被截。
+cd409aaaa1c0c-3	cb2dd33be871bd04	体素立方体、上方公式和下方 Latent voxel f… 在同一右边界截断。
+ca60e69e3257d-2	2e1b43e8e423a9c0	右下角图例 Block required during tra… 中途断开，蓝色模块也在右边缘消失。
+ca10bed9746ea-2	9846e80bd9bdcde5	顶部 Eq. 9 椭圆右侧和下部 SAFB 输出箭头、虚线框均在右边界断开。
+c9a2716431c12-3	e1af516254a789c1	两行任务向量在加号处截断，上面的 Task 仍有后续省略号，底部说明以冒号结束。
+cb0ad0f6dac81-1	9554eb7e22b6c7e3	Fusion 最右柱组及斜排标签被切断，仅见一个面板，无法表示图注所说的 27 个设置。
+c198ae94c0c7c-1	49d8ef6ff7416327	左边输入提示句首不见，右边 Policy violat…、I can't answ… 和后续输出被切。
+c064ad781aba4-1	d14bc87c5ad95f0f	图注的 (b) Scene understanding 只剩开头，最右雷达图仅剩左缘。
+cc679894b3d7e-1	708a329c7e68f5dd	右侧第二个计算框在 x_t = 处截断，底部 (a) 的文字也在半个词处终止。
+c5f634f8f184e-2	3ed48c61d7417318	顶部 Pre-event Image、Semantic Mask、Instance Layout、Coordinate Text、Map 等首行标签均被削去上半部分。
+c079df560face-1	2bef31a9e0bc42f5	右上多色图例 OpenVLA、UniVLA、DeFT、Pi0、VITA 的文字及色块上缘被削。
+cb43572ab77b7-1	ce4d3120b5e5cb8d	第一行两组图片和竖虚线均直抵顶边，缺少下两行具有的任务名和虚线框上边，涉及组合生成和风格化。
+c57092ad8d2e4-1	a721fd30a1eafe16	顶部两侧人物图标和对话气泡的上部均被切掉。
+ca76fd8f8c93f-1	81e4c7b42dae4503	图注逐一列 (a) 语言模型、(b) 连续控制、(c) 图像分类，画面只有连续控制的四张曲线图，连顶端刻度也被截。
+c3126394e24e7-1	f7e5d02da6313432	顶部概率图的多个红蓝峰向上出框，左侧分叉及箭头顶端也在同一高度截断。
+c4960474522c9-1	47ac5fe0491e63a0	四列上方只剩字形底部，图注对应的不同细胞类型和扰动编号均不可见。
+c82310186f109-1	b7b5b31f24e03762	最右 Training Efficiency 图例首行 SiT 被削，纵轴标签上端不完整。
+cad1529720ae8-1	402b30d4e722cf51	三列 LoRA 合成策略底部的小标题均只剩上缘笔画，无法读出 Merge、Composite 和 LoRASpace。
+c7493b14730be-1	1967cad7262600fb	第一幅柱状图的标题只剩 asets，第一组横轴标签前部和纵轴已丢失。
+ce097ff3eadb4-1	9388c8a5c8dafbe0	图中数据集框写 EM-134K，图注却写 EM-100K。任务示意相同，不能据此判定串篇，应核对正文版本。
+cb172fe5f8936-1	80672b07c95eed16	实际为各视频分割数据集的 Temporal Absence Ratio 柱图，现有图注只有 Sample figure caption 和模板撰写指令。
+cec43c3d50d70-1	0a5f7397c7a28b25	图为三组飞机点对应关系 (a) 2D–2D、(b) 3D–2D、(c) 3D–3D，图注只剩 Sample figure caption 和模板说明。
+c6ae6ffe2baeb-1	a027d39483ab25e6	四幅 PSNR 曲线顶部均只剩标签下端笔画。图注明确各面板测量数 m 不同，现图无法辨认对应值。
+c4f76b1addccf-1	e900b00cffcb9da8	画面是灯光、遮挡、镜头、长时序四组生成对比，图注仍为 Sample figure caption 与模板说明。
+c32d1362ef394-1	8c53ec8303c8de76	图注写 SAM3 推理时延随类别数增长和 33 倍提速，画面只见分割掩码合并流程与 Ground truth，上部模块也明显丢失。
+c6f20df8a0083-2	8d5ee2fbbef9fd10	顶部 GOC 箭头指向被切的灰块，底部 Gradient 与图例同在右缘断开。图注也停在 features gl。
+c79e0521221fa-3	de797b54a5a0c261	Submodular Class-name 的尾字和 elephant 右引号在边缘断开，类名集合椭圆右侧有缺口。

@@ -1,0 +1,665 @@
+rank	pid	venue	arxiv_revision	license_hint	task	doc_line	proof	check	html_link	queue	signature
+1	c3069d667b47c	CVPR	2403.19600v1	cc0	生成与编辑	2181	cvf	candidate	yes	b-archive	632f5b58d481
+2	c0082412f59a5	CVPR	2405.04390v1	by4	3D 视觉	576	cvf	candidate	yes	b-archive	97e07a3a65fa
+3	ce8bbdd90e59d	CVPR	2312.14135v2	by4	多模态视觉	2615	cvf	candidate	?	b-archive	4165a001e95d
+4	c6027191fcc3e	ACM MM	2408.06596v1	by4	3D 视觉	27504	exact	candidate	yes	b-journals	01874cf19a1f
+5	cb8d1dd14479b	ACM MM	2407.14796v1	by4	分割	27123	exact	candidate	?	b-journals	b1bd6d9c8a46
+6	c97bd8cc2593d	TPAMI	2404.15506v4	by4	视觉基础模型	29937	exact	candidate	yes-overlap	b-journals	c6f50c403ad3
+7	cc42241f90a13	CVPR	2312.05291v2	by4	检测	2515	cvf	candidate	?	b-archive	db829a9df596
+8	caf0552c993e2	CVPR	2403.13683v2	by4	人体与姿态	537	cvf	candidate	?	b-archive	64c2ebe3fc6c
+9	c194f65d20831	CVPR	2403.01053v2	by4	具身与驾驶	1594	cvf	candidate	?	b-archive	3dfadce4c452
+10	ce82cd1cea189	ACM MM	2407.16993v1	by4	图像复原	27099	exact	candidate	?	b-journals	d05572b737ab
+11	ca13cb05382f1	ACM MM	2408.03735v1	by4	多模态视觉	27472	exact	candidate	?	b-journals	a66a359a6351
+12	c3084069cbd20	TPAMI	2309.04573v2	by4	分割	29934	exact	candidate	yes-overlap	b-journals	b8ba4a9da949
+13	c4f9897c805bb	CVPR	2403.11184v1	by4	分割	341	cvf	candidate	?	b-archive	ab983805869a
+14	c045c34f61639	CVPR	2402.18372v2	by4	分类与识别	2712	cvf	candidate	?	b-archive	c28c4fac77ee
+15	c58051dfa79e0	CVPR	2405.11643v1	by4	医学影像	159	cvf	candidate	?	b-archive	962e50425e3b
+16	c3269c746966e	ACM MM	2404.09293v2	by4	成像与压缩	27017	exact	candidate	?	b-journals	a976842d4636
+17	c2cad47236996	ACM MM	2409.05076v1	by4	检测	27531	exact	candidate	?	b-journals	d9f07c1f157a
+18	c3781cf3f055c	TPAMI	2305.11102v1	by4	3D 视觉	29763	exact	candidate	?	b-journals	1e28b2b36306
+19	c211692d347fc	CVPR	2406.00699v1	by4	可靠视觉	1689	cvf	candidate	?	b-archive	18e246b00e48
+20	c15c0e8a736b0	CVPR	2404.04804v1	by4	图像复原	2461	cvf	candidate	?	b-archive	853961fe7aaf
+21	c5c62a23b552d	CVPR	2402.19014v1	by4	场景文字与文档	1901	cvf	candidate	?	b-archive	20cfb5214b78
+22	c479cec0c3321	ACM MM	2412.07801v1	cc0	生成与编辑	27515	exact	candidate	?	b-journals	b48be75f04d3
+23	c60f4af64411f	ACM MM	2407.16541v2	by4	视觉学习	27134	exact	candidate	?	b-journals	30df150822c2
+24	c969e0efa7906	TPAMI	2211.00837v1	by4	图像复原	29799	exact	candidate	?	b-journals	f8db156e876c
+25	c2377f0ba5ddc	CVPR	2402.18277v1	by4	成像与压缩	1279	cvf	candidate	?	b-archive	d58978fd4855
+26	c55edb940239d	CVPR	2405.18810v1	cc0	数据与评测	764	cvf	candidate	?	b-archive	2b8cb6351737
+27	c5464a363a1a2	CVPR	2405.12979v1	by4	视觉基础模型	1881	cvf	candidate	?	b-archive	dc51f2a823be
+28	cba57d1e768a8	ACM MM	2401.00652v1	by4	视频	27069	exact	candidate	?	b-journals	3f45adb90cd7
+29	c852c585924a7	ACM MM	2410.00464v1	by4	人体与姿态	38811	exact	candidate	?	additions	776122586ecb
+30	ce152ba93df36	TPAMI	2407.05100v1	by4	生成与编辑	29675	exact	candidate	?	b-journals	201b8166b862
+31	c76a8cbca9ff5	CVPR	2403.05890v3	by4	视觉学习	1618	cvf	candidate	?	b-archive	562014842ad4
+32	c1bfa4a1a26df	CVPR	2403.01753v3	by4	视觉表征	1468	cvf	candidate	?	b-archive	bdd0a9a83743
+33	c0bc3a0f3a590	CVPR	2312.00845v1	by4	视频	2342	cvf	candidate	?	b-archive	20c2fbc773b6
+34	c911dc0f25801	ACM MM	2408.01038v2	by4	分类与识别	27560	exact	candidate	?	b-journals	b2b914edd238
+35	c36c783a0df1f	ACM MM	2410.08530v1	by4	跟踪	27056	exact	candidate	?	b-journals	6812aa89fe01
+36	cf9397dabb904	TPAMI	2311.00434v1	by4	成像与压缩	29914	exact	candidate	?	b-journals	40bda2d06d1b
+37	c916e00183227	CVPR	2403.14513v1	by4	跟踪	1704	cvf	candidate	?	b-archive	1139e94bdb53
+38	c7bf4d801055a	CVPR	2403.05419v1	by4	遥感	2356	cvf	candidate	?	b-archive	bf33372920fd
+39	c0609862a6be7	CVPR	2312.04962v1	by4	3D 视觉	1432	cvf	candidate	?	b-archive	2d03ae5c8f26
+40	cd1d87bd6a18d	ACM MM	2311.15308v2	by4	可靠视觉	38816	exact	candidate	?	additions	0756e1069ac4
+41	c8471465a18ba	ACM MM	2404.08966v2	by4	3D 视觉	27101	exact	candidate	?	b-journals	73252b482deb
+42	c18f535531d9e	TPAMI	2204.08394v1	by4	检测	29684	exact	candidate	?	b-journals	d4a8c33de95d
+43	cb45083990093	CVPR	2312.13091v2	by4	人体与姿态	2676	cvf	candidate	?	b-archive	9af76a4a1525
+44	c25d63a3842b4	CVPR	2404.09001v1	by4	具身与驾驶	2059	cvf	candidate	?	b-archive	2bef6adaa441
+45	c65740031130c	CVPR	2401.13650v2	by4	分割	2687	cvf	candidate	?	b-archive	9acf169c84f1
+46	cb2042a5ed5bd	ACM MM	2408.01349v1	by4	多模态视觉	27530	exact	candidate	?	b-journals	960bbcd390f1
+47	c6064c75a338c	ACM MM	2408.05674v1	by4	检测	27532	exact	candidate	?	b-journals	c0edab81020f
+48	c2e6e694ca10d	TPAMI	2212.06310v2	by4	视觉学习	29785	exact	candidate	?	b-journals	04eb2c667b7a
+49	c046e7a5b7d3b	CVPR	2403.02626v2	by4	分类与识别	1297	cvf	candidate	?	b-archive	0e8b9f6f53ac
+50	ca06efe9d5b7e	CVPR	2405.14077v2	by4	可靠视觉	1022	cvf	candidate	?	b-archive	9c032fa71cc5
+51	c212c2c7d89ae	CVPR	2312.06640v1	by4	图像复原	1805	cvf	candidate	?	b-archive	acb05f61bc29
+52	c52ef6b3638e1	ACM MM	2404.07564v1	by4	生成与编辑	27121	exact	candidate	?	b-journals	7701e142e38f
+53	ccfa7e7267060	ACM MM	2407.20124v2	by4	视频	27028	exact	candidate	?	b-journals	27556d0b5c4c
+54	c6be903163bac	TPAMI	2207.13532v3	by4	视觉表征	29902	exact	candidate	?	b-journals	d938abda5ea2
+55	c209f4c5b69eb	CVPR	2312.17172v1	by4	多模态视觉	1978	cvf	candidate	?	b-archive	a85348b2a7dd
+56	c6f1a0365b7f9	CVPR	2404.07985v1	by4	成像与压缩	474	cvf	candidate	?	b-archive	fbdff5dbf416
+57	c2d966914c8f5	CVPR	2406.08603v1	by4	检测	493	cvf	candidate	?	b-archive	e98c966e0d3f
+58	ce0ab9cbfa76b	ACM MM	2407.16638v1	by4	分割	27564	exact	candidate	?	b-journals	7313ecab3c30
+59	cca9831bc2a13	ACM MM	2408.05706v1	by4	分类与识别	27040	exact	candidate	?	b-journals	c28d4e9d398a
+60	cd83c55689c24	TPAMI	2309.06924v3	by4	视频	29686	exact	candidate	?	b-journals	a6daa8c0f47d
+61	c08b2183e496a	CVPR	2312.13964v3	by4	生成与编辑	1435	cvf	candidate	?	b-archive	ac2d7b5329f7
+62	c73513feb63c2	CVPR	2404.17184v1	by4	视觉基础模型	2007	cvf	candidate	?	b-archive	0c5e8743707e
+63	c936b88937423	CVPR	2403.11380v1	by4	视觉学习	1150	cvf	candidate	?	b-archive	fcdb08c9ffe2
+64	cb1157d5b779f	ACM MM	2408.05713v2	by4	图像复原	27151	exact	candidate	?	b-journals	8dc31b8db993
+65	ca6cd24166e25	ACM MM	2404.16825v1	by4	视觉学习	27142	exact	candidate	?	b-journals	bc33a1c4fe9d
+66	c818667c9177c	TPAMI	2208.11296v1	by4	数据与评测	29958	exact	candidate	?	b-journals	b03a9cfac037
+67	c24c65eea0662	CVPR	2405.19074v1	by4	视觉表征	2089	cvf	candidate	?	b-archive	cf9c021fa784
+68	c1447f2f49bf3	CVPR	2404.03398v1	by4	视频	2454	cvf	candidate	?	b-archive	4a644e0b12e6
+69	cb3938c532208	CVPR	2405.04741v1	by4	跟踪	916	cvf	candidate	?	b-archive	98de7968b742
+70	cdcaa04f48467	ACM MM	2404.09831v4	by4	3D 视觉	27046	exact	candidate	?	b-journals	7f1869786e96
+71	cb112484532bc	ACM MM	2404.13400v2	by4	检测	27507	exact	candidate	?	b-journals	b4969b23c4d5
+72	cee5b9b7c4082	TPAMI	2212.14276v1	by4	3D 视觉	29732	exact	candidate	?	b-journals	c8df87be1c9c
+73	c08af878b0bc0	CVPR	2311.08359v2	by4	医学影像	254	cvf	candidate	?	b-archive	fb7f2ba5b036
+74	c5402cea6dc8d	CVPR	2404.01976v1	by4	数据与评测	1392	cvf	candidate	?	b-archive	5f858dfe6073
+75	c135684186b1f	CVPR	2404.07992v1	by4	3D 视觉	2116	cvf	candidate	?	b-archive	637320cafb56
+76	c8bd963378b88	ACM MM	2403.14987v2	by4	生成与编辑	27077	exact	candidate	?	b-journals	a4dd8415fd69
+77	ca1fc6168808b	ACM MM	2305.11421v3	by4	视频	27126	exact	candidate	?	b-journals	d60a89485d1c
+78	c33b47d029b8e	TPAMI	2301.01149v1	by4	分割	29925	exact	candidate	?	b-journals	68452338932d
+79	cf57cde1fd957	CVPR	2404.18135v1	by4	具身与驾驶	628	cvf	candidate	?	b-archive	8b2e46333981
+80	c744b8039e13f	CVPR	2312.03502v2	by4	分割	2830	cvf	candidate	?	b-archive	69327732622b
+81	c4009a58f64da	CVPR	2403.10391v2	by4	分类与识别	1152	cvf	candidate	?	b-archive	d6bffd94dd7d
+82	ce19bf1d7c871	ACM MM	2407.19224v2	by4	多模态视觉	27539	exact	candidate	?	b-journals	58455fabcb0d
+83	cd1061ad3f980	ACM MM	2409.04999v1	by4	检测	27565	exact	candidate	?	b-journals	4303bb7687e7
+84	c743ff2a74380	TPAMI	2305.10124v3	by4	图像复原	29761	exact	candidate	?	b-journals	971d391b6931
+85	c57f541ac7e3e	CVPR	2403.02611v3	by4	图像复原	151	cvf	candidate	?	b-archive	4fa42859b683
+86	c35ea86d4dca8	CVPR	2401.06209v2	by4	多模态视觉	2298	cvf	candidate	?	b-archive	afc321b85857
+87	c799012f176bc	CVPR	2312.14235v1	cc0	成像与压缩	2190	cvf	candidate	?	b-archive	99b61f62c417
+88	cd8643d2b8834	ACM MM	2403.00437v1	by4	生成与编辑	38842	exact	candidate	?	additions	a4de8b35a1be
+89	c24483fce42f5	ACM MM	2407.13976v1	by4	3D 视觉	27534	exact	candidate	?	b-journals	ec8a8f5f82fa
+90	cfb0120da4c2e	TPAMI	2309.03240v1	by4	生成与编辑	29772	exact	candidate	?	b-journals	c2c4e9706730
+91	c82828437afb4	CVPR	2403.03370v2	by4	检测	217	cvf	candidate	?	b-archive	9799a4e6e2f0
+92	c0aaf21c185a9	CVPR	2405.14705v1	by4	生成与编辑	2083	cvf	candidate	?	b-archive	85076ca2bf59
+93	c8a5a03bacaf0	CVPR	2404.07603v1	by4	视觉基础模型	1480	cvf	candidate	?	b-archive	fb29bc3238fc
+94	c8e3a02f8b0ec	ACM MM	2409.17523v1	by4	视频	27053	exact	candidate	?	b-journals	43830acc29d0
+95	c32d5fdd1a72b	ACM MM	2402.15721v2	by4	多模态视觉	27505	exact	candidate	?	b-journals	09293b1d9f1e
+96	c4c9b5929f40a	TPAMI	2211.08144v1	by4	视觉学习	29938	exact	candidate	?	b-journals	9ed686a50e88
+97	ca312fe7bca90	CVPR	2312.09238v2	by4	视觉学习	1556	cvf	candidate	?	b-archive	3cbdd09367f8
+98	c28ecddd25713	CVPR	2401.01543v2	by4	视觉表征	1472	cvf	candidate	?	b-archive	9645cd40fc05
+99	c1668a01e6823	CVPR	2405.09931v1	by4	视频	1060	cvf	candidate	?	b-archive	78f4d5e91d82
+100	cdc9cd1454a8c	ACM MM	2404.14007v1	by4	生成与编辑	27089	exact	candidate	?	b-journals	d6ac096c7439
+101	c2cb3c498878f	ACM MM	2409.14925v1	by4	3D 视觉	27486	exact	candidate	?	b-journals	7a74e004d96b
+102	cb50a63b869df	TPAMI	2205.10839v2	by4	数据与评测	29905	exact	candidate	?	b-journals	9bdaac26514d
+103	ce4d44b56dab8	CVPR	2403.01781v1	by4	跟踪	2034	cvf	candidate	?	b-archive	cb4671bef70d
+104	c1ae7eacf29b9	CVPR	2403.16194v1	by4	人体与姿态	1626	cvf	candidate	?	b-archive	0437fe5a9497
+105	c8a247e8e85f9	CVPR	2312.03102v2	by4	医学影像	2628	cvf	candidate	?	b-archive	7de4a3872bda
+106	c2e260b830a39	ACM MM	2408.05974v1	by4	检测	27562	exact	candidate	?	b-journals	89c735050173
+107	cb9bc66b94646	ACM MM	2407.16344v7	by4	视频	27549	exact	candidate	?	b-journals	bb42bde7a9b0
+108	c5d76d1ae2f91	TPAMI	2309.02031v2	by4	视觉基础模型	29667	exact	candidate	?	b-journals	b34e6467fe86
+109	c1a304e5c2cca	CVPR	2312.07804v2	by4	可靠视觉	1743	cvf	candidate	?	b-archive	371fc7fe91da
+110	c49cc143f5501	CVPR	2402.08922v3	by4	数据与评测	1595	cvf	candidate	?	b-archive	876bea90dfbd
+111	c160959940290	CVPR	2402.18490v2	by4	3D 视觉	573	cvf	candidate	?	b-archive	7a0476f95d41
+112	c5c51b8ba03d1	ACM MM	2404.14037v3	by4	3D 视觉	27075	exact	candidate	?	b-journals	ac05b0246942
+113	cc83b0c0aaa3b	ACM MM	2408.05955v1	by4	检测	27131	exact	candidate	?	b-journals	2b1e708f4bb4
+114	c3ad883ee40b2	TPAMI	2310.13215v2	by4	检测	29805	exact	candidate	?	b-journals	b434e9daa2bf
+115	cb86b7c4f732d	CVPR	2404.13605v1	by4	分割	2041	cvf	candidate	?	b-archive	83ace8632a3b
+116	c5b40b3672169	CVPR	2404.02478v1	by4	分类与识别	1371	cvf	candidate	?	b-archive	6664ca9014a4
+117	c654f6df7b15c	CVPR	2401.03707v2	by4	图像复原	875	cvf	candidate	?	b-archive	fac36d8682fb
+118	cf4f316b73c18	ACM MM	2407.17152v4	by4	生成与编辑	27194	exact	candidate	?	b-journals	2f62eeb830c5
+119	cf0aea869ac82	ACM MM	2311.07090v1	by4	视频	27479	exact	candidate	?	b-journals	be0b50c67eff
+120	caea86693ffca	TPAMI	2404.06155v1	by4	3D 视觉	29913	exact	candidate	?	b-journals	046792875596
+121	c3b12b9706049	CVPR	2405.02266v1	by4	多模态视觉	738	cvf	candidate	?	b-archive	536e56c14836
+122	cdebdc4552fb6	CVPR	2402.15584v3	by4	成像与压缩	1987	cvf	candidate	?	b-archive	05e378c19ce5
+123	c8ef9ec0fab8a	CVPR	2408.10798v1	by4	检测	1849	cvf	candidate	?	b-archive	bfc733c863a4
+124	cb4380c65377e	ACM MM	2404.18203v2	by4	3D 视觉	27510	exact	candidate	?	b-journals	a460754e4404
+125	cd8e4a0ba221f	ACM MM	2408.16314v1	by4	检测	27544	exact	candidate	?	b-journals	1af950a1bb94
+126	c63fbb5791885	TPAMI	2209.13476v6	by4	分割	29743	exact	candidate	?	b-journals	779a3fcc3af2
+127	c1e398249ab64	CVPR	2404.14808v1	by4	生成与编辑	1829	cvf	candidate	?	b-archive	9ade0f069de1
+128	ce04f7fcd36da	CVPR	2404.01260v1	by4	视觉基础模型	2414	cvf	candidate	?	b-archive	2c60fc65fc03
+129	cdb9118910162	CVPR	2404.00330v1	by4	视觉学习	621	cvf	candidate	?	b-archive	4a43d4d0257e
+130	c0332c97b7e30	ACM MM	2411.01545v1	by4	生成与编辑	38828	exact	candidate	?	additions	8603922ac1eb
+131	cdee718056603	ACM MM	2404.14381v1	by4	视频	27169	exact	candidate	?	b-journals	1535dfeb3670
+132	c038a9e8ee201	TPAMI	2203.02231v3	by4	3D 视觉	38877	exact	candidate	?	additions	7a9ba6423861
+133	c36746fd4b335	CVPR	2403.07700v1	by4	视觉表征	2752	cvf	candidate	?	b-archive	45ce3615bc8c
+134	c2c4e590ced01	CVPR	2403.11463v2	by4	视频	453	cvf	candidate	?	b-archive	492a99fc2fc2
+135	cca938f1f861d	CVPR	2311.17918v1	by4	具身与驾驶	637	cvf	candidate	?	b-archive	49150645055e
+136	cb91a6d95ae65	ACM MM	2408.07540v1	by4	3D 视觉	27011	exact	candidate	?	b-journals	7af231ffd7ad
+137	cf35a3cf01d92	ACM MM	2410.13598v1	by4	检测	27516	exact	candidate	?	b-journals	b11e228494e8
+138	ce5ee45b09f4c	TPAMI	2211.07365v2	by4	分割	29703	exact	candidate	?	b-journals	4ff819ec4320
+139	c4b6822639b67	CVPR	2311.15851v3	by4	跟踪	2772	cvf	candidate	?	b-archive	da5dbcd95a28
+140	c292125c16b3a	CVPR	2403.17934v1	by4	人体与姿态	2248	cvf	candidate	?	b-archive	1a44a504572d
+141	c2b42dfcadf88	CVPR	2403.01773v2	by4	可靠视觉	714	cvf	candidate	?	b-archive	d11d2376d3d8
+142	cf587d55b522d	ACM MM	2407.16670v1	by4	检测	27065	exact	candidate	?	b-journals	19dd47056401
+143	c154c34b55409	ACM MM	2305.19623v2	by4	3D 视觉	27535	exact	candidate	?	b-journals	c7f494dee693
+144	c7d16c91f0664	TPAMI	2306.06388v3	by4	3D 视觉	29717	exact	candidate	?	b-journals	ddc509e1927d
+145	c2a63845813fa	CVPR	2404.02189v1	by4	数据与评测	327	cvf	candidate	?	b-archive	8a8c67557f24
+146	c1b61663b9b9b	CVPR	2404.15707v2	by4	3D 视觉	477	cvf	candidate	?	b-archive	13c38162e551
+147	cda8275ed1f03	CVPR	2403.14291v1	by4	分割	1119	cvf	candidate	?	b-archive	bd4b735c836d
+148	ccbb840331efa	ACM MM	2304.10406v2	by4	3D 视觉	27098	exact	candidate	?	b-journals	e84012a11b6f
+149	c3b64b3882863	ACM MM	2408.01669v4	by4	检测	27166	exact	candidate	?	b-journals	dcd10e51bb43
+150	c9b3efdeced3a	TPAMI	2311.13964v2	by4	分割	29697	exact	candidate	?	b-journals	461a087bd253
+151	c6ac4d431e4ff	CVPR	2403.12236v2	by4	分类与识别	1490	cvf	candidate	?	b-archive	a9d5de19f4b4
+152	cd3b62717229f	CVPR	2405.04408v1	by4	图像复原	840	cvf	candidate	?	b-archive	9d9a6f8379a3
+153	c4bbb0a15bcb3	CVPR	2403.02249v2	by4	多模态视觉	378	cvf	candidate	?	b-archive	5e35bfc90e97
+154	c897e40a4098d	TPAMI	2209.13252v1	by4	3D 视觉	29946	exact	candidate	?	b-journals	ab8ce0436390
+155	c9c0e27dc53e7	CVPR	2403.17709v1	by4	检测	2395	cvf	candidate	?	b-archive	b1f5a0791fee
+156	c28c350cdd370	CVPR	2403.03431v1	by4	生成与编辑	1722	cvf	candidate	?	b-archive	53b80eb592c7
+157	ce0e056778b09	CVPR	2312.01987v2	by4	视觉基础模型	1589	cvf	candidate	?	b-archive	67d092dfa3de
+158	cf54ed62351dc	TPAMI	2211.14830v1	by4	分割	29740	exact	candidate	?	b-journals	44148b8bf6b8
+159	c4ce538b71769	CVPR	2405.16754v1	by4	视觉表征	249	cvf	candidate	?	b-archive	1c4da3fd31c8
+160	c3461f6e3a3de	CVPR	2404.01203v1	by4	视频	2279	cvf	candidate	?	b-archive	77d55c914900
+161	c67ebbef824ca	CVPR	2304.05440v1	by4	成像与压缩	2832	cvf	candidate	?	b-archive	bb144cfa15ca
+162	ccbeaf03c1332	TPAMI	2303.03471v1	by4	3D 视觉	29770	exact	candidate	?	b-journals	2df2bf1468ff
+163	cebe58cfc3275	CVPR	2404.11699v1	by4	具身与驾驶	1307	cvf	candidate	?	b-archive	351f7effb0e1
+164	ca8fb80db53cf	CVPR	2312.03442v2	by4	人体与姿态	2582	cvf	candidate	?	b-archive	413afdc7ea30
+165	c47a3d0a59c36	CVPR	2403.13870v1	by4	可靠视觉	2350	cvf	candidate	?	b-archive	8cf96d90a9c2
+166	c0f880105fe06	CVPR	2406.18817v1	by4	视觉学习	1317	cvf	candidate	?	b-archive	496c6c4b44b4
+167	c07b7b97a0320	CVPR	2403.03561v1	by4	跟踪	295	cvf	candidate	?	b-archive	7f74475cd446
+168	c1c74c88bcefe	CVPR	2402.09181v2	cc0	数据与评测	1857	cvf	candidate	?	b-archive	2283a8e8d68a
+169	c1f64fdf3fef8	CVPR	2404.11156v2	by4	3D 视觉	2588	cvf	candidate	?	b-archive	278f807e1a6d
+170	ce365f7051719	CVPR	2404.11732v1	by4	分割	2000	cvf	candidate	?	b-archive	c8a482579dd5
+171	cc33b83914615	CVPR	2404.06443v1	by4	分类与识别	2106	cvf	candidate	?	b-archive	f211b1b5cf19
+172	cdd310d340b53	CVPR	2312.10998v2	by4	图像复原	1581	cvf	candidate	?	b-archive	1b73bd8bf8c7
+173	c509c912a47ea	CVPR	2312.03700v2	by4	多模态视觉	1786	cvf	candidate	?	b-archive	d525efbe9201
+174	cb4a962cbe7a4	CVPR	2403.17420v1	by4	检测	1988	cvf	candidate	?	b-archive	9710a9114617
+175	c29d24212a5d2	CVPR	2402.18206v4	by4	生成与编辑	695	cvf	candidate	?	b-archive	ca0f5abd6ae8
+176	c682e7d7d7303	CVPR	2403.08568v2	by4	视觉表征	2035	cvf	candidate	?	b-archive	a5279aaa03ee
+177	c36c448237b91	CVPR	2403.07684v1	by4	视频	932	cvf	candidate	?	b-archive	f4dfedf8d044
+178	c208fd40b5b53	CVPR	2311.18803v3	by4	视觉基础模型	2472	cvf	candidate	?	b-archive	b9ce0f55f57a
+179	c6e7b6bfdb3d5	CVPR	2404.19722v1	by4	具身与驾驶	2029	cvf	candidate	?	b-archive	27907d9d32b0
+180	c66968c61845c	CVPR	2403.09480v1	by4	可靠视觉	1315	cvf	candidate	?	b-archive	934975b27bb4
+181	c0bc03c256cfb	CVPR	2312.13313v2	by4	成像与压缩	2331	cvf	candidate	?	b-archive	6a2faf70f3de
+182	c3f25437d8f04	CVPR	2403.13351v1	by4	视觉学习	210	cvf	candidate	?	b-archive	179f3714af2a
+183	c4cc7b14df12a	CVPR	2406.03625v1	by4	跟踪	548	cvf	candidate	?	b-archive	3cf573639dfc
+184	c883fb2482d97	CVPR	2404.16552v1	by4	人体与姿态	1111	cvf	candidate	?	b-archive	fdeee4aefd1f
+185	c72c356d8bd98	CVPR	2401.06056v3	by4	数据与评测	1500	cvf	candidate	?	b-archive	08ab23e8c2d0
+186	c3043d237e29b	CVPR	2403.13647v1	by4	3D 视觉	1514	cvf	candidate	?	b-archive	4c714bf4aa5b
+187	ceffd2d6f5423	CVPR	2403.01818v3	by4	分割	770	cvf	candidate	?	b-archive	a7c1d046d74f
+188	ce50d18273e7a	CVPR	2403.10988v3	by4	图像复原	2102	cvf	candidate	?	b-archive	afd9199b7160
+189	c51a531ba33d2	CVPR	2404.11207v1	by4	多模态视觉	1522	cvf	candidate	?	b-archive	f2ef038ab344
+190	cb59b35e3bbd8	CVPR	2403.03077v4	by4	检测	410	cvf	candidate	?	b-archive	c2804c8e7130
+191	c2de0e548e68f	CVPR	2312.00858v2	cc0	生成与编辑	2419	cvf	candidate	?	b-archive	4a547359ebf1
+192	c8166d6974b6f	CVPR	2404.14006v1	by4	视觉表征	1364	cvf	candidate	?	b-archive	b82ee0479d1b
+193	c4e5d52394723	CVPR	2403.03662v2	by4	视频	936	cvf	candidate	?	b-archive	6ef793576d2e
+194	ce91d2d564260	CVPR	2403.12457v1	by4	分类与识别	1677	cvf	candidate	?	b-archive	45678e6ab293
+195	ce18316161e6c	CVPR	2401.16456v2	by4	视觉基础模型	2568	cvf	candidate	?	b-archive	1c832c23f0e0
+196	c75dd4c035426	CVPR	2312.03031v2	by4	具身与驾驶	2680	cvf	candidate	?	b-archive	45a9d7bfa87e
+197	ca5793d06446c	CVPR	2404.14016v1	by4	可靠视觉	635	cvf	candidate	?	b-archive	36d0f47c78ca
+198	ca6e7c18ae68f	CVPR	2407.02683v1	by4	成像与压缩	1977	cvf	candidate	?	b-archive	224429e30f0c
+199	c919c471328e3	CVPR	2406.10935v1	by4	视觉学习	2463	cvf	candidate	?	b-archive	6a13e27556d8
+200	c4d7332a47623	CVPR	2404.05136v1	by4	跟踪	1404	cvf	candidate	?	b-archive	c848c1a87898
+201	ccf249d47ba11	CVPR	2311.12194v2	by4	人体与姿态	1192	cvf	candidate	?	b-archive	8c0d71a8be5b
+202	c83269b28bd32	CVPR	2403.16182v3	by4	数据与评测	1029	cvf	candidate	?	b-archive	f950fb9effb5
+203	c3d314b0a7017	CVPR	2406.12121v2	by4	3D 视觉	812	cvf	candidate	?	b-archive	b6c32859e1f4
+204	cfc1ace3f55dc	CVPR	2312.09788v2	by4	分割	2759	cvf	candidate	?	b-archive	3412daa9ee11
+205	cfa98a0252a69	CVPR	2403.14497v1	by4	图像复原	1482	cvf	candidate	?	b-archive	12009520bad3
+206	c5d3a609e943e	CVPR	2312.12730v2	by4	多模态视觉	1331	cvf	candidate	?	b-archive	c60212077b76
+207	ccab4a451ec71	CVPR	2404.05016v1	by4	检测	2747	cvf	candidate	?	b-archive	61bdd81bb8ce
+208	c37765205c21e	CVPR	2403.18383v1	by4	生成与编辑	328	cvf	candidate	?	b-archive	8a88cded8035
+209	c8ec6a5f40e47	CVPR	2401.04928v2	by4	视觉表征	2242	cvf	candidate	?	b-archive	0db3c005d2c8
+210	c9696ac886b64	CVPR	2401.06129v2	by4	视频	1852	cvf	candidate	?	b-archive	1a4d79842e05
+211	c12cce5c893b8	CVPR	2404.00974v1	by4	分类与识别	1517	cvf	candidate	?	b-archive	e4c3b11556af
+212	cb0c2743834fb	CVPR	2403.18978v1	by4	成像与压缩	2652	cvf	candidate	?	b-archive	aa7f54a6a6c2
+213	cb583ffbfb60e	CVPR	2404.04647v1	by4	视觉基础模型	2307	cvf	candidate	?	b-archive	0828b5eb91f7
+214	cb00eb292071a	CVPR	2403.14737v1	by4	视觉学习	2036	cvf	candidate	?	b-archive	2fb19216fb0d
+215	c520b0d5222ac	CVPR	2403.10052v1	by4	跟踪	2402	cvf	candidate	?	b-archive	1f2f6a449351
+216	c14ce4de9971b	CVPR	2402.14795v2	by4	具身与驾驶	1326	cvf	candidate	?	b-archive	ec15a8018418
+217	cda6a689d11df	CVPR	2308.10299v3	by4	可靠视觉	554	cvf	candidate	?	b-archive	2bd77f8585fe
+218	c42c01f48d262	CVPR	2312.02145v2	by4	3D 视觉	1496	cvf	candidate	?	b-archive	660fe32134c2
+219	c6616e86d88e1	CVPR	2403.07241v2	by4	多模态视觉	2075	cvf	candidate	?	b-archive	0e1ea138f0da
+220	cd0bd7aef2ffb	CVPR	2405.12509v1	by4	检测	930	cvf	candidate	?	b-archive	1304e657a37b
+221	c3dc6ebbefe72	CVPR	2404.00909v1	by4	生成与编辑	2141	cvf	candidate	?	b-archive	2b6681d5f873
+222	cb2761a2d6282	CVPR	2403.17409v1	by4	视觉表征	2062	cvf	candidate	?	b-archive	c78173b24a68
+223	ca194fdb35405	CVPR	2312.04524v1	by4	视频	689	cvf	candidate	?	b-archive	7cbdf93c5339
+224	c821fc6568205	CVPR	2312.00648v3	by4	分割	1138	cvf	candidate	?	b-archive	341fdbfaadba
+225	c526a4651eaad	CVPR	2311.18608v2	by4	图像复原	1845	cvf	candidate	?	b-archive	0bc22893fe58
+226	c3c969fd70f9c	CVPR	2404.00546v1	by4	分类与识别	1620	cvf	candidate	?	b-archive	c12cca4b578c
+227	cca9a3b30616c	CVPR	2403.06862v2	by4	成像与压缩	2629	cvf	candidate	?	b-archive	189c22f446b7
+228	cbfd3f6917e98	CVPR	2402.10099v1	by4	视觉基础模型	2033	cvf	candidate	?	b-archive	e675e8c6be10
+229	c61e3cb88b4d8	CVPR	2406.07785v1	by4	跟踪	584	cvf	candidate	?	b-archive	477a966e9c38
+230	cb4026c4f76d7	CVPR	2304.06140v3	by4	具身与驾驶	2542	cvf	candidate	?	b-archive	596965df1405
+231	c2553161ed636	CVPR	2404.09454v2	by4	可靠视觉	2795	cvf	candidate	?	b-archive	57481820703c
+232	c4d19fb44153b	CVPR	2312.02284v1	by4	3D 视觉	2146	cvf	candidate	?	b-archive	053f5e3fb304
+233	c6aaf5e6d5e24	CVPR	2312.03052v2	by4	多模态视觉	897	cvf	candidate	?	b-archive	bcf566fd6bde
+234	cf35e2b2f1a55	CVPR	2312.01897v2	by4	检测	354	cvf	candidate	?	b-archive	4366598f4464
+235	c432cd50e2693	CVPR	2403.20142v1	by4	生成与编辑	1827	cvf	candidate	?	b-archive	90c816ac1a42
+236	cc0f83aae59f4	CVPR	2406.11128v1	by4	视觉表征	818	cvf	candidate	?	b-archive	0d17be059e2a
+237	cb27f03f09e17	CVPR	2312.00598v2	by4	视频	1740	cvf	candidate	?	b-archive	77fb28665d76
+238	ca2ab8a27f133	CVPR	2308.12469v3	by4	分割	2631	cvf	candidate	?	b-archive	d288c1ff511c
+239	cc58002f8f3e5	CVPR	2309.02685v3	by4	图像复原	1864	cvf	candidate	?	b-archive	52ad29383707
+240	c8ede4e6049e0	CVPR	2403.17360v1	by4	分类与识别	1725	cvf	candidate	?	b-archive	d15c588d488b
+241	c7092c2b96983	CVPR	2406.08691v1	by4	跟踪	851	cvf	candidate	?	b-archive	605b00e54592
+242	c8176006f8da3	CVPR	2311.16304v3	by4	成像与压缩	309	cvf	candidate	?	b-archive	77ea37819687
+243	cb9985e1d6dfa	CVPR	2405.10575v1	by4	具身与驾驶	1092	cvf	candidate	?	b-archive	681284009a1a
+244	c53ea71489f51	CVPR	2404.00429v1	by4	3D 视觉	1943	cvf	candidate	?	b-archive	67385c2152ca
+245	c70ea26c60038	CVPR	2404.15516v1	by4	多模态视觉	2176	cvf	candidate	?	b-archive	c895cc5ceb6e
+246	cf55e7d779538	CVPR	2312.06725v3	by4	检测	1774	cvf	candidate	?	b-archive	c074e694382a
+247	c44a3f84b84da	CVPR	2403.09093v1	by4	生成与编辑	1842	cvf	candidate	?	b-archive	764d681e5617
+248	cd064dfc9a885	CVPR	2403.20317v1	by4	视觉表征	964	cvf	candidate	?	b-archive	0fe3cf1254e5
+249	ce5222115812a	CVPR	2403.01226v1	by4	视频	1553	cvf	candidate	?	b-archive	0ceb8be61e9b
+250	c53195c2d8053	CVPR	2403.07630v1	by4	分割	452	cvf	candidate	?	b-archive	7d697ff60583
+251	c948cbf6dcfa8	CVPR	2403.05854v4	by4	分类与识别	1272	cvf	candidate	?	b-archive	d9d8e7d0b468
+252	c05d7e137db1e	CVPR	2403.08436v1	by4	图像复原	1671	cvf	candidate	?	b-archive	efe1d3275fc1
+253	c9b29a8bf949d	CVPR	2406.03723v1	by4	跟踪	1374	cvf	candidate	?	b-archive	140b830d5f68
+254	cfecd62a9aa49	CVPR	2402.18102v2	by4	成像与压缩	379	cvf	candidate	?	b-archive	a5142214ce4b
+255	c064da7f646c4	CVPR	2403.17094v1	by4	具身与驾驶	2349	cvf	candidate	?	b-archive	1311fdde73b4
+256	c5e070974579c	CVPR	2312.00063v1	by4	3D 视觉	1906	cvf	candidate	?	b-archive	e5f86a7c34ff
+257	c7b212091a18c	CVPR	2312.12423v2	by4	多模态视觉	1379	cvf	candidate	?	b-archive	7728ad465b55
+258	c4c4fc4b6e4f8	CVPR	2404.00906v3	by4	生成与编辑	2514	cvf	candidate	?	b-archive	1dd59cd1aa34
+259	cd1786bf87e75	CVPR	2312.09925v1	by4	视觉表征	654	cvf	candidate	?	b-archive	84b7d98a3ef1
+260	c1a4d378b52af	CVPR	2311.17902v1	by4	检测	142	cvf	candidate	?	b-archive	acf87553868f
+261	c1c02981dca6f	CVPR	2309.16496v3	by4	视频	1210	cvf	candidate	?	b-archive	2feacff8f682
+262	c0d22afc6a151	CVPR	2404.02585v1	by4	分割	2812	cvf	candidate	?	b-archive	dcf8e3427ab7
+263	c9b52f022c8f1	CVPR	2403.07277v2	by4	分类与识别	1277	cvf	candidate	?	b-archive	c82ea5044c33
+264	c089872a9d59b	CVPR	2406.09135v1	by4	图像复原	199	cvf	candidate	?	b-archive	9fc21f261d29
+265	cb2b59e13b022	CVPR	2404.13819v1	by4	跟踪	347	cvf	candidate	?	b-archive	258b01630048
+266	c4d1205e32908	CVPR	2306.09348v2	by4	成像与压缩	643	cvf	candidate	?	b-archive	70def5b4d16f
+267	c5ebe9217e99f	CVPR	2403.07560v2	by4	3D 视觉	538	cvf	candidate	?	b-archive	4dde3b190dc5
+268	c865f293b518f	CVPR	2403.02991v1	by4	多模态视觉	639	cvf	candidate	?	b-archive	b5734bddcb91
+269	c4ffb78d48eb9	CVPR	2404.01143v1	by4	生成与编辑	1145	cvf	candidate	?	b-archive	7fe661c482e7
+270	ce2a154b2f683	CVPR	2405.02581v1	by4	视觉表征	648	cvf	candidate	?	b-archive	2410cd7179af
+271	c6a2453bc487e	CVPR	2403.19104v1	by4	检测	2071	cvf	candidate	?	b-archive	a0ec511fd1c0
+272	c8882f552e0c1	CVPR	2404.03789v1	by4	视频	173	cvf	candidate	?	b-archive	c9591b3f7dae
+273	c115e0aad7bae	CVPR	2312.02153v1	by4	分割	2524	cvf	candidate	?	b-archive	1d3f94da159f
+274	ca6f98f30cb8c	CVPR	2404.02388v2	by4	分类与识别	2208	cvf	candidate	?	b-archive	6bc5d13e0937
+275	c0bf6e6b93a37	CVPR	2403.19944v1	by4	图像复原	478	cvf	candidate	?	b-archive	edf9b7ea4ab2
+276	cc0cfda1424c3	CVPR	2312.08344v2	by4	跟踪	138	cvf	candidate	?	b-archive	54b5cb58d57f
+277	c0845f292cc5e	CVPR	2403.19976v2	by4	成像与压缩	2502	cvf	candidate	?	b-archive	199669bd1c65
+278	c7acea7b99cad	CVPR	2402.08654v1	by4	3D 视觉	342	cvf	candidate	?	b-archive	445f92b91e0c
+279	c96d6c5715a3b	CVPR	2312.02228v3	by4	多模态视觉	627	cvf	candidate	?	b-archive	84499b091eaf
+280	c541cd1dcc7ee	CVPR	2402.17723v1	by4	生成与编辑	448	cvf	candidate	?	b-archive	b547d6e44b8c
+281	cc9052f2f3c90	CVPR	2311.15243v3	by4	检测	1818	cvf	candidate	?	b-archive	e6d80ea05fd2
+282	c3f2f57310321	CVPR	2307.01421v1	by4	视觉表征	1721	cvf	candidate	?	b-archive	e8e995f28f11
+283	c337b06a69703	CVPR	2401.08407v2	by4	分割	2283	cvf	candidate	?	b-archive	50736942ecd0
+284	ce304447530ec	CVPR	2402.18919v3	by4	分类与识别	1132	cvf	candidate	?	b-archive	e295416f8201
+285	c24a50edb63aa	CVPR	2312.01831v2	by4	图像复原	703	cvf	candidate	?	b-archive	fc01ca32acb3
+286	c0becedd01692	CVPR	2402.18152v3	by4	视频	2182	cvf	candidate	?	b-archive	5841ded394de
+287	c530dbbad1445	CVPR	2312.04117v2	by4	跟踪	2338	cvf	candidate	?	b-archive	861e615d0e29
+288	c7e36a80baf28	CVPR	2402.17678v1	by4	3D 视觉	868	cvf	candidate	?	b-archive	ca25a4043da9
+289	c997ae7e3b956	CVPR	2403.02330v1	by4	多模态视觉	652	cvf	candidate	?	b-archive	2d2d0302d3e4
+290	c57a1bae28419	CVPR	2406.07480v1	by4	生成与编辑	2392	cvf	candidate	?	b-archive	e6521bd1471f
+291	cfc6cae932793	CVPR	2301.08237v2	by4	检测	2259	cvf	candidate	?	b-archive	2c46f549dc99
+292	c9e2cb803d7d4	CVPR	2404.01440v2	by4	视觉表征	746	cvf	candidate	?	b-archive	e9a37b55b802
+293	c496d45e4ef03	CVPR	2406.11189v1	by4	分割	966	cvf	candidate	?	b-archive	ded4fa37192a
+294	c49b24914537f	CVPR	2403.12933v1	by4	图像复原	2092	cvf	candidate	?	b-archive	82094910a7b3
+295	c0d68391e6b65	CVPR	2312.13834v1	by4	视频	2018	cvf	candidate	?	b-archive	acd6cdc286ac
+296	c65e03208edef	CVPR	2404.04319v1	by4	跟踪	1360	cvf	candidate	?	b-archive	e48a5eb6c169
+297	c43b34018b88a	CVPR	2311.17948v2	by4	分类与识别	1211	cvf	candidate	?	b-archive	3a35c1332c0f
+298	c85305a9fcc11	CVPR	2312.01305v1	by4	3D 视觉	206	cvf	candidate	?	b-archive	a5e13361e16f
+299	cac4a1bbeae52	CVPR	2312.10144v4	by4	多模态视觉	1127	cvf	candidate	?	b-archive	e48f32190eb9
+300	c5ae320b3301e	CVPR	2312.07330v2	by4	生成与编辑	1395	cvf	candidate	?	b-archive	7c4bdd36c2e8
+301	caa6d249dd117	CVPR	2404.05558v1	by4	视觉表征	427	cvf	candidate	?	b-archive	4f6be5f1e157
+302	c33a729f8c0b3	CVPR	2405.12200v1	by4	检测	1860	cvf	candidate	?	b-archive	1aab5d49eabc
+303	c4e2f540ffd9b	CVPR	2404.01409v1	by4	分割	598	cvf	candidate	?	b-archive	98fc3a27f16e
+304	c73bf3bdfc9b4	CVPR	2406.06813v1	by4	图像复原	333	cvf	candidate	?	b-archive	ea1b8f387e55
+305	c286db48f249f	CVPR	2403.14430v1	by4	视频	2038	cvf	candidate	?	b-archive	33e8abcc4293
+306	cc8ce31a87401	CVPR	2404.02227v1	by4	跟踪	657	cvf	candidate	?	b-archive	e8bf0ae16c30
+307	c895cf4151170	CVPR	2403.01944v2	by4	分类与识别	298	cvf	candidate	?	b-archive	732d0a854c8e
+308	c8c43a3572be1	CVPR	2404.05218v1	by4	3D 视觉	439	cvf	candidate	?	b-archive	dc4b746a6d46
+309	caec914180a6b	CVPR	2312.00968v2	by4	多模态视觉	516	cvf	candidate	?	b-archive	532c38bfb736
+310	c5d882b5f75d9	CVPR	2403.11162v1	by4	生成与编辑	2203	cvf	candidate	?	b-archive	468c56e2ff05
+311	c4bff5f659b8c	CVPR	2404.01882v1	by4	检测	211	cvf	candidate	?	b-archive	b0aded6bf1bd
+312	c52723e78327d	CVPR	2402.07635v2	by4	视觉表征	2456	cvf	candidate	?	b-archive	00754c242e32
+313	c60dc09fc633e	CVPR	2406.04221v1	by4	分割	2358	cvf	candidate	?	b-archive	1c32405f4d12
+314	c824d7157fd9a	CVPR	2404.01945v1	by4	图像复原	1011	cvf	candidate	?	b-archive	dd43dc4c5f37
+315	c29d1cc300827	CVPR	2312.06505v4	by4	视频	1512	cvf	candidate	?	b-archive	5189219d0123
+316	cddc8f4be0f0c	CVPR	2406.09409v1	by4	跟踪	2457	cvf	candidate	?	b-archive	ef833e1cbe51
+317	c9fc87b1ce974	CVPR	2403.15681v1	by4	3D 视觉	754	cvf	candidate	?	b-archive	fa83471088bb
+318	cc3ddbe8ebb4c	CVPR	2401.18084v1	by4	多模态视觉	2374	cvf	candidate	?	b-archive	9919a95b7cec
+319	c66182d4c0eb2	CVPR	2312.02432v3	by4	生成与编辑	2470	cvf	candidate	?	b-archive	fa982e487c6e
+320	cb845c69feeb8	CVPR	2403.16440v1	cc0	检测	1498	cvf	candidate	?	b-archive	6ad8f4f9951a
+321	c6349c17bf58a	CVPR	2312.12198v2	by4	分割	2327	cvf	candidate	?	b-archive	4dac24283031
+322	cca07445f2fa6	CVPR	2404.01998v1	by4	图像复原	2753	cvf	candidate	?	b-archive	5fee3579415e
+323	c0d3ad9e607f5	CVPR	2405.18322v1	by4	视觉表征	1140	cvf	candidate	?	b-archive	f52c78376d2f
+324	c336076e5cde9	CVPR	2403.18092v1	by4	视频	1403	cvf	candidate	?	b-archive	f01c0238a2ee
+325	ca327f2e9ce1c	CVPR	2403.18807v4	by4	3D 视觉	1494	cvf	candidate	?	b-archive	d8f3da429f4b
+326	ccd3aa7e57a2c	CVPR	2411.15673v1	by4	多模态视觉	1918	cvf	candidate	?	b-archive	17de2e763721
+327	c6a2a8c043ccb	CVPR	2404.15081v2	by4	生成与编辑	2221	cvf	candidate	?	b-archive	60af4fc5e076
+328	cf6c08930e7f4	CVPR	2404.03248v1	by4	检测	1201	cvf	candidate	?	b-archive	de2632f31824
+329	c70e3218a8123	CVPR	2312.01531v2	by4	分割	2585	cvf	candidate	?	b-archive	cff5aa13e4b5
+330	cdccbcaa84d90	CVPR	2402.18929v2	by4	图像复原	885	cvf	candidate	?	b-archive	85291810d25b
+331	c17b76f598fee	CVPR	2404.04242v1	by4	视觉表征	2432	cvf	candidate	?	b-archive	c575511cabb6
+332	c380cdfd01f6a	CVPR	2404.02755v1	by4	视频	1768	cvf	candidate	?	b-archive	e0d95218d25c
+333	ca43f599488c3	CVPR	2402.19302v1	by4	3D 视觉	458	cvf	candidate	?	b-archive	b1033ac3807b
+334	ce466ef236dd9	CVPR	2312.16217v1	by4	多模态视觉	1523	cvf	candidate	?	b-archive	2e0e054b4645
+335	c6b11b85e6bbc	CVPR	2312.10835v4	by4	生成与编辑	773	cvf	candidate	?	b-archive	1f652815928e
+336	c81abd843e4bc	CVPR	2404.16035v1	by4	分割	2608	cvf	candidate	?	b-archive	dcbf612f2700
+337	cde908d5586f3	CVPR	2404.04878v1	by4	图像复原	2186	cvf	candidate	?	b-archive	14dfd409e374
+338	c0f4201d265e5	CVPR	2404.02405v2	by4	检测	1296	cvf	candidate	?	b-archive	7453af79464b
+339	c20cc9abfb626	CVPR	2404.12235v2	by4	视觉表征	1365	cvf	candidate	?	b-archive	147588e15117
+340	c402e84857a1b	CVPR	2312.06713v1	by4	视频	1406	cvf	candidate	?	b-archive	e761e9177b0a
+341	ca7ccc0aec845	CVPR	2403.15173v1	by4	3D 视觉	762	cvf	candidate	?	b-archive	38963853ee32
+342	ceee84861b8fe	CVPR	2403.16124v1	by4	多模态视觉	1782	cvf	candidate	?	b-archive	0e9b4a1b1ed1
+343	c6c7953828a00	CVPR	2406.04673v1	by4	生成与编辑	747	cvf	candidate	?	b-archive	4870a70e8d31
+344	c8b3e3b4dc04e	CVPR	2312.12463v2	by4	分割	2538	cvf	candidate	?	b-archive	bf818c91cb96
+345	ce179ba1bf4fc	CVPR	2403.01598v2	by4	图像复原	387	cvf	candidate	?	b-archive	deafd37cddda
+346	c1622d7dbc69b	CVPR	2406.11129v1	by4	检测	1682	cvf	candidate	?	b-archive	01399ce862eb
+347	c33e8e42569ac	CVPR	2312.10136v3	by4	视觉表征	1222	cvf	candidate	?	b-archive	ad6432ec317c
+348	c4336fdddd253	CVPR	2404.12391v1	by4	视频	1207	cvf	candidate	?	b-archive	467cf9e023e2
+349	cb2868126b42e	CVPR	2404.04562v3	by4	3D 视觉	201	cvf	candidate	?	b-archive	b8205e9309f4
+350	cf2badf44d461	CVPR	2404.10193v1	by4	多模态视觉	508	cvf	candidate	?	b-archive	fd982898104b
+351	c820f566055a9	CVPR	2404.00095v2	by4	生成与编辑	1361	cvf	candidate	?	b-archive	648670d006c4
+352	c8fd1df021f4b	CVPR	2312.05039v1	by4	分割	2763	cvf	candidate	?	b-archive	d459705dae46
+353	cf38dca4e46c9	CVPR	2403.01124v1	by4	图像复原	2161	cvf	candidate	?	b-archive	2792302744bf
+354	c1ae87c8fdb2b	CVPR	2406.09489v1	by4	检测	2581	cvf	candidate	?	b-archive	1591b2c12a83
+355	c4e94b2382ec8	CVPR	2403.04765v2	by4	视觉表征	2398	cvf	candidate	?	b-archive	92e002a831e5
+356	c4a42f564aa49	CVPR	2404.04346v3	by4	视频	2547	cvf	candidate	?	b-archive	4cc4b7e4b302
+357	cbbc4f843b71b	CVPR	2401.08577v1	cc0	3D 视觉	2233	cvf	candidate	?	b-archive	631cb3107045
+358	c8513280fbd57	CVPR	2403.05239v1	by4	生成与编辑	1526	cvf	candidate	?	b-archive	2dddf2a4cdd6
+359	c587f1623e3c5	CVPR	2311.16714v2	by4	多模态视觉	617	cvf	candidate	?	b-archive	1d7678375354
+360	c90aeb4208644	CVPR	2404.04231v1	by4	分割	2619	cvf	candidate	?	b-archive	ced1f4f8241a
+361	c27150d5a0181	CVPR	2312.08875v1	by4	检测	1718	cvf	candidate	?	b-archive	126f60067d45
+362	c53d672a9c487	CVPR	2403.02899v1	by4	视觉表征	662	cvf	candidate	?	b-archive	b8c07f27aa3f
+363	c4af383473e49	CVPR	2405.11905v2	by4	视频	2464	cvf	candidate	?	b-archive	14275855765d
+364	c0246d103e8f2	CVPR	2311.16518v2	by4	图像复原	974	cvf	candidate	?	b-archive	bf4293d4eb9d
+365	cc36b31dcce77	CVPR	2312.09250v3	by4	3D 视觉	588	cvf	candidate	?	b-archive	6b688e24d0c4
+366	c88f9c7917f4f	CVPR	2403.14186v1	by4	生成与编辑	521	cvf	candidate	?	b-archive	bd7986c3fb86
+367	c5f0358de508e	CVPR	2311.16922v1	by4	多模态视觉	1434	cvf	candidate	?	b-archive	0e12827f0255
+368	cc9578d0c1eed	CVPR	2404.03778v3	by4	分割	2674	cvf	candidate	?	b-archive	f39215b544d7
+369	c27f3f6a19810	CVPR	2405.07481v1	by4	检测	557	cvf	candidate	?	b-archive	64a958834b95
+370	c55476d6ce268	CVPR	2403.15605v2	by4	视觉表征	2109	cvf	candidate	?	b-archive	864ec0764adf
+371	c4fe53b58acea	CVPR	2405.03662v2	by4	视频	1002	cvf	candidate	?	b-archive	779568481a11
+372	ca2f6865be7ef	CVPR	2404.09389v1	by4	图像复原	882	cvf	candidate	?	b-archive	97217c5da162
+373	cc9063938ec1b	CVPR	2312.09069v2	by4	3D 视觉	1636	cvf	candidate	?	b-archive	d41e50a1eaea
+374	c8f5a04129883	CVPR	2403.08381v2	by4	生成与编辑	261	cvf	candidate	?	b-archive	746c013d8e89
+375	c83feaa2a9d85	CVPR	2311.15826v1	by4	多模态视觉	2489	cvf	candidate	?	b-archive	8aea6afd2585
+376	ccf8a22a575fd	CVPR	2406.09829v1	by4	分割	1779	cvf	candidate	?	b-archive	c34ebaa4f544
+377	c2adbd6631a94	CVPR	2403.19278v1	by4	检测	1001	cvf	candidate	?	b-archive	fd0b3d16d8fb
+378	c64380492adcd	CVPR	2404.10966v3	by4	视觉表征	350	cvf	candidate	?	b-archive	05ad02e70dcd
+379	c58d8eb9362d0	CVPR	2403.16997v1	by4	视频	2149	cvf	candidate	?	b-archive	0d9c8b455abe
+380	c5adc39e51651	CVPR	2404.00834v1	by4	图像复原	986	cvf	candidate	?	b-archive	fba5a426a330
+381	cd4d2e9915ec6	CVPR	2401.10786v2	by4	3D 视觉	1777	cvf	candidate	?	b-archive	df7eaedf5704
+382	c90d04bd5c8bb	CVPR	2403.16510v1	by4	生成与编辑	622	cvf	candidate	?	b-archive	32226145f79a
+383	c8c3d4fb7b5a5	CVPR	2310.00582v3	by4	多模态视觉	2271	cvf	candidate	?	b-archive	50f4886972e9
+384	cd39348f5feb7	CVPR	2403.16788v1	by4	分割	280	cvf	candidate	?	b-archive	58f24009c4f4
+385	c44fee95c5b2e	CVPR	2402.17172v1	by4	检测	2047	cvf	candidate	?	b-archive	d2eb9960b824
+386	c70e45283eb7b	CVPR	2404.07933v1	by4	视觉表征	736	cvf	candidate	?	b-archive	522743163235
+387	c612f53fa5e7a	CVPR	2401.09414v1	by4	视频	1376	cvf	candidate	?	b-archive	14a218a5f43c
+388	cc8e505304d25	CVPR	2405.19718v1	by4	图像复原	2697	cvf	candidate	?	b-archive	8f5dc7a9464f
+389	cd60c53354784	CVPR	2401.02411v1	by4	3D 视觉	1908	cvf	candidate	?	b-archive	5d9c97378ba7
+390	c916ca51025d7	CVPR	2312.06038v2	by4	生成与编辑	2127	cvf	candidate	?	b-archive	00673e2e9a7f
+391	cb022e5933bf7	CVPR	2311.16494v2	by4	多模态视觉	2277	cvf	candidate	?	b-archive	442f54b6e334
+392	ceece0478f5f8	CVPR	2406.05271v1	by4	分割	408	cvf	candidate	?	b-archive	764e59c53834
+393	c51aa996e6351	CVPR	2405.19646v1	by4	检测	2501	cvf	candidate	?	b-archive	c976c28ef117
+394	c7fa2f8071202	CVPR	2405.18131v1	by4	视觉表征	900	cvf	candidate	?	b-archive	6b9f149c930d
+395	c68a27dc3e019	CVPR	2404.00368v2	by4	视频	735	cvf	candidate	?	b-archive	b267688db68c
+396	cda1e151ff7f2	CVPR	2403.11310v2	by4	3D 视觉	2189	cvf	candidate	?	b-archive	7a8de90f36bc
+397	c94ad4ecafb5c	CVPR	2312.05390v1	by4	生成与编辑	2273	cvf	candidate	?	b-archive	26fdb6f1f8fe
+398	cb9a8c27e2fcd	CVPR	2311.03356v3	by4	多模态视觉	1760	cvf	candidate	?	b-archive	954b38b3c296
+399	cf3508911598d	CVPR	2405.18706v1	by4	分割	755	cvf	candidate	?	b-archive	9131813dab5e
+400	c5b1e4726d77b	CVPR	2406.05629v1	by4	检测	2368	cvf	candidate	?	b-archive	859980ece1cb
+401	c85535b8f087f	CVPR	2403.09344v1	by4	视觉表征	963	cvf	candidate	?	b-archive	c9ff5bd2e5aa
+402	c87dc4c161427	CVPR	2403.12710v1	by4	视频	2577	cvf	candidate	?	b-archive	31cfe1a7033b
+403	ce65f145197e9	CVPR	2312.08568v2	by4	3D 视觉	2093	cvf	candidate	?	b-archive	7343c7f090a0
+404	c96022cee7969	CVPR	2406.18540v1	by4	生成与编辑	2031	cvf	candidate	?	b-archive	ded77b2f6696
+405	c2b66ea82281f	CVPR	2405.10286v1	by4	多模态视觉	1355	cvf	candidate	?	b-archive	0dfc230f371f
+406	cf4b56a2606cb	CVPR	2312.11557v2	by4	分割	1006	cvf	candidate	?	b-archive	a3d9164fbc64
+407	c5ba643c56c24	CVPR	2405.15225v1	by4	检测	2822	cvf	candidate	?	b-archive	3a6c4a33d405
+408	c976b84637d8c	CVPR	2312.02434v1	by4	视觉表征	2046	cvf	candidate	?	b-archive	d386c3df181f
+409	c9e6ed56ca153	CVPR	2312.06740v2	by4	视频	1828	cvf	candidate	?	b-archive	c36d0db00ad2
+410	ceb9a6c58f4d9	CVPR	2405.14847v1	by4	3D 视觉	1916	cvf	candidate	?	b-archive	3bdb02bbe7dd
+411	c96ffda058e7b	CVPR	2404.04890v1	by4	生成与编辑	2606	cvf	candidate	?	b-archive	b3261657929f
+412	ce03424f0f607	CVPR	2402.19298v2	by4	多模态视觉	1798	cvf	candidate	?	b-archive	31423c671eb7
+413	cfbc0d81963d9	CVPR	2405.03144v1	by4	分割	1792	cvf	candidate	?	b-archive	f9ea3513b51f
+414	c73f7a67b66e9	CVPR	2404.01751v2	by4	检测	241	cvf	candidate	?	b-archive	be790aeb822f
+415	cc8655e99fc7e	CVPR	2403.11674v3	by4	视觉表征	1316	cvf	candidate	?	b-archive	5aface39c824
+416	ca3b587d31e59	CVPR	2312.01407v1	by4	视频	2801	cvf	candidate	?	b-archive	78f6c9a2acc7
+417	cec3898c615e4	CVPR	2403.19474v1	by4	3D 视觉	2766	cvf	candidate	?	b-archive	5dc1c77b559e
+418	c9b6d7daf8434	CVPR	2404.09401v2	by4	生成与编辑	436	cvf	candidate	?	b-archive	fb1e25ef9086
+419	cfdd1759b63a3	CVPR	2401.07745v2	by4	分割	382	cvf	candidate	?	b-archive	b7b7469fef03
+420	c1c86c4d1b356	CVPR	2403.03346v2	by4	多模态视觉	1974	cvf	candidate	?	b-archive	2d465153a08e
+421	c74d4edc9802f	CVPR	2406.08785v1	by4	检测	2572	cvf	candidate	?	b-archive	f28fbe9ba6bc
+422	cdd4f522fd11d	CVPR	2404.06065v1	by4	视觉表征	514	cvf	candidate	?	b-archive	802fd155a826
+423	ca4b2e7d0a3ee	CVPR	2404.04808v1	by4	视频	799	cvf	candidate	?	b-archive	bd58562146f9
+424	ca3b11e88b114	CVPR	2404.11120v1	by4	生成与编辑	2339	cvf	candidate	?	b-archive	bf2b42f9caef
+425	c0f53facafd32	CVPR	2305.12497v2	by4	3D 视觉	1470	cvf	candidate	?	b-archive	2780d12f2d73
+426	c2c27644f3bed	CVPR	2403.19811v1	by4	多模态视觉	1605	cvf	candidate	?	b-archive	f5a5fd215168
+427	c804c7d37bee5	CVPR	2403.06846v1	by4	检测	330	cvf	candidate	?	b-archive	cc87c693f65c
+428	cfbd7525ac0cf	CVPR	2404.19250v2	by4	视觉表征	2544	cvf	candidate	?	b-archive	c4e99caafd3f
+429	cc1888660da48	CVPR	2312.07395v2	by4	视频	1646	cvf	candidate	?	b-archive	8e23cc8b34b8
+430	c0128ea8e0474	CVPR	2303.11797v2	by4	分割	2714	cvf	candidate	?	b-archive	36347eb52e13
+431	ca4d879c2481c	CVPR	2405.20324v2	by4	生成与编辑	2319	cvf	candidate	?	b-archive	f47392600656
+432	c12750e86f373	CVPR	2311.17532v3	by4	3D 视觉	1231	cvf	candidate	?	b-archive	0dba78f02c7e
+433	c7aa59d30ff8f	CVPR	2312.02974v2	by4	多模态视觉	1264	cvf	candidate	?	b-archive	2748b9fc1505
+434	c8a9699df464e	CVPR	2403.00303v2	by4	检测	2058	cvf	candidate	?	b-archive	fec397398237
+435	cc2c427eff908	CVPR	2406.01595v1	by4	视频	2167	cvf	candidate	?	b-archive	c27e8b1ae0ff
+436	c0b6d1977d428	CVPR	2306.10013v1	by4	分割	2662	cvf	candidate	?	b-archive	831f2525c645
+437	c261b01d5b8b5	CVPR	2210.05248v2	by4	视觉表征	1847	cvf	candidate	?	b-archive	a1ca7a0043cf
+438	ca7720c147772	CVPR	2312.07536v1	by4	生成与编辑	2224	cvf	candidate	?	b-archive	e650074b9f1b
+439	c30edd8f32d9b	CVPR	2303.15368v3	by4	3D 视觉	2026	cvf	candidate	?	b-archive	3e69825999e5
+440	cb67564dd9e4c	CVPR	2406.11820v1	by4	多模态视觉	371	cvf	candidate	?	b-archive	a1e12cb2d2af
+441	c917a53f0b30a	CVPR	2403.10191v1	cc0	检测	2825	cvf	candidate	?	b-archive	f6f401a33a12
+442	cc2ea9f42a765	CVPR	2404.06692v1	by4	视频	613	cvf	candidate	?	b-archive	0cf782fe11ba
+443	ccd392af087be	CVPR	2310.12982v2	by4	分割	578	cvf	candidate	?	b-archive	6630d8011b77
+444	c3929dc96cc49	CVPR	2309.07439v2	by4	视觉表征	933	cvf	candidate	?	b-archive	837d695b15be
+445	cbcaa67f0fdbc	CVPR	2312.03596v2	by4	生成与编辑	1187	cvf	candidate	?	b-archive	4ceb47f20de3
+446	c443614b3b3bc	CVPR	2311.17024v2	by4	3D 视觉	2292	cvf	candidate	?	b-archive	43b2daf12c4d
+447	cb70dd9b1c19a	CVPR	2401.02460v2	by4	多模态视觉	767	cvf	candidate	?	b-archive	2bf35904f45f
+448	c9429011f6fcb	CVPR	2404.02257v2	by4	检测	2276	cvf	candidate	?	b-archive	a959b3dbd82d
+449	cdf2463b8453c	CVPR	2312.17681v1	by4	视频	1363	cvf	candidate	?	b-archive	cc87815481dc
+450	ceb9b1f4bafdf	CVPR	2311.11837v1	by4	分割	642	cvf	candidate	?	b-archive	7e53789e9750
+451	cc0805150de35	CVPR	2311.17352v2	by4	视觉表征	1680	cvf	candidate	?	b-archive	6f725510030d
+452	ccc821aaea473	CVPR	2404.03913v1	by4	生成与编辑	2603	cvf	candidate	?	b-archive	2e49af59f416
+453	c6214fab63237	CVPR	2311.15421v2	by4	3D 视觉	1016	cvf	candidate	?	b-archive	f7ab99714b27
+454	ced28f56ff034	CVPR	2403.16385v2	by4	多模态视觉	1335	cvf	candidate	?	b-archive	8c2ea3d61b4b
+455	c9a058c6aefff	CVPR	2404.00679v1	by4	检测	2352	cvf	candidate	?	b-archive	acb71ff4c448
+456	cea0ab323c44b	CVPR	2401.00789v4	by4	视频	2640	cvf	candidate	?	b-archive	d9c2912c610c
+457	cc0df14ae004d	CVPR	2308.13888v4	by4	视觉表征	1938	cvf	candidate	?	b-archive	075e472d1c1b
+458	c6a204eea3d81	CVPR	2401.07770v1	by4	分割	287	cvf	candidate	?	b-archive	dde93c0efa01
+459	ccd63ca7e5ec3	CVPR	2312.08128v2	by4	生成与编辑	1028	cvf	candidate	?	b-archive	c83a3b53a72b
+460	c633e4fa565d5	CVPR	2403.00939v3	by4	3D 视觉	228	cvf	candidate	?	b-archive	59dac4bb562a
+461	c9d4b1e50efc5	CVPR	2405.14497v1	by4	检测	432	cvf	candidate	?	b-archive	a2d2b696cd9e
+462	cf36422efef30	CVPR	2401.06395v2	by4	视频	1167	cvf	candidate	?	b-archive	fff8275908e6
+463	c0114ee516c24	CVPR	2310.03744v2	by4	多模态视觉	1634	cvf	candidate	?	b-archive	2a4f08dd8768
+464	c92e1c5951b3a	CVPR	2401.09419v1	cc0	分割	2207	cvf	candidate	?	b-archive	067703dab725
+465	c9d99ddc17c0a	CVPR	2402.02352v4	by4	视觉表征	2549	cvf	candidate	?	b-archive	ae7b233a29fa
+466	ccf025e6d0f48	CVPR	2405.14881v1	by4	生成与编辑	2744	cvf	candidate	?	b-archive	3dace8170b74
+467	c64e722e1aa77	CVPR	2311.07885v1	by4	3D 视觉	1577	cvf	candidate	?	b-archive	9cedf27958d2
+468	c9efe700a5745	CVPR	2407.04260v1	by4	检测	1411	cvf	candidate	?	b-archive	a04e9f8ba34f
+469	cf9f569bbdec9	CVPR	2402.13250v6	by4	视频	2559	cvf	candidate	?	b-archive	b0e566a6bc12
+470	c875f37752b48	CVPR	2311.15879v2	by4	多模态视觉	1400	cvf	candidate	?	b-archive	2b258885fcc6
+471	cc1891e516fcf	CVPR	2406.08476v2	by4	分割	1034	cvf	candidate	?	b-archive	ac8cd5bb48ee
+472	cbe37698c2c7a	CVPR	2312.10531v2	by4	视觉表征	1814	cvf	candidate	?	b-archive	1be140429f0c
+473	ccff5399882b0	CVPR	2403.20249v1	by4	生成与编辑	560	cvf	candidate	?	b-archive	454ff5e8bc45
+474	c67b1fa4ce6df	CVPR	2311.18635v2	by4	3D 视觉	1821	cvf	candidate	?	b-archive	fefef974088b
+475	ca0f39f075678	CVPR	2404.05687v1	by4	检测	2309	cvf	candidate	?	b-archive	42d697fe0df7
+476	cbee9f5c0ffe8	CVPR	2311.18840v1	by4	视频	2811	cvf	candidate	?	b-archive	dd437650b14c
+477	ce6588d0a8a78	CVPR	2404.06609v1	by4	多模态视觉	914	cvf	candidate	?	b-archive	5e740e657041
+478	ce040220e47e1	CVPR	2404.08639v1	by4	分割	2665	cvf	candidate	?	b-archive	68dc21691839
+479	cd1b126076b71	CVPR	2404.04627v1	by4	生成与编辑	553	cvf	candidate	?	b-archive	b16e4f038451
+480	c798dad3943b2	CVPR	2311.15980v2	by4	3D 视觉	2213	cvf	candidate	?	b-archive	15c9ceaf1fca
+481	ce6356ad13fe8	CVPR	2406.09196v1	by4	检测	1442	cvf	candidate	?	b-archive	619351dfe437
+482	c966e6267d9be	CVPR	2307.00842v1	by4	视频	2434	cvf	candidate	?	b-archive	2ec6a8ea32fd
+483	c23e92c67037f	CVPR	2311.10696v2	by4	分割	1831	cvf	candidate	?	b-archive	ec89b27261c1
+484	cb7032565da24	CVPR	2310.02110v2	by4	多模态视觉	1217	cvf	candidate	?	b-archive	6b34e4333a8a
+485	cd92595d51b6d	CVPR	2404.02883v1	by4	生成与编辑	2155	cvf	candidate	?	b-archive	3e9a1c788e74
+486	c96a813d6e3a4	CVPR	2305.15873v2	by4	3D 视觉	873	cvf	candidate	?	b-archive	e9f428c004a3
+487	cf25eef5c618f	CVPR	2406.19393v1	by4	检测	1788	cvf	candidate	?	b-archive	f5876dd06655
+488	c6b99f1801614	CVPR	2404.04848v2	by4	视频	658	cvf	candidate	?	b-archive	3ca4787c0416
+489	cad586ac043da	CVPR	2403.19501v1	by4	多模态视觉	1221	cvf	candidate	?	b-archive	89dcb57d4d6e
+490	cdfe343a6cb4d	CVPR	2312.13286v2	by4	生成与编辑	454	cvf	candidate	?	b-archive	d7a61d559f54
+491	c9ab564849c42	CVPR	2304.00962v4	by4	3D 视觉	1420	cvf	candidate	?	b-archive	c37e148dd58c
+492	cfac179f0303e	CVPR	2406.18048v1	by4	检测	1527	cvf	candidate	?	b-archive	c60fe9bfd19a
+493	caff7a7afdf3c	CVPR	2403.02782v2	by4	视频	1234	cvf	candidate	?	b-archive	999fb298264d
+494	ce25b73902b96	CVPR	2403.09914v1	by4	生成与编辑	2097	cvf	candidate	?	b-archive	67ae38629480
+495	cf4710ce15142	CVPR	2304.00916v3	cc0	3D 视觉	2313	cvf	candidate	?	b-archive	494842122660
+496	cd69ee512d1df	CVPR	2403.01795v2	by4	检测	2082	cvf	candidate	?	b-archive	5af2c9a399ce
+497	cc38815e10606	CVPR	2406.13327v1	by4	视频	2074	cvf	candidate	?	b-archive	b838b662fd67
+498	ce81f6bc0b850	CVPR	2402.02583v1	by4	生成与编辑	1306	cvf	candidate	?	b-archive	0e5907b1539d
+499	c1c38e7f750d2	CVPR	2402.17483v1	cc0	3D 视觉	1032	cvf	candidate	?	b-archive	030a84915239
+500	c1e14f4a07af3	CVPR	2307.05845v6	by4	检测	959	cvf	candidate	?	b-archive	6768529eb972
+501	c368dbbdaaae1	CVPR	2310.11440v3	by4	视频	2482	cvf	candidate	?	b-archive	8be49a44f611
+502	cea5cf56477d2	CVPR	2404.03566v1	by4	生成与编辑	1536	cvf	candidate	?	b-archive	935ac7383ac4
+503	c5c1bac6e04b9	CVPR	2312.02152v2	by4	3D 视觉	1518	cvf	candidate	?	b-archive	2113631e2d1c
+504	c5b09103c6c13	CVPR	2311.17518v2	by4	检测	351	cvf	candidate	?	b-archive	e4772ffb54b8
+505	c448ebd8d1902	CVPR	2311.17005v4	by4	视频	1737	cvf	candidate	?	b-archive	c0aec2c77ad9
+506	cf12d2ef7338b	CVPR	2404.03242v1	by4	生成与编辑	1012	cvf	candidate	?	b-archive	32ffbba916dd
+507	c03d25fb199ea	CVPR	2403.05005v2	by4	3D 视觉	266	cvf	candidate	?	b-archive	6c40ce71f221
+508	c764aa1536ff9	CVPR	2311.18113v2	by4	检测	1087	cvf	candidate	?	b-archive	86c759f6b5c5
+509	c1fdf51d4c182	CVPR	2404.14542v2	by4	视频	1758	cvf	candidate	?	b-archive	e207a918a308
+510	cfc5581871610	CVPR	2403.10071v1	by4	生成与编辑	544	cvf	candidate	?	b-archive	1fb78699d476
+511	c0ffa647a8414	CVPR	2402.10128v2	by4	3D 视觉	155	cvf	candidate	?	b-archive	e23f40211cf7
+512	c82af52a6e8ea	CVPR	2306.15669v1	by4	检测	1014	cvf	candidate	?	b-archive	b53144d56d26
+513	c6a318904d85e	CVPR	2308.16876v2	by4	视频	38961	cvf	candidate	?	additions	972d12df993d
+514	cff148cc536f7	CVPR	2312.16145v2	by4	生成与编辑	2173	cvf	candidate	?	b-archive	f2ee30ebd4ab
+515	c1176eb43eb80	CVPR	2403.12202v1	by4	3D 视觉	1678	cvf	candidate	?	b-archive	0967f1fe7764
+516	cc2a1d5153b5d	CVPR	2303.16990v2	by4	检测	700	cvf	candidate	?	b-archive	31a0cc0dc766
+517	c092cc98e59be	CVPR	2307.06949v2	by4	生成与编辑	2370	cvf	candidate	?	b-archive	11e922acea62
+518	c18df210c1506	CVPR	2312.05941v2	by4	3D 视觉	2621	cvf	candidate	?	b-archive	7b87ad9a763c
+519	c00a8782cc2a8	CVPR	2403.19904v1	by4	检测	2037	cvf	candidate	?	b-archive	db57af98eb2d
+520	c0aa0d67467c1	CVPR	2311.18828v4	by4	生成与编辑	1312	cvf	candidate	?	b-archive	95c9610c167d
+521	c190357fda573	CVPR	2312.03203v3	by4	3D 视觉	1447	cvf	candidate	?	b-archive	098dcb608825
+522	c300abd4bd672	CVPR	2401.03989v1	by4	检测	2807	cvf	candidate	?	b-archive	c9b4ba31f410
+523	c1ca1a7c7eaa8	CVPR	2311.16711v2	by4	生成与编辑	2669	cvf	candidate	?	b-archive	c7d1601cb133
+524	c242801d90eaa	CVPR	2403.17801v2	by4	3D 视觉	2008	cvf	candidate	?	b-archive	927c9c000157
+525	c3e5ae5342a03	CVPR	2404.18873v1	by4	检测	1370	cvf	candidate	?	b-archive	951a763fd188
+526	c1e0019ac40f3	CVPR	2308.11408v3	by4	生成与编辑	397	cvf	candidate	?	b-archive	1af2d7d8584f
+527	c2a58789264d9	CVPR	2312.15980v1	by4	3D 视觉	934	cvf	candidate	?	b-archive	1a81f30e205d
+528	c8f698a41e568	CVPR	2404.16622v1	by4	检测	1868	cvf	candidate	?	b-archive	cceb0e65f5c1
+529	c5d63d8aaf09f	CVPR	2306.04744v3	by4	生成与编辑	2471	cvf	candidate	?	b-archive	66be1f30be4a
+530	c31464ffe5a68	CVPR	2404.02686v1	by4	3D 视觉	1985	cvf	candidate	?	b-archive	abf0135a2ba2
+531	cc6b6273bbbbe	CVPR	2403.09124v2	by4	检测	2566	cvf	candidate	?	b-archive	51e199a6a7e8
+532	c62cbc2cf0bce	CVPR	2311.16468v1	by4	生成与编辑	2135	cvf	candidate	?	b-archive	61e34ff1773c
+533	c388794a5fba8	CVPR	2403.18575v1	by4	3D 视觉	262	cvf	candidate	?	b-archive	94304479e6a2
+534	c65365f9451ad	CVPR	2311.14897v3	by4	检测	1099	cvf	candidate	?	b-archive	703ae9c6b6e7
+535	c6a45432b3399	CVPR	2311.16495v2	by4	生成与编辑	2199	cvf	candidate	?	b-archive	0863de9439ce
+536	c39802fb12342	CVPR	2404.11590v2	by4	3D 视觉	1261	cvf	candidate	?	b-archive	8961ceac3a96
+537	c7f8b2d79a7aa	CVPR	2403.20254v1	cc0	检测	848	cvf	candidate	?	b-archive	dfde26cc0dfd
+538	c78c03e377222	CVPR	2311.15744v1	by4	生成与编辑	1130	cvf	candidate	?	b-archive	68331238e028
+539	c3a368bdaf72c	CVPR	2312.14198v2	by4	3D 视觉	1607	cvf	candidate	?	b-archive	0975886177f4
+540	c043de080ebe7	CVPR	2312.06420v2	by4	检测	2653	cvf	candidate	?	b-archive	c1ff783f7aa9
+541	c7a02df0d13df	CVPR	2311.17901v1	by4	生成与编辑	2316	cvf	candidate	?	b-archive	95a69ce41cf6
+542	c3f3b2518ae1f	CVPR	2404.04104v2	by4	3D 视觉	2717	cvf	candidate	?	b-archive	584ce35c6e4b
+543	c97527ac188b0	CVPR	2311.17009v2	by4	生成与编辑	152	cvf	candidate	?	b-archive	0efb0b242540
+544	c452620b74d8a	CVPR	2404.06337v1	by4	3D 视觉	2745	cvf	candidate	?	b-archive	6852ca87b996
+545	cbe815316f1ee	CVPR	2311.16498v1	by4	生成与编辑	1096	cvf	candidate	?	b-archive	8cbc80711ba4
+546	c4ea02eec70c3	CVPR	2309.03185v1	by4	3D 视觉	1662	cvf	candidate	?	b-archive	255401e9a801
+547	cc8016b077854	CVPR	2311.18257v1	by4	生成与编辑	2521	cvf	candidate	?	b-archive	f6f8f3ce9e5f
+548	c51bf31d52e87	CVPR	2402.18920v5	by4	3D 视觉	2817	cvf	candidate	?	b-archive	063e93054e64
+549	cd364c191eede	CVPR	2311.16973v2	by4	生成与编辑	186	cvf	candidate	?	b-archive	9201843b3139
+550	c528fbabe26c6	CVPR	2401.01702v1	by4	3D 视觉	1050	cvf	candidate	?	b-archive	610693691f95
+551	c3e3b37fd6c8f	CVPR	2403.03890v1	by4	生成与编辑	489	cvf	candidate	?	b-archive	054576031ae0
+552	c57a57f475093	CVPR	2404.14410v1	by4	3D 视觉	1628	cvf	candidate	?	b-archive	e88043b6ee31
+553	c582a139895ec	CVPR	2312.09246v1	by4	3D 视觉	2343	cvf	candidate	?	b-archive	6af32500bdb6
+554	c198b40b0ec3f	CVPR	2406.04032v1	by4	生成与编辑	256	cvf	candidate	?	b-archive	d0b636646906
+555	c59248ef95072	CVPR	2403.03896v1	by4	3D 视觉	2493	cvf	candidate	?	b-archive	6354a2d99f2f
+556	c1f47e4c535ae	CVPR	2312.10240v2	by4	生成与编辑	2101	cvf	candidate	?	b-archive	6337af2f75b9
+557	c5dab272567f9	CVPR	2402.08876v2	by4	3D 视觉	418	cvf	candidate	?	b-archive	e568f82f7fb5
+558	c27273ec352f6	CVPR	2405.16925v1	by4	生成与编辑	446	cvf	candidate	?	b-archive	2e2008bfcc68
+559	c600d9116aa6f	CVPR	2404.02185v1	by4	3D 视觉	487	cvf	candidate	?	b-archive	eb5d6ce90d64
+560	c27fc3f118f25	CVPR	2402.09812v2	by4	生成与编辑	2123	cvf	candidate	?	b-archive	36e11bf5c57e
+561	c611466bf97ac	CVPR	2404.07474v1	by4	3D 视觉	208	cvf	candidate	?	b-archive	2ff7060540f1
+562	c2e246b9f6104	CVPR	2312.05208v1	by4	生成与编辑	1300	cvf	candidate	?	b-archive	9407afcd67c0
+563	c61c6b70b4931	CVPR	2404.00915v2	by4	3D 视觉	2584	cvf	candidate	?	b-archive	4bc5fd31ac10
+564	c3c05a5072cb1	CVPR	2402.17275v2	by4	生成与编辑	2556	cvf	candidate	?	b-archive	edd3b54bca51
+565	c628f0079597e	CVPR	2403.19314v2	by4	3D 视觉	2294	cvf	candidate	?	b-archive	04514728e2ba
+566	c4eac952f261b	CVPR	2404.12383v1	by4	生成与编辑	237	cvf	candidate	?	b-archive	a0a9a6adfa56
+567	c64dac5b6fef0	CVPR	2405.07784v1	by4	3D 视觉	2541	cvf	candidate	?	b-archive	56cc14df774c
+568	c594629799fc4	CVPR	2312.04655v1	by4	生成与编辑	209	cvf	candidate	?	b-archive	46b83bb6d1de
+569	c6d4b9755b794	CVPR	2405.19833v1	by4	3D 视觉	2481	cvf	candidate	?	b-archive	60dfe28fdec8
+570	c5c5889dbc987	CVPR	2401.10224v3	by4	生成与编辑	1956	cvf	candidate	?	b-archive	f72a31dace60
+571	c6e71d17a8a61	CVPR	2406.08839v1	by4	3D 视觉	1508	cvf	candidate	?	b-archive	96ac93fdc7ef
+572	c64d0311cd211	CVPR	2404.03477v1	by4	生成与编辑	395	cvf	candidate	?	b-archive	999ed643d6aa
+573	c80b87bad6b23	CVPR	2404.03183v1	by4	3D 视觉	2824	cvf	candidate	?	b-archive	40b3e76d5daf
+574	c6815927d9c2e	CVPR	2403.00274v2	by4	生成与编辑	581	cvf	candidate	?	b-archive	edb963d65696
+575	c8e4beb487330	CVPR	2402.17351v2	by4	3D 视觉	958	cvf	candidate	?	b-archive	bbfc492f5ec7
+576	c698e89cc978a	CVPR	2404.01243v1	by4	生成与编辑	2064	cvf	candidate	?	b-archive	7563564d6a3f
+577	ca51df67c2b5e	CVPR	2404.03635v4	by4	3D 视觉	2019	cvf	candidate	?	b-archive	60d426adb04f
+578	c7b70675110fb	CVPR	2404.02152v1	by4	生成与编辑	1137	cvf	candidate	?	b-archive	611f90e2be3f
+579	ca9f59e633599	CVPR	2403.17879v1	by4	3D 视觉	1053	cvf	candidate	?	b-archive	111b3ba5e25a
+580	c801bf736c419	CVPR	2405.20786v2	by4	生成与编辑	889	cvf	candidate	?	b-archive	776820c45554
+581	cae5e8a318ad4	CVPR	2312.02244v3	by4	3D 视觉	1510	cvf	candidate	?	b-archive	40e3eb119e50
+582	c84a4e16bf4cf	CVPR	2403.15330v1	by4	生成与编辑	1856	cvf	candidate	?	b-archive	3f6f855d121a
+583	cb514816a26fc	CVPR	2312.04547v1	by4	3D 视觉	806	cvf	candidate	?	b-archive	69b2b44763b3
+584	c8e7a677cbe13	CVPR	2403.18551v2	by4	生成与编辑	1098	cvf	candidate	?	b-archive	b882f3a4d189
+585	cb778008a5e8c	CVPR	2403.16897v1	by4	3D 视觉	1659	cvf	candidate	?	b-archive	1a1f378ebd6a
+586	c91b048821fa9	CVPR	2403.02041v2	by4	生成与编辑	909	cvf	candidate	?	b-archive	891f82a04280
+587	cb8bc12d283c5	CVPR	2401.06116v1	by4	3D 视觉	2100	cvf	candidate	?	b-archive	1c6b123c0074
+588	c95e2766d1ff6	CVPR	2403.19964v3	by4	生成与编辑	314	cvf	candidate	?	b-archive	3f25a31cedc9
+589	cbbb3d38abcfe	CVPR	2404.02155v2	by4	3D 视觉	1333	cvf	candidate	?	b-archive	00371a45ce16
+590	cab17664786a3	CVPR	2406.08292v1	by4	生成与编辑	181	cvf	candidate	?	b-archive	48fd9d220620
+591	cbe4265b8e68c	CVPR	2404.06270v2	by4	3D 视觉	1075	cvf	candidate	?	b-archive	9e45aa397c48
+592	cb356f999b5e7	CVPR	2403.18186v2	by4	生成与编辑	2535	cvf	candidate	?	b-archive	5386bb77193d
+593	cc79df7e52bf5	CVPR	2404.00931v1	by4	3D 视觉	2373	cvf	candidate	?	b-archive	4e1a601767b9
+594	cbf37d8acf466	CVPR	2312.07063v3	by4	生成与编辑	362	cvf	candidate	?	b-archive	5db6b88bf906
+595	ccef3c9bd1ee4	CVPR	2312.10118v1	by4	3D 视觉	1717	cvf	candidate	?	b-archive	8a1cb0204fe1
+596	ccc28aa81525f	CVPR	2312.13314v2	by4	生成与编辑	2256	cvf	candidate	?	b-archive	19eed3105b98
+597	ccf28b2b44f34	CVPR	2304.09704v2	by4	3D 视觉	2466	cvf	candidate	?	b-archive	8cc1433b22e2
+598	cd57c76d27544	CVPR	2312.02109v2	by4	生成与编辑	2198	cvf	candidate	?	b-archive	744da73a10ad
+599	cd311880a92f6	CVPR	2312.00690v4	by4	3D 视觉	2439	cvf	candidate	?	b-archive	23efe0293a71
+600	cd8de07daf8fe	CVPR	2312.02133v2	by4	生成与编辑	688	cvf	candidate	?	b-archive	aa5e57a27819
+601	cd8d94cf2de53	CVPR	2312.07531v2	by4	3D 视觉	1373	cvf	candidate	?	b-archive	c174f28091cf
+602	cda4dd8207a28	CVPR	2405.01356v1	by4	生成与编辑	169	cvf	candidate	?	b-archive	9d38f28ff5ee
+603	cdda444c9cb96	CVPR	2312.04565v2	by4	3D 视觉	1739	cvf	candidate	?	b-archive	d0aee66dc7eb
+604	cde197854bbe5	CVPR	2312.04364v2	by4	生成与编辑	2363	cvf	candidate	?	b-archive	17a2514ecc88
+605	cdec3fc6c7206	CVPR	2403.17301v2	by4	3D 视觉	1175	cvf	candidate	?	b-archive	440d2b835813
+606	ce1cb49e4439e	CVPR	2401.12979v1	by4	生成与编辑	555	cvf	candidate	?	b-archive	3cfbf74c1e29
+607	ce477f26f024a	CVPR	2312.07526v2	by4	3D 视觉	1090	cvf	candidate	?	b-archive	a22ef6dbe6fb
+608	cef797d7772a9	CVPR	2403.18920v1	by4	生成与编辑	749	cvf	candidate	?	b-archive	0b11695736b7
+609	ce5560845f02b	CVPR	2404.03652v1	by4	3D 视觉	834	cvf	candidate	?	b-archive	fda2acbba91a
+610	cefbe20573a44	CVPR	2403.19066v1	by4	生成与编辑	1516	cvf	candidate	?	b-archive	84c434705c87
+611	cea678a49c3b6	CVPR	2312.06358v2	by4	3D 视觉	1940	cvf	candidate	?	b-archive	d0d910bc044c
+612	cf0542f3d8f31	CVPR	2312.03045v2	by4	生成与编辑	717	cvf	candidate	?	b-archive	4d49654e3967
+613	ceab32ce88cbe	CVPR	2402.18771v2	by4	3D 视觉	2144	cvf	candidate	?	b-archive	4f4dca9eeddd
+614	c131bfab623d5	CVPR	2306.05427v2	by4	生成与编辑	398	cvf	candidate	?	b-archive	d3b1d0081368
+615	cee9c5eda5d02	CVPR	2403.01813v1	by4	3D 视觉	321	cvf	candidate	?	b-archive	add37e27722b
+616	cf34c9c8b70e1	CVPR	2311.18775v1	by4	生成与编辑	2351	cvf	candidate	?	b-archive	535100c81a5d
+617	cfc80579bfa79	CVPR	2406.18524v1	by4	3D 视觉	879	cvf	candidate	?	b-archive	e65a675ba26a
+618	c712a3ea5a348	CVPR	2404.03999v1	by4	生成与编辑	1895	cvf	candidate	?	b-archive	e1a08d0fadc0
+619	cfe3bc5953d65	CVPR	2404.10603v2	by4	3D 视觉	1588	cvf	candidate	?	b-archive	5a6b0caa47ce
+620	c755df186cdcd	CVPR	2402.05408v2	by4	生成与编辑	835	cvf	candidate	?	b-archive	4800ad995cfe
+621	c94051b81e15b	CVPR	2303.12050v2	by4	3D 视觉	1923	cvf	candidate	?	b-archive	ecc24db04966
+622	c7864feb86657	CVPR	2404.01758v3	by4	生成与编辑	661	cvf	candidate	?	b-archive	1ae5d3982de2
+623	c1ad3a8574b3d	CVPR	2311.18482v1	by4	3D 视觉	2148	cvf	candidate	?	b-archive	4376d71b9b59
+624	ca6e50a98c423	CVPR	2401.10219v1	by4	生成与编辑	545	cvf	candidate	?	b-archive	b1e5fcb1160d
+625	c1fd27b1675ed	CVPR	2311.17082v3	by4	3D 视觉	1712	cvf	candidate	?	b-archive	bd9c5e827172
+626	cc8603c5f455c	CVPR	2404.02790v1	by4	生成与编辑	737	cvf	candidate	?	b-archive	8c89217750b3
+627	c3193ecaeb5d7	CVPR	2306.13325v4	by4	3D 视觉	2055	cvf	candidate	?	b-archive	1c816d99ce4d
+628	c48c978e2bdb1	CVPR	2303.06163v1	by4	3D 视觉	1564	cvf	candidate	?	b-archive	b9a7f312001d
+629	c61bb54cd5e0b	CVPR	2311.18651v1	by4	3D 视觉	1744	cvf	candidate	?	b-archive	8b468b826f78
+630	c6c0750d28f3e	CVPR	2309.16585v4	by4	3D 视觉	2360	cvf	candidate	?	b-archive	85d9da66928e
+631	cd410bb2f7cae	CVPR	2303.13514v3	by4	3D 视觉	244	cvf	candidate	?	b-archive	aed4c4791849
+632	cd463a16f4ed3	CVPR	2311.13187v2	by4	3D 视觉	312	cvf	candidate	?	b-archive	a3209566817f
+633	cf09abcd239d3	CVPR	2311.17857v1	by4	3D 视觉	154	cvf	candidate	?	b-archive	b906e834da62
+634	cf1f0d82596b5	CVPR	2311.17984v2	by4	3D 视觉	390	cvf	candidate	?	b-archive	0550bf771915
+635	c05bff82a30c8	CVPR	2403.08770v1	by4	3D 视觉	2519	cvf	candidate	?	b-archive	9b8d42f778a1
+636	c12a1867e9d39	CVPR	2403.09050v1	cc0	3D 视觉	856	cvf	candidate	?	b-archive	8544bbd99cc7
+637	c3cac90403da6	CVPR	2403.01517v2	by4	3D 视觉	884	cvf	candidate	?	b-archive	8b531b789697
+638	c8ab3df617f7e	CVPR	2403.17719v2	by4	3D 视觉	1416	cvf	candidate	?	b-archive	6a8783294bfe
+639	c949492a5396a	CVPR	2403.20018v1	by4	3D 视觉	286	cvf	candidate	?	b-archive	2785e9160474
+640	c94d2c033dcb0	CVPR	2406.04961v1	by4	3D 视觉	1550	cvf	candidate	?	b-archive	c5e883ba91b3
+641	cba818d45dad4	CVPR	2405.18715v2	by4	3D 视觉	1865	cvf	candidate	?	b-archive	2d160b6ec440
+642	cd2b4d8e1b378	CVPR	2402.18146v2	by4	3D 视觉	2808	cvf	candidate	?	b-archive	b9e7ef913a89
+643	cf274b326b7be	CVPR	2402.10636v2	by4	3D 视觉	2416	cvf	candidate	?	b-archive	d8cb401b8fdc
+644	c60286ac4fdca	CVPR	2403.16080v3	by4	3D 视觉	2053	cvf	candidate	?	b-archive	8559c84b9330
+645	c6c6984c96780	CVPR	2311.12588v3	by4	3D 视觉	1578	cvf	candidate	?	b-archive	0a9b3bf34360
+646	cc0119ec3b746	CVPR	2311.17663v3	by4	3D 视觉	188	cvf	candidate	?	b-archive	1147bfab1297
+647	c9366c9cdd55a	CVPR	2402.05235v1	by4	3D 视觉	841	review	manual	?	b-archive	76f3b2ba95c8
+648	c626b1a1fa894	CVPR	2403.00272v1	by4	分类与识别	1757	review	manual	?	b-archive	a5f44bafccb8
+649	c8e147d7f7767	CVPR	2507.13364v1	by4	多模态视觉	1389	cvf	manual	?	b-archive	eb62103d9cdc
+650	ccf828a0b3b40	ACM MM	2409.04714v1	by4	分割	27561	review	manual	?	b-journals	66934284c0b2
+651	c94c4eab665ee	ACM MM	2503.20436v1	by4	分类与识别	27158	exact	manual	?	b-journals	66232bc42ac7
+652	cc5a05120c202	TPAMI	2211.06797v3	by4	视频	29754	review	manual	?	b-journals	008442b45784
+653	c0ffcd98bf1bc	CVPR	2507.14559v1	by4	视觉基础模型	2827	cvf	manual	?	b-archive	3c882030f283
+654	c1f76522fd64b	CVPR	2402.18817v2	by4	视觉表征	1265	review	manual	?	b-archive	47a9087af6b0
+655	c9945c29eac2a	CVPR	2311.13612v2	by4	分类与识别	1981	review	manual	?	b-archive	fdbac6ae751e
+656	c56dde485bb2f	ACM MM	2511.18751v3	by4	多模态视觉	27146	exact	manual	?	b-journals	08615661897c
+657	ccf0fa1cfa491	ACM MM	2511.17103v1	by4	多模态视觉	27030	exact	manual	?	b-journals	9286c8f746aa
+658	c3e93719abf3e	TPAMI	2302.03640v4	by4	3D 视觉	29952	review	manual	?	b-journals	d6fb4aa88e3a
+659	c2ddd737591da	CVPR	2311.04257v2	by4	多模态视觉	1093	review	manual	?	b-archive	9a3cdee12d89
+660	cb1b2ac6ca8c4	CVPR	2311.15264v2	by4	视觉基础模型	2168	review	manual	?	b-archive	731242d7b35c
+661	cc63ac31623c2	CVPR	2501.05272v2	by4	分类与识别	386	cvf	manual	?	b-archive	02b0bcc62dc2
+662	c6b1a4f2a3f3c	TPAMI	2209.08263v3	by4	分割	29953	review	manual	?	b-journals	f4a7f02396ab
+663	c9410182acd19	CVPR	2308.10185v2	by4	视觉基础模型	2265	review	manual	?	b-archive	61160b3f85dd
+664	cb64123caf802	TPAMI	2209.07105v3	by4	3D 视觉	29680	review	manual	?	b-journals	15532583f2da

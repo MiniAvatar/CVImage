@@ -1,0 +1,807 @@
+c0952a5dbbc85	tasks	医学影像	分类与识别
+c003ed94c4da2	tasks	视觉基础模型	视觉表征
+c0bc79004bb6d	tasks	成像与压缩	多模态视觉
+c09932e85f195	tasks	医学影像	多模态视觉
+c1327f71d2140	tasks	具身与驾驶	多模态视觉
+c0059f3c74ff8	tasks	数据与评测	可靠视觉
+c2d3fdda0b199	tasks	医学影像	分类与识别
+c0e54e8cee19b	tasks	具身与驾驶	多模态视觉
+c1a441fe2f74c	tasks	具身与驾驶	多模态视觉
+cfba94259ee10	tasks	检测	多模态视觉
+cecbbda85ee1b	tasks	分割	视频	视觉基础模型
+c64224eedf303	tasks	3D 视觉	生成与编辑
+c82263786cdd0	tasks	3D 视觉	分割
+c435dc82d1b96	tasks	生成与编辑	遥感
+cd8ddd7dc890d	omit
+c36953cf441ee	tasks	3D 视觉	分类与识别
+c1c679f690d71	hold	网页工具调用，现有证据未显示视觉建模为主要任务
+c4745a9652a1d	omit	文本推理中的填空，未涉及图像修复
+c557a29cfb5fa	hold	生成决策序列，未建立视觉任务证据
+cecabd616f002	hold	软件操作基准，缺少视觉任务证据
+c224194ebe404	tasks	分类与识别	视觉表征
+c426ac0cb9eb3	tasks	生成与编辑	视觉基础模型
+cc30fd7a6248b	tasks	成像与压缩	图像复原
+c77af00c10377	tasks	多模态视觉	数据与评测	场景文字与文档
+c8c373b8f5a0b	omit	图1、2把两个时刻的大气多通道状态插值为中间时刻的温度场等变量，研究气象时间分辨率，未见图像采集或复原任务。
+c0d99941e5647	omit	摘要及图1使用ERA5再分析的历史大气状态预测后续云微物理浓度，评价为预报误差。未使用云图或卫星影像输入。
+c976a63bae75e	omit	图1把状态、动作、接触信息作为动力学训练数据。摘要强调触觉传感器与模拟器对齐，机器人照片用于示意，未见视觉观测参与。
+c0359f68baff5	omit	图1与摘要明确对齐脑电信号及音频，任务为听觉注意、听觉情绪识别和语音重建。谱图是声音表示，两种输入均非视觉。
+cb164f893e530	omit	摘要及图1明确将交通灯、车辆状态、运动和地图编码成离散序列，目标是仿真交通行为与强化学习，不生成场景图像。
+cfd598e7dc296	omit	图2与摘要从低密度脑电估计更高密度脑电信号。空间超分辨率指增加电极通道，头皮分布图为结果可视化。
+c04fcf13ef9a8	omit	摘要开头的图像与视频是背景。图1所示扩散作用于词元嵌入，实际目标为文本生成，未建立视觉任务。
+c2de66f20723a	omit	图2从历史轨迹经线性层和LSTM预测未来轨迹。图1和图3建模空间关系与轨迹分布，未见视觉感知或像素级跟踪。
+c2e40af8241c2	omit	图2直接从历史行人坐标序列进行Koopman分解再预测未来轨迹，人物图标是示意，未使用摄像输入或视觉目标关联。
+c4ebe784f42eb	omit	图1明确用全双工收发信号辨认远端设备，图2为设备原型训练，分类对象和输入均无视觉模态。
+c12eea59f0e28	omit	图1–4和图8围绕多智能体博弈、对手行动预判与收敛曲线。图5是出口游戏的状态格，未处理视频或人体动作识别。
+c0396ca37671f	omit	摘要和图1、2、7、8将点击等预测信号融合成排序分，评测会话间隔与留存率。短视频是搜索对象，未见视频内容建模。
+c5cc6836acff7	tasks	具身与驾驶
+c2d92ef73d992	omit	GEMA-Score 的 AAAI 版图 2 对照候选与参考报告，图 3 的 X 光和 CT 为病例背景，图 4 评估与放射科医生的评分相关性。作者早期预印本第 2 节也将各代理的输入限定为报告文本。未见模型直接读片或输出影像。会议版依据为本地缓存图注，在线全文受限。
+c2ab259d8d362	tasks	视觉表征
+c48d53ed727fb	tasks	多模态视觉
+c65442bc6eb67	tasks	多模态视觉	视频
+c97ee0b3308d5	tasks	多模态视觉	数据与评测
+c7dc0e74796db	tasks	多模态视觉	数据与评测
+c80b8adee1402	tasks	视频	生成与编辑
+ce91f6d4010fe	tasks	图像复原
+cfe4c6edb38f1	tasks	多模态视觉	数据与评测
+c176eb0bb0968	tasks	多模态视觉	分类与识别	数据与评测
+cf0c1bd4a4522	tasks	医学影像	多模态视觉
+c2b71c7889e02	tasks	多模态视觉	视觉基础模型
+c03ab72f0ffa0	tasks	场景文字与文档	分类与识别
+c7039566f2478	tasks	人体与姿态	3D 视觉	生成与编辑
+c4fd663cb5410	tasks	医学影像	数据与评测	多模态视觉
+c791379b34c1f	tasks	数据与评测	成像与压缩
+c191be4adb56c	tasks	场景文字与文档	多模态视觉
+c1e471333d39e	tasks	场景文字与文档
+c2740e6f20c7f	tasks	多模态视觉	分类与识别
+c08d48e40db43	tasks	具身与驾驶	多模态视觉	视频
+c111ac200cd3a	tasks	分类与识别	可靠视觉
+c2f83cdd85151	tasks	3D 视觉	生成与编辑	数据与评测
+c3f0bbd6527be	tasks	多模态视觉	分类与识别
+c47ae97dae4a1	tasks	医学影像	分类与识别
+c5864f7f5b699	tasks	可靠视觉	多模态视觉
+c605c6395795f	tasks	遥感	分割
+c63720924ea2a	tasks	可靠视觉	分类与识别
+c65e69e55bc17	tasks	多模态视觉	分类与识别
+c74815c3c90bd	tasks	具身与驾驶	多模态视觉
+c776a8b483e63	tasks	多模态视觉	可靠视觉
+c7bd60049823c	tasks	生成与编辑	分类与识别
+c8b30454ccb4a	tasks	多模态视觉
+ccd4eb5c48e62	tasks	具身与驾驶	人体与姿态	3D 视觉
+ce0a46946270c	tasks	检测	多模态视觉	3D 视觉	可靠视觉
+cece8accc6ff8	tasks	视觉表征	3D 视觉
+cfc420c511deb	tasks	多模态视觉	视频
+c24b7c881569c	tasks	生成与编辑	图像复原	医学影像
+c5693fcc92480	tasks	具身与驾驶
+c649b366699a1	tasks	多模态视觉	场景文字与文档
+c6e63af620c59	tasks	医学影像	生成与编辑
+c831860defa22	tasks	遥感	视觉表征
+c87b2d1e1e37c	tasks	3D 视觉	成像与压缩	医学影像
+c951fcdabfa5c	tasks	数据与评测	3D 视觉
+cd5578cb26c5d	tasks	医学影像	分类与识别
+ce432db5eaf16	tasks	图像复原	医学影像
+cfda0d9f8a23b	tasks	分类与识别	可靠视觉
+c1bd7199902d2	tasks	人体与姿态	3D 视觉	生成与编辑
+c402f4c466f4d	tasks	具身与驾驶
+ccc3923e09ca5	tasks	视频	人体与姿态	跟踪
+c4b941aca2e84	tasks	分类与识别	视觉表征
+c226b65820ea4	tasks	视频	多模态视觉	人体与姿态
+c00389be5954c	tasks	具身与驾驶	多模态视觉
+c3f4045b29116	tasks	多模态视觉	具身与驾驶	数据与评测
+c45d52d9181eb	tasks	视频	生成与编辑
+c4e1dcbf5b839	tasks	视频	多模态视觉
+c7dbcf1d447c2	tasks	生成与编辑
+cc5f24fea1459	tasks	视频	生成与编辑	3D 视觉
+cf05ba25296f4	tasks	生成与编辑	3D 视觉
+c1356d6ba485e	tasks	视频	分类与识别
+c4cc45d6d7816	tasks	分类与识别	分割	可靠视觉
+c0b73178f5068	tasks	具身与驾驶
+c146e4b7ed361	tasks	医学影像	视频	多模态视觉
+c19a4d2fbf200	tasks	视觉表征
+c2e4f60312ebc	tasks	医学影像	分类与识别
+ca871c465e7a1	tasks	具身与驾驶	跟踪
+c182ebe87c54a	tasks	医学影像	分类与识别
+c2300a1c05564	tasks	医学影像	视觉表征
+c35ee8d1ce760	tasks	医学影像	多模态视觉	可靠视觉
+cb7cc00c04b8f	tasks	场景文字与文档	多模态视觉
+cc723fe534db0	tasks	遥感	视觉基础模型	数据与评测	可靠视觉
+c931ee54db2c8	tasks	具身与驾驶	多模态视觉
+c3d37fd2eebdf	tasks	分割	数据与评测
+cbf9960363dbd	tasks	多模态视觉	可靠视觉
+c0188bc4b9b62	tasks	3D 视觉	人体与姿态
+c0a6939f56402	tasks	3D 视觉	人体与姿态
+c13bfde17b4bb	tasks	成像与压缩	分割
+c1759deff1d9c	tasks	成像与压缩	分割
+c3d8e4d691486	tasks	图像复原	生成与编辑
+c4cd1eb52a2a3	tasks	检测	视觉表征
+c69f73b4edab1	tasks	检测	可靠视觉	具身与驾驶
+c7451bb96ed8a	tasks	成像与压缩	视频	数据与评测
+c7676deaa104e	tasks	多模态视觉	视觉表征
+c7ad7199c8d6c	tasks	生成与编辑	分割	具身与驾驶
+c891255d40dc2	tasks	3D 视觉	成像与压缩
+c92756ebe0307	tasks	跟踪	数据与评测
+cb0c4a89904fb	tasks	成像与压缩	图像复原
+cb3b26bc42b29	tasks	3D 视觉	多模态视觉	生成与编辑
+cd71c98a8cfac	tasks	可靠视觉	具身与驾驶
+cd7c628e79b0b	tasks	医学影像	3D 视觉
+cebdf0532b3c7	tasks	3D 视觉	成像与压缩
+cfb8d8db53796	tasks	3D 视觉	跟踪
+cfdab34bb6758	tasks	成像与压缩	3D 视觉	检测
+cff22ad2c534c	tasks	医学影像	生成与编辑
+c778f9121b5f5	omit	BraVista 将多通道脑电绘制成图输入 VLM。正文数据集部分列 TUAB 异常检测、SEED 情绪识别、HMC 睡眠分期和 EEGMAT 认知负荷，均以脑电为观测，未独立评测视觉任务。
+cfcaa4580f450	omit	DramaFlow 题名属于视频制作，作者括注明确录用在独立会议 IAAI-27。首投 UTC 月份与 arXiv 编号月份不同，均在 2026 年。
+c712943225523	tasks	多模态视觉	可靠视觉
+c837451884e53	hold	视频与几何建模相关，但只有 Journal-ref 写 AAAI 2027，未写录用或论文集。
+cee1a94ddb202	hold	HDR 视频质量评估相关，Journal-ref 仅列会议全称与年份，备注只写类型和页数。同团队另有 HDR 视频压缩工作，此篇目标为质量评估，分列。
+c49bb68d7595c	hold	仅标 AAAI 2027 main conference，缺录用措辞，任务为动作捕捉与机器人控制，影像用途也待核。
+c3d7f9b4bef3d	tasks	视频	检测	生成与编辑
+ccbc564b039b9	tasks	可靠视觉	检测
+c8c1a71da0b92	omit	Deer AI 涉及航拍检测，作者明确写明 IAAI Emerging Applications 分会。
+c6d654e3311b9	tasks	医学影像	多模态视觉	分类与识别
+c8b29cf6a39b4	hold	视频流模型相关，备注仅列 AAAI’27 Main Conference，缺录用或论文集陈述。
+ca749956c20b8	hold	平面图几何重建相关，备注仅列页数、会名及主技术轨道，缺录用或论文集陈述。
+c379bb323754d	omit	image-capped 指有限迹映射的像集上界，摘要研究脉冲网络表达能力，未呈现视觉任务。
+c5d69b8e8d1c6	omit	GPDNet 在关节位置或角度与表面肌电之间互推，摘要所述任务不涉及视觉感知或图像生成。
+c1c37c8ce2460	omit	GeoFAR 仅超分辨气象数值再分析场 ERA5 与 CERRA，没有影像采集或视觉评测，见图 1、6、7。
+c3f57aa456fd0	omit	CorrectionPlanner 图 3 与策略描述以场景运动历史和地图导航为条件，生成或修正自车运动 token。Waymax 与 nuPlan 评估规划和碰撞，未见影像观测分支。
+c687d90df6509	omit	MFTraj 图 2 和摘要明确以目标车与周边车的位置、行为轨迹构图，图 4 为 NGSIM 轨迹展示。预测对象为坐标序列，未做视觉跟踪。
+c693d2c9b7aa0	omit	摘要以 21 种序列模型评测粉末 X 射线衍射谱，图 1 为两种晶体的谱线，目标为晶体对称类与空间群识别。XRD 在这里是衍射序列。
+c765d4a271faf	tasks	具身与驾驶	3D 视觉
+c14801a75334b	tasks	可靠视觉	分类与识别
+c24f0439d25f7	tasks	具身与驾驶	检测	视觉表征
+c3007ccc5c7ff	tasks	人体与姿态	多模态视觉
+ce9b3fee3c7c5	tasks	可靠视觉	分类与识别	视觉表征
+c02069c03a5dc	tasks	分类与识别	视觉表征
+c02aa477eecfb	tasks	成像与压缩	图像复原
+c02cf6fd9f9d3	tasks	医学影像	分割	视觉表征
+c0517fce6a652	tasks	医学影像	分割
+c06366df93ead	tasks	图像复原	成像与压缩
+c08fa8dce51a5	tasks	遥感	图像复原	视觉表征
+c1128b21d2282	tasks	视频
+c160f57367786	tasks	多模态视觉	视觉表征
+c1b852d0f035a	tasks	场景文字与文档	生成与编辑
+c1ff711032b25	tasks	跟踪	可靠视觉	视觉表征
+c2138e261016d	tasks	检测	多模态视觉
+c22658eb5d7cd	tasks	3D 视觉
+c2bb2f8f0a0a0	tasks	分类与识别	视觉表征
+c4facf914f9d8	tasks	多模态视觉
+c5091e815bdea	tasks	具身与驾驶	视觉表征
+c530a3b225fd5	tasks	视觉表征	图像复原
+c53da6699b9f8	tasks	视觉表征	分类与识别
+c590d71d19ef5	tasks	人体与姿态	生成与编辑
+c605f894e9f94	tasks	分类与识别	可靠视觉
+c65ae3e3214f1	tasks	医学影像	可靠视觉
+c7536c8424ef0	tasks	视觉表征
+c757da164d06d	tasks	场景文字与文档	数据与评测	生成与编辑
+c79eed1f41dbb	tasks	成像与压缩
+c840c461b9166	tasks	遥感	图像复原
+c9e24b0f01ad0	tasks	分类与识别
+ca2800ca66ca1	tasks	人体与姿态	3D 视觉
+cc96d8877d31a	tasks	3D 视觉	生成与编辑
+ce7f13e209bb5	tasks	医学影像	生成与编辑
+cf1c8b124ac58	tasks	跟踪	多模态视觉
+c3d6c5847deeb	tasks	检测	多模态视觉
+c4ca0f4df1ee5	omit	出版社摘要及图 1 在染色体 Hi-C 接触矩阵上预测后续基因组结构，以 GenomeDISCO 等评分。光流用来外推接触频次，不处理相机视频。
+c8276dcf613d3	omit	摘要以接收的无线电频谱为输入，RF-NeRF 通过射线追踪重建频谱，目标是射频室内定位。未使用图像观测或预测可见外观。
+cbcf636149d42	omit	论文第 1 页说明动作序列来自 WiFi 和惯性传感器等非视觉传感器，输出时序动作区间。这里的检测不指画面内目标。
+cbeb3f3cca99c	omit	PubMed 正式摘要描述六个微型伺服电机模拟接触、滑动与皮肤拉伸，虚拟物体曲率驱动指尖触觉反馈。无图像采集、视觉识别或重建任务。
+cbfa9c05cdead	omit	HDSim 的驾驶风格模型生成交通参与者行为。表 3 测风格识别，图 5 展示仿真中的事故案例，未将图像感知或图像生成列为研究任务。
+cc05732d7f885	omit	摘要及实验介绍以可穿戴设备的 IMU 运动测量和传感器上下文做零样本动作识别，未使用动作视频。
+ccf6b17c2a61e	omit	摘要把驾驶日志里的车辆、行人和骑行者轨迹离散成运动 token，学习多主体交互仿真。未生成镜头画面或从图像跟踪目标。
+c94658849716f	omit	摘要仅讨论语音和非语音音频组合下的音频语言模型安全评估，多模态指声音与语言。
+c29d36913909f	omit	EMBridge 论文方法段说明以姿态嵌入指导可穿戴肌电手势分类，图像视频只在背景中列举。实际跨模态对齐使用肌电和手部运动姿态，未评测视觉输入。
+cc0ba289a8605	omit	MIGC-CMamba 摘要写明将原始时序转成图像再建模，评测的是交通流预测。并无监控图像或独立视觉任务。
+c10d332061cae	omit	作者摘要给出语音 4 kHz 到 24 kHz 的上采样及频谱距离。超分辨率作用于音频采样率。
+c531faeedd335	omit	RespiraMFM 作者摘要将呼吸声与患者病史、症状文本对齐，诊断任务未涉及胸片或其他成像。
+c6a892c2b9477	omit	摘要明确把低采样率波形上采样为高采样率波形。桥模型处理音频超分辨率。
+c6fe2723dcd53	omit	VoiceRadar 论文首页明确从音频信号提取细微频率变化判别声音真伪，未指向人脸或视频伪造。
+c78e5203ccbc6	omit	作者摘要使用音频与文本进行双向检索，困难负样本判别也围绕文本查询和声音，未涉及图文检索。
+c8577927d7ce7	omit	作者项目说明研究远程混合现实谈话中的房间声学与共在感。Codec Avatars 是会话展示环境，研究对象为声音条件对主观体验的影响。
+c8b7ae4153da8	omit	ACM 摘要列 VAE 波形模块、U-Net 频谱模块和注意力融合，目标为声音信号超分辨率。频谱是音频内部表示。
+c91d21740adf7	omit	作者摘要和基准按合成语音与语音识伪器比较，研究对象是语音深伪检测，未见视频或人脸输入。
+ccaf8191ff88d	omit	可检索摘要列出声学合成模型、语音身份相似度和词错误率，PhonoFence 面向音素扰动与声音伪造，无视觉伪造任务证据。
+c488bbdfa7ae3	omit	摘要从颅内电极信号解码尝试书写的文字，以语言模型解码后的词错误率评估。未识别书写图像或扫描文档。
+cc151dd1942ae	omit	MC² 正文表 1 用 PDEZoo 的解析真值评测椭圆 PDE 数值解。第 6 节将路径追踪渲染列为潜在用途，未列为图像或视图实验。
+ccc1a471051eb	omit	PubMed 正式摘要写明用智能手表在接触物体和状态切换时提供短振动。event-based 指交互事件，非事件相机。
+cc44e7cae57e8	omit	摘要明确把稳态计算流体力学求解改写成缺失区域填充。观测与目标均为流场量，未展示真实影像修补。
+c39aeac29f8d0	omit	摘要研究原始波形空间的音频生成及声学编码，无图像或视频条件证据。
+cb37ecd9c7843	omit	摘要说明高斯表示作为神经音频编解码瓶颈压缩波形，未做三维场景重建或渲染。
+c5c65aaa49c7d	omit	摘要所述输入是麦克风阵列的多通道音频及麦克风坐标，评测声源定位与定向转写，空间推理不含视觉。
+c5d4e37a843ea	omit	摘要分析语言模型各层如何传递和提取上下文特征。Talking Heads 指注意力头，未研究人脸或说话人视频。
+c10908ff624c9	omit	BehaviorGPT 摘要以历史和未来轨迹构建交通参与者行为仿真，预测运动片段。未出现图像感知或视频预测任务。
+c1920738f2f9e	omit	NeurIPS 完整摘要明确 TrajImpute 模拟轨迹坐标缺失，评测插补与轨迹预测。未评价从画面中检测或跟踪行人。
+c91f49317bb60	omit	CausalMoE 正文图 2、3 和 Time Series to Image 段将 VAR 与 Lorenz-96 序列插值成图，视觉 token 由历史数值确定，目标是格兰杰因果图。
+c9630f9b55601	omit	CalM 摘要明确仅训练于神经元钙信号曲线，进行神经群体动力学预测和行为解码。上游钙成像未作为图像输入模型。
+cb0cb64759206	omit	ITPNet 作者摘要以两个已观测位置进行瞬时轨迹预测，在 Argoverse 和 nuScenes 上评测，未将相机或点云作为感知输入。
+cd91ad3ec48de	omit	NeuroNTP 摘要说明采用 EEG 波形、导联空间几何和临床文本检测与预测癫痫发作，不含影像。
+c7caf9c017bc1	hold	GRASP 摘要指向大气降尺度及结构约束，现有文字没有列出成像来源。请核对变量表，若为再分析气象数值场则排除。具身与驾驶标签应去掉。
+cf0f5560c7dbc	hold	SeamPose 摘要仅见衣缝电容测量与三维关节位置误差，未见相机输入。与三维人体重建边界相邻，若只按传感姿态序列评测则排除。
+c0865efa7e98b	hold	作者用稀疏 VR 传感信号预测身体姿态图缺失结点。需区分关节时序补全和带可视网格的人体重建，摘要未说明有无图像观测。
+cd1b27c095b05	tasks	遥感	生成与编辑
+c770fde0bbb81	tasks	具身与驾驶	多模态视觉
+ccca3a9db3eb5	tasks	遥感	成像与压缩
+c7469d1ee9eed	tasks	视频	多模态视觉	生成与编辑
+cdaa7750b5f69	tasks	多模态视觉	人体与姿态	分类与识别
+c9c3bb139378b	tasks	视频	多模态视觉	生成与编辑
+c22669c5dda1b	tasks	多模态视觉	3D 视觉	人体与姿态
+c988cb3ee52b0	tasks	场景文字与文档	多模态视觉	分类与识别
+c01c1b7736dea	tasks	视频	人体与姿态	视觉表征
+cd576319d92f0	tasks	分类与识别	视觉表征
+cfebc2c99e709	tasks	人体与姿态	视频	多模态视觉	可靠视觉
+c37ab1795b65d	tasks	视频	多模态视觉
+c38eda3a981ae	tasks	多模态视觉
+c23d25f957e09	tasks	医学影像	分割	3D 视觉	视觉表征
+c06ca1ca7586e	omit	3D mesh simulation of physical deformation without a visual input or evaluation
+c9c9686a1b438	tasks	视觉表征	检测	分割	视觉基础模型
+c20229a2aa823	tasks	多模态视觉	数据与评测
+cb7df0a6c2003	tasks	场景文字与文档	分类与识别
+c08388eb7f412	tasks	生成与编辑	多模态视觉
+c0a6ae2e55193	tasks	成像与压缩	生成与编辑
+c12afa7757087	tasks	3D 视觉
+c138cf5cb7ca8	tasks	分类与识别	视觉表征
+c1393c1e22ec8	hold	摘要和入库图只涉及端云协同推测解码，尚缺视觉任务证据
+c14952dbf86a6	tasks	遥感	分割
+c1721160d3e3e	tasks	成像与压缩
+c19fe906cf665	omit	以大气变量作全球与区域数值天气预报，未见视觉输入或成像评测
+c216f40c01825	tasks	多模态视觉	场景文字与文档
+c2172fbb95a1e	tasks	具身与驾驶
+c306b7c70ce41	tasks	图像复原	成像与压缩
+c31368e46c713	hold	连续视觉 Transformer 用于算子学习，主评测为偏微分方程，尚缺主要视觉评测
+c346a12c98ff6	tasks	图像复原	视频
+c365fcf959339	tasks	可靠视觉	分类与识别
+c4390fc1526e9	tasks	生成与编辑	人体与姿态
+c46d921e6b729	tasks	视觉表征	分类与识别
+c57d38027640f	omit	运动想象脑电信号解码，无图像或视频评测
+c5bf7d022f5ad	tasks	医学影像
+c608366eeef6f	tasks	多模态视觉
+c6a57bce3eba9	tasks	分类与识别	3D 视觉	视觉表征
+c7687804d18c9	tasks	分类与识别	视觉表征
+c78ccf1d6db3c	tasks	分类与识别	视觉表征
+c7cf81dfb35bc	tasks	图像复原
+c982f8fb640e7	tasks	成像与压缩	图像复原
+ca3d609ac0947	tasks	分类与识别	视觉表征
+caa840f10427d	tasks	具身与驾驶
+cdec40aaf917c	tasks	遥感	图像复原
+c24f1630352f8	tasks	3D 视觉	视觉表征
+c57bd38f8481a	tasks	视频	多模态视觉	生成与编辑
+c0d248f1c9d5b	tasks	3D 视觉	生成与编辑
+c2a1c8fba4b3f	tasks	生成与编辑	视频
+c258685d911b5	tasks	具身与驾驶	视觉表征
+cbf92454bc086	tasks	视频	分类与识别	可靠视觉
+cc5d8bb9c2072	tasks	具身与驾驶	视觉表征
+cd0aace30938c	tasks	具身与驾驶	视频
+c7356416c4ce9	omit	图1、2说明以神经信号解码听觉注意，从混合语音中选择说话人并生成回答。三路输入为脑机信号、音频和文字问题。
+c6eed77e3b7bd	omit	摘要明确 AEMG 按被试和设备研究肌电表征泛化，图2输入多通道肌电信号并量化为词元，训练目标是信号和词元序列重建。
+c36dce43d6317	omit	摘要把文本叙事转换为因果拓扑并执行干预推理。图2评价 TempoCausal 的语言模型准确率。文档版面重排只提供方法灵感。
+cebc5ed4e266a	omit	摘要及图2明确给分子坐标加噪，预测物理力并计算去噪损失。任务是分子力建模，无视觉感知或三维场景任务。
+c9a5738277526	omit	摘要明确三路输入为心电记录、心电频谱和诊断报告。图1对齐心电时序和频谱，目标是心电诊断，未涉及医学影像。
+c63ef6e798bb1	omit	图1展示海洋预报，图2明确由前两时刻海洋状态按二阶马尔可夫过程预测未来状态。观测是数值场，评估海洋预报。
+ce097ff3eadb4	omit	摘要将电磁信号和文本配对，图1、2给出信号编码器和 EM-Bench 的脉冲参数估计及调制分类等评测，没有影像观测任务。
+c95956a452062	omit	题名明确为 Vision-Free，图2、4使用导航指令和 OpenStreetMap 节点，按可见范围过滤兴趣点并遍历路网。街景和底图用于示意，未作为模型观测。
+c4095b711f8a9	omit	摘要任务为异构图结构下的联邦公平性，图3按节点结构和客户端贡献调整本地训练及全局聚合，未设视觉任务。
+ce9bb48b3aa62	omit	摘要和图1、2把表面肌电信号映射到语言表征以识别动作，明确以肌电测量为输入。
+c68acfd9e77f2	omit	图2将酶序列、底物分子指纹与三维分子结构的图编码输入蛋白语言模型，输出酶动力学参数，研究分子性质回归。
+cb789c6a6fcc1	omit	摘要和图2研究语言模型逐词元师生蒸馏，教师验收候选词元。摘要列指令跟随、数学推理和代码任务，没有视觉任务证据。
+c502f1a5046ef	omit	图2中输入为历史车辆状态，风险指标和运动学约束补充变道意图与轨迹预测。没有相机、点云或视觉编码分支。
+c5e8e56c065da	omit	摘要和图2显示语言指令与结构化交通状态生成调度脚本，运动规划器输出控制量。研究对象为指令到车辆控制，无影像感知任务。
+c362bac5b2aa9	omit	图1仅对带时间戳的交互边做稀疏化和替换，图2以 MOOC、UCI、Enron 等网络的 MRR 评估动态图模型，图示节点并非图像观测。
+c47c6d29b5505	omit	摘要及图3以电路网表导出的五种图表示为输入，任务为布线长度、拥塞和布局预测。多视图指图节点或边的编码差异。
+ca192754f0bbb	omit	摘要优化语言代理组合及查询难度校正，图1、2输入是文本查询和工具列表，图2示例为文字概率题，图4报告 MATH 准确率。
+c3807afea198a	omit	FAKER-Air 摘要明确以 CMAQ–OBS 颗粒物浓度场做 48–120 小时预测，图4输入历史数值场并以 AQI 奖励优化预报，地图只展示数值分布。
+c051040f21589	omit	PvP 摘要和图3均指向人形机器人全身控制，本体状态和特权状态分别输入策略与价值编码器，输出策略和价值，未见视觉观测或三维姿态重建任务。
+c3c80d31e6cdc	omit	图1直接展示整段英语学院介绍及问卷，测试 The school 的文本共指、清晰度和语法，题名中的指代表达生成指语言表达，无图像定位对象。
+cf57d48e592e3	omit	图2标明两条分支均输入历史轨迹，一路处理其频谱，另一路处理原始序列，输出未来轨迹。街景作为示意，网络图及图注未给出图像编码路径。
+c1bb6a87e0573	omit	FedSDR 摘要和图3明确通过图神经网络对联邦节点和边做结构降噪，以邻接矩阵和图嵌入重连，研究对象为受损图结构。
+cd1395bc44a62	omit	MeteorPred 的 MP-Bench 配对多年气象数值和文本预警，图2输入经纬网格的时间与通道变量，回答地区天气事件问题，未使用影像输入。
+c6d952efdd43c	omit	NESTOR 摘要和图1、2说明以十二组偏微分方程数据预测后续数值解。图像级专家指在整个物理场上选择算子，任务是数值模拟。
+c6bf63d440dcf	omit	摘要说明以一年交互历史和短视频三级类别为依据，图1至4分析类别层级、覆盖与用户比例，研究推荐信息茧房，未分析画面。
+c19606e617cd6	omit	图1用执法记录仪对话转录训练尊重程度评分，图6训练和评测提示明确只依据转录文本。图3视频画面属于标注平台，模型任务是文本评分与理由生成。
+c03e7f9eec230	tasks	生成与编辑
+c0b57476af3a5	tasks	分类与识别	可靠视觉
+c190d883d66c2	tasks	视频
+c372daa7d7152	tasks	分类与识别	视觉表征
+c5096f798d087	tasks	分类与识别	可靠视觉
+c5b0267c901cd	tasks	生成与编辑
+c5f196ee1d92f	tasks	视觉基础模型
+c63a5f91a0862	tasks	具身与驾驶
+c719bcca93e49	tasks	3D 视觉
+c71c1e7a7773b	tasks	医学影像	视觉表征
+c75f3cfcc58fd	tasks	视频	视觉表征
+c84b5f7068d44	tasks	生成与编辑
+c8f94b736f841	tasks	分类与识别	视觉基础模型
+c90cc0e3c5e41	tasks	视觉检索	多模态视觉
+cc9a1e6f095fe	tasks	生成与编辑	图像复原
+ce50f288f4175	tasks	多模态视觉	分割
+cec88a858e2a5	tasks	成像与压缩
+cede12aee99bd	tasks	生成与编辑	成像与压缩
+cef0a964529c5	tasks	分类与识别	视觉表征
+cfa104a497b27	tasks	多模态视觉	视觉表征
+cdf1fd8ad734f	tasks	3D 视觉	视觉基础模型
+cc671158862d2	omit
+cbd7dd8d1917d	omit
+ca9efbe706926	omit
+c9df445303fd4	omit
+ca1512971c0b4	omit
+c85c1aa384f48	hold
+ca01ba6a316bf	hold
+c22c74f648866	tasks	检测	多模态视觉	视觉表征
+c38f679bbda52	tasks	多模态视觉	场景文字与文档
+c17631e6779c2	tasks	多模态视觉	视觉表征
+c9cbbe754d78c	tasks	可靠视觉	分类与识别	数据与评测
+ca10a6dece597	omit
+c0488ce6a259c	hold
+c269034010e92	omit
+c38712308ffe1	omit
+cc5ef4699e602	tasks	遥感	视频	生成与编辑
+c042984972512	omit
+c4cc8591ef92d	tasks	分类与识别
+c56fb8d188fd3	tasks	图像匹配
+c7616af537f66	tasks	视觉表征	多模态视觉
+ca72aab70e7ee	tasks	分类与识别	成像与压缩	视觉表征
+cc214c836ab74	tasks	生成与编辑
+ced9b5970151c	tasks	视觉表征
+cf3b113a1b0a2	tasks	可靠视觉	视觉表征
+cf73eb0c1fcb2	tasks	视觉基础模型	分类与识别
+c03a773a908c3	tasks	生成与编辑	成像与压缩
+c1958ed8acc7b	tasks	分割	医学影像	视觉基础模型
+c24fee68bbbf0	tasks	具身与驾驶	多模态视觉
+c594e04c67fe7	tasks	医学影像	生成与编辑
+c5c1ee02c66eb	tasks	多模态视觉	视觉表征
+cc91b53abf636	tasks	检测	多模态视觉
+c6bb538ff2589	tasks	生成与编辑	场景文字与文档
+c78f715a5dfa7	tasks	人体与姿态	3D 视觉	视频
+c24910784e125	tasks	人体与姿态	视频	生成与编辑
+c94cb40ccfb9a	tasks	3D 视觉	医学影像
+c9b6c2dc71a81	tasks	3D 视觉	人体与姿态
+c39f9e72b7d11	tasks	分类与识别	数据与评测
+cb74615afa000	tasks	医学影像	分类与识别	视觉表征
+c42a72f4aa1d6	tasks	医学影像	图像复原
+cea0af52e302e	tasks	多模态视觉
+c8ef8a09f2ce9	tasks	可靠视觉	成像与压缩	检测
+caff2c6221581	tasks	3D 视觉	多模态视觉
+c82ec1a78a322	tasks	生成与编辑	场景文字与文档
+ca21952673c3f	tasks	多模态视觉	场景文字与文档
+c9b8321a1da0e	tasks	人体与姿态	3D 视觉	视频
+ca94deb17679d	tasks	多模态视觉	场景文字与文档	视觉基础模型
+c8f38d23f9ef8	tasks	视频	多模态视觉
+c942d2643dd0d	tasks	视频	生成与编辑
+cbcf9e75ea22a	tasks	人体与姿态	视频	生成与编辑
+c000376771ad9	tasks	视觉检索	多模态视觉
+c01185941e6bb	tasks	生成与编辑	多模态视觉
+c0143484089e7	tasks	跟踪	多模态视觉
+c01aba051fcbc	tasks	3D 视觉	生成与编辑
+c028d1a07f27c	tasks	检测	可靠视觉
+c02cba3fe5ab0	tasks	医学影像	视觉基础模型	视觉表征
+c02f752948324	tasks	视觉检索	遥感	多模态视觉	数据与评测
+c04523b8ab4da	tasks	3D 视觉	人体与姿态	生成与编辑
+c0569cbfd379c	tasks	可靠视觉	生成与编辑	分类与识别
+c0aeb0fea6988	tasks	场景文字与文档	视觉检索	多模态视觉
+c0c6c867d1ba3	tasks	分割	检测	多模态视觉
+c0c91dffb093b	tasks	医学影像	多模态视觉
+c0eb12073ea1b	tasks	多模态视觉
+c0ebf4df8e616	tasks	3D 视觉
+c10ee7883d521	tasks	图像匹配	3D 视觉	多模态视觉	视觉表征
+c1235ff9a02fd	tasks	场景文字与文档	视觉检索	多模态视觉
+c126e0bf35f41	tasks	3D 视觉	具身与驾驶
+c13d47307e315	tasks	分类与识别	视觉表征
+c14dbd598eb7c	tasks	医学影像	多模态视觉	可靠视觉
+c15b72c9f8b6c	tasks	可靠视觉	数据与评测
+c162fe159b885	tasks	3D 视觉	数据与评测
+c1895a020ebfe	tasks	视频	生成与编辑	3D 视觉
+c1937262523fe	tasks	跟踪	可靠视觉
+c1a3a0d4ad1ea	tasks	3D 视觉	视频
+c1b941f7fe27f	tasks	3D 视觉
+c23114014fabb	tasks	多模态视觉	可靠视觉
+c24932f4487fb	tasks	分类与识别
+c268885b0cd32	tasks	视觉检索	多模态视觉	数据与评测
+c285ffbb19ee6	tasks	视频	生成与编辑
+c2ad6f081f700	tasks	分类与识别	视觉表征
+c2b07251c399f	tasks	多模态视觉	视觉表征
+c2dbb8b6fb02b	tasks	3D 视觉	遥感
+c302b36627ed9	tasks	生成与编辑	人体与姿态
+c320cb3cb14af	tasks	生成与编辑	可靠视觉
+c343d15120485	tasks	视觉基础模型	视觉表征
+c3480cf79b326	tasks	检测	3D 视觉	可靠视觉
+c36534526e40c	tasks	可靠视觉
+c37d61ef55537	tasks	3D 视觉
+c3839c3d4eede	tasks	人体与姿态	生成与编辑	视频
+c3cda5f1f85fe	tasks	多模态视觉	可靠视觉
+c3d437e4f82d1	tasks	视觉表征	可靠视觉
+c3f248f6deb28	tasks	多模态视觉
+c3fe9e5b9455e	tasks	医学影像	多模态视觉	可靠视觉
+c42161cd2bede	tasks	成像与压缩	3D 视觉
+c430f9c864c63	tasks	视频	生成与编辑
+c446ffe95d64f	tasks	成像与压缩	3D 视觉	视频	人体与姿态
+c451f1e691f58	tasks	医学影像	多模态视觉	3D 视觉	检测
+c4798d41aad7b	tasks	医学影像	分类与识别	视频
+c47e75bb9259f	tasks	3D 视觉
+c487830c5ccd4	tasks	3D 视觉	生成与编辑
+c4ad1183dc86f	tasks	多模态视觉
+c4bccb84f6bf9	tasks	视频	生成与编辑
+c4c107f5995e3	tasks	生成与编辑
+c4cbc4b889d14	tasks	3D 视觉	生成与编辑
+c4dc359293ec1	tasks	多模态视觉
+c5633f6cd9fa0	tasks	场景文字与文档	多模态视觉
+c58ccfa185c85	tasks	3D 视觉	数据与评测
+c5adf6dc53f76	tasks	视频	生成与编辑
+c623bc12c9200	tasks	遥感	数据与评测
+c65cd5b3b5c15	tasks	多模态视觉	视频	可靠视觉
+c68619b38ea16	tasks	生成与编辑
+c6b4b73497744	tasks	多模态视觉	可靠视觉
+c6da3acc633ff	tasks	视频	多模态视觉
+c6ff868dfa497	tasks	成像与压缩	3D 视觉	生成与编辑
+c71975d9f53f9	tasks	3D 视觉
+c73a55e3eab9b	tasks	医学影像	多模态视觉	3D 视觉
+c75cc2d35a0d1	tasks	生成与编辑
+c76cde7ccff68	tasks	场景文字与文档	生成与编辑
+c790777a86c4f	tasks	多模态视觉	可靠视觉
+c7c7dead66346	tasks	3D 视觉	遥感
+c86b03677ddc6	tasks	图像复原	生成与编辑	视觉基础模型
+c8abe4d9ef1f6	tasks	生成与编辑
+c8c2eba3ed576	tasks	图像匹配	3D 视觉	视觉表征
+c8eeca6a17359	tasks	生成与编辑
+c8fc346ff1af9	tasks	3D 视觉	可靠视觉
+c902b4857fe39	tasks	视频	生成与编辑
+c92bb8da71aa2	tasks	多模态视觉	可靠视觉
+c93f791f69b29	tasks	多模态视觉	数据与评测	分类与识别
+c961a1056c160	tasks	可靠视觉	分类与识别	人体与姿态
+c966a226ae07a	tasks	多模态视觉	可靠视觉
+c9b494e19ceba	tasks	3D 视觉	可靠视觉
+c9ed20df33b26	tasks	人体与姿态	生成与编辑
+ca0a923ad169b	tasks	可靠视觉	生成与编辑
+ca882b4cbfc0a	tasks	多模态视觉	可靠视觉
+ca8cd5081e222	tasks	分类与识别	视觉表征	视频
+ca90d289032b8	tasks	3D 视觉	视觉表征
+ca9b160d8d2ae	tasks	人体与姿态	分类与识别	视觉表征
+cad61eb18b049	tasks	医学影像	3D 视觉
+cb04607a2a951	tasks	3D 视觉
+cb560b0d2ebd5	tasks	生成与编辑	视觉表征	数据与评测
+cb9ce423e3858	tasks	医学影像	多模态视觉
+cba22d992794a	tasks	多模态视觉	可靠视觉
+cbb66edf4070b	tasks	视觉检索	多模态视觉
+cbc8445ba7918	tasks	数据与评测	多模态视觉
+cbcb39527ab72	tasks	可靠视觉	分类与识别
+cbe1f7839ad4c	tasks	生成与编辑	医学影像	3D 视觉	分割
+cc24a3e58469a	tasks	可靠视觉	人体与姿态
+cc476a401b255	tasks	分类与识别	视觉表征
+cc5d2f6c65721	tasks	多模态视觉	可靠视觉
+cc704c08e77d7	tasks	分类与识别	视觉表征
+ccaf56e2a8a00	tasks	3D 视觉	成像与压缩
+ccb28c41272bd	tasks	3D 视觉
+cceb230ca5e67	tasks	视觉检索	多模态视觉
+cd25ab4df0823	tasks	可靠视觉	多模态视觉	视觉基础模型
+cd89d51c9d97d	tasks	遥感	视觉表征
+cdc412183903e	tasks	3D 视觉
+ce1b84318b5a4	tasks	3D 视觉	视频
+ce46db7648224	tasks	图像复原	成像与压缩
+ce47f38f0cca4	tasks	视频	生成与编辑
+ce5e4ebab4fa7	tasks	3D 视觉	成像与压缩
+ce91b035698a6	tasks	3D 视觉	视频
+cee16ef49682a	tasks	生成与编辑	可靠视觉	视觉表征
+cf0195a40df91	tasks	生成与编辑
+cf503c003c349	tasks	多模态视觉	可靠视觉
+cfa1b57f5b278	tasks	视觉检索	多模态视觉
+cfb61b59c2e25	tasks	3D 视觉	遥感
+cffb884813942	tasks	成像与压缩	检测
+c022651966f51	tasks	3D 视觉	生成与编辑	多模态视觉
+c02497e0ac79f	tasks	医学影像	视频	生成与编辑	多模态视觉
+c02821fba5cfa	tasks	生成与编辑	人体与姿态	多模态视觉
+c04f63ad95be4	tasks	医学影像	多模态视觉	视觉表征
+c0571b6b1afc2	tasks	医学影像	视觉基础模型	视觉表征
+c070b16838f6f	tasks	数据与评测	生成与编辑	人体与姿态
+c07e78746a587	tasks	生成与编辑	人体与姿态	数据与评测
+c0a3c8527995b	tasks	医学影像	图像复原
+c0b9102e822d8	tasks	数据与评测	多模态视觉	可靠视觉
+c0bd7131d9a79	tasks	图像复原	生成与编辑
+c0ef420cf20c8	tasks	医学影像	分割
+c10888901950f	tasks	人体与姿态	视频	生成与编辑
+c10ebecb747db	tasks	医学影像	多模态视觉	视觉表征	可靠视觉
+c1201497242e5	tasks	图像复原	生成与编辑
+c12ee71460a44	tasks	3D 视觉	生成与编辑	人体与姿态
+c138bdd0ed416	tasks	遥感	3D 视觉	数据与评测
+c1584753d691a	tasks	医学影像	视频	多模态视觉	数据与评测
+c15c72d396a3c	tasks	数据与评测	多模态视觉
+c161e19f6327e	tasks	数据与评测	多模态视觉
+c16819395c43e	tasks	医学影像	分割	多模态视觉
+c169e4d0d9481	tasks	医学影像	分割	多模态视觉
+c1a92f773d438	tasks	视频	生成与编辑	多模态视觉
+c1b5e27f4373f	tasks	多模态视觉	视觉表征
+c1b76c55c80d8	tasks	图像复原	成像与压缩
+c1c085b7174e1	tasks	人体与姿态	视频	生成与编辑	多模态视觉
+c1dd20e64321b	tasks	数据与评测	图像复原
+c23231bda0b2f	tasks	图像复原	生成与编辑
+c24c7d6bc3d1a	tasks	遥感	数据与评测
+c25290ae1be38	tasks	医学影像	分割	生成与编辑
+c26d4ab6f87e4	tasks	医学影像	多模态视觉	数据与评测	可靠视觉
+c272dad38d0dc	tasks	医学影像	多模态视觉	视觉表征
+c291b0e69b29d	tasks	医学影像	分割	多模态视觉	视觉基础模型
+c2a67d7c2a46a	tasks	3D 视觉	视频	遥感
+c2b59f8e7d6a3	tasks	医学影像	多模态视觉	数据与评测	可靠视觉
+c2bf4ede1e9a0	tasks	医学影像	3D 视觉	具身与驾驶
+c2fd1df0102cc	tasks	视频	成像与压缩
+c324d691438bf	tasks	医学影像	多模态视觉
+c32fd4b5339c7	tasks	遥感	生成与编辑	视觉基础模型
+c347bdba6ce30	tasks	数据与评测	生成与编辑	人体与姿态
+c42452d3f0138	tasks	视频	生成与编辑	人体与姿态
+c46a07c214068	tasks	数据与评测	多模态视觉
+c4727c681be12	tasks	医学影像	多模态视觉
+c489f2802ce65	tasks	多模态视觉	可靠视觉
+c49ab4a89223b	tasks	生成与编辑	人体与姿态	视觉表征
+c4a3a5d49ec80	tasks	医学影像	多模态视觉
+c4ea76f6e7691	tasks	医学影像	分割
+c5488a9ae0ea1	tasks	3D 视觉	生成与编辑	人体与姿态	数据与评测
+c5539f3461c6d	tasks	遥感	多模态视觉	数据与评测	视觉基础模型
+c567ec25bc14a	tasks	视频	生成与编辑	人体与姿态
+c56f91bc9a952	tasks	图像复原	视觉表征
+c5897a12baf9c	tasks	遥感	检测	多模态视觉	数据与评测
+c5ec599369046	tasks	医学影像	3D 视觉	人体与姿态	数据与评测
+c62ed92cf0fd9	tasks	医学影像	检测	多模态视觉
+c64a6e82bc763	tasks	遥感	多模态视觉	数据与评测
+c64f4d1f13990	tasks	医学影像	分割	视觉基础模型	视觉表征
+c6626ef0e5e22	tasks	多模态视觉	可靠视觉	视觉表征
+c6764270bf77a	tasks	遥感	分割	数据与评测
+c69bb142ea666	tasks	遥感	分割	多模态视觉
+c6b9d46eacb3b	tasks	遥感	3D 视觉	数据与评测
+c6bce18104116	tasks	医学影像	分割	3D 视觉
+c6c053f57f88c	tasks	医学影像	多模态视觉	数据与评测
+c6f4f333cf61e	tasks	医学影像	分割	视频
+c6faa69a99c79	tasks	图像复原	视觉表征
+c70afe9e03d63	tasks	医学影像	分割	视频	视觉表征
+c7247e556c154	tasks	视频	成像与压缩
+c7393a93f71fc	tasks	可靠视觉	多模态视觉
+c7584c30c8f94	tasks	医学影像	多模态视觉
+c7694fa20356a	tasks	视觉检索	多模态视觉	遥感
+c7863c809f8e9	tasks	数据与评测	图像复原
+c7c4b8a6b0130	tasks	医学影像	多模态视觉	视觉表征	数据与评测
+c8085cca94c7a	tasks	医学影像	视频	多模态视觉
+c828d0dfd4613	tasks	医学影像	多模态视觉	视觉表征
+c835793041328	tasks	人体与姿态	检测	生成与编辑
+c83b50d0719d3	tasks	医学影像	多模态视觉
+c83c5cad7ae97	tasks	检测	多模态视觉
+c8531bcef941f	tasks	医学影像	分割	视觉表征
+c85d22b78e9a5	tasks	3D 视觉	遥感
+c8edc58a0b82f	tasks	医学影像	多模态视觉
+c916f64f14fe1	tasks	3D 视觉	多模态视觉	视觉表征
+c91fad59433b8	tasks	医学影像	3D 视觉	生成与编辑	多模态视觉
+c93277006c801	tasks	医学影像	视频	生成与编辑
+c96a44b899160	tasks	视频	生成与编辑	人体与姿态
+c96d5748a2248	tasks	可靠视觉	多模态视觉
+c98ca9da0f9f0	tasks	医学影像	多模态视觉
+c9976364026f3	tasks	视频	成像与压缩
+c9d1aa968beb8	tasks	场景文字与文档	多模态视觉	检测
+c9d8a221adf75	tasks	图像复原	遥感	生成与编辑
+c9f37c5f4e3ee	tasks	医学影像	多模态视觉	视觉表征
+ca14c5b5c99cb	tasks	医学影像	多模态视觉
+ca20eec71012e	tasks	医学影像	3D 视觉
+ca3fd99a8f064	tasks	医学影像	数据与评测
+ca6bb49f8488d	tasks	视频	多模态视觉	人体与姿态	生成与编辑
+ca7c60f957285	tasks	医学影像	多模态视觉	数据与评测
+cb21e2c2cc195	tasks	图像复原	生成与编辑	多模态视觉
+cb4d934f49203	tasks	3D 视觉	生成与编辑	多模态视觉
+cb74537f26051	tasks	可靠视觉	多模态视觉
+cb7b6f3449a02	tasks	医学影像	视频	生成与编辑
+cbb32ae9e53d2	tasks	医学影像	视觉表征
+cbbc89c18714d	tasks	视频	可靠视觉	生成与编辑
+cbc094832ea8d	tasks	医学影像	多模态视觉	可靠视觉
+cbe91e39f6af7	tasks	医学影像	3D 视觉	生成与编辑	视觉表征
+cc1d96908a0ba	tasks	视频	多模态视觉
+cc788b855dbff	tasks	医学影像	检测	分类与识别
+cc81087a51833	tasks	医学影像	生成与编辑	多模态视觉
+cc87108068b0b	tasks	医学影像	分割
+ccc3cbd4f696b	tasks	具身与驾驶	多模态视觉	视觉表征
+ccfb142199532	tasks	视频	成像与压缩	生成与编辑
+cd5527103f5de	tasks	医学影像	多模态视觉	视觉表征	3D 视觉
+cd58763833740	tasks	医学影像	多模态视觉
+cdb33cf4e0c41	tasks	医学影像	多模态视觉	分类与识别	视觉表征
+cdf28b7de7816	tasks	图像复原	生成与编辑
+cdf4cd8a3b63b	tasks	检测	3D 视觉	数据与评测	视频
+ce29a6f69e492	tasks	多模态视觉	视觉表征
+ce2eee83f528a	tasks	医学影像	视觉基础模型	多模态视觉	视觉表征
+ce468e290e58a	tasks	医学影像	多模态视觉	成像与压缩	数据与评测
+ce5ea6603408c	tasks	医学影像	数据与评测	视频
+cea10444ee889	tasks	图像复原	成像与压缩
+cf55209b2825f	tasks	3D 视觉	遥感
+cf7b586b8a8c0	tasks	医学影像	检测	视觉表征	可靠视觉
+cf8638ce1ee8e	tasks	分割	遥感
+cf9daa9a52247	tasks	医学影像	检测
+cfb25ff8d288d	tasks	遥感	视觉表征
+cfbf2c1a340e2	tasks	数据与评测	可靠视觉	多模态视觉
+cfea87743e11d	tasks	医学影像	多模态视觉	视觉基础模型	视觉表征
+cff58b3333700	tasks	医学影像	视频	生成与编辑	具身与驾驶
+cff7a18344714	tasks	医学影像	3D 视觉	视觉表征
+cffbc1e0415a1	tasks	具身与驾驶	多模态视觉
+c6cdf3458679c	tasks	多模态视觉	数据与评测
+c4960474522c9	tasks	医学影像	生成与编辑
+cb172fe5f8936	tasks	分割	视频	数据与评测	视觉基础模型
+c2533b0649f07	tasks	多模态视觉	视觉表征
+c56e7932bac70	tasks	视频	具身与驾驶	多模态视觉	数据与评测
+ce2ec0f9b40a0	tasks	医学影像	成像与压缩	可靠视觉
+c662f66e0ab1c	tasks	医学影像	跟踪
+c967e918d1229	tasks	分类与识别	视觉表征
+c4ca3a2aef60b	tasks	检测	3D 视觉	具身与驾驶
+cae4d5f45fb8b	tasks	视觉表征	3D 视觉
+c43e0f05808de	omit	图 2 为候选翻译、合成语音与片段时长评分。图 3 和图 6 评价译文配音的时长差，未见视频帧或口型识别任务。
+c4545fd02644f	omit	图 1 的输入是音频波形，目标是音频标注与编码器预训练。摘要仅把视觉预训练作为启发。
+cb06294354b47	omit	图 1 及摘要所述两种视图为空间坐标和表达矩阵。组织切片只示意采样位置，未见图像建模分支。
+c15ace36f49e2	omit	表 2 列出 RBC、TaxiBJ+、WeatherBench 和 NSE，研究流体、交通量与气象数值场预测，未见影像任务。
+cc46fb7873b31	omit	摘要与图 5–8 以无线信道和天线调整误差为目标，点云提供辅助约束，未评价三维视觉重建。
+c1539dc5c1095	tasks	图像复原	3D 视觉
+c76fe0076e9ed	tasks	医学影像	多模态视觉
+cdf65920f4c2a	hold	图 2 的生成对象是训练曲线，目标是优化超参数。未核实到以视觉任务作为主要贡献的证据。
+c479cec0c3321	tasks	多模态视觉	可靠视觉
+c60f4af64411f	tasks	成像与压缩	视觉表征
+cba57d1e768a8	tasks	视频	生成与编辑	成像与压缩
+ce152ba93df36	tasks	多模态视觉
+c911dc0f25801	tasks	场景文字与文档	分类与识别
+c916e00183227	tasks	视觉检索	分类与识别
+c8471465a18ba	tasks	3D 视觉	视频	生成与编辑
+cb45083990093	tasks	3D 视觉	人体与姿态
+c209f4c5b69eb	tasks	多模态视觉	视觉基础模型
+c2d966914c8f5	tasks	检测	可靠视觉	生成与编辑
+ca595e4354365	tasks	人体与姿态	生成与编辑
+c9eb422585710	tasks	3D 视觉	分割
+c9479d788a2a3	tasks	医学影像	视觉表征
+c98f267421fd3	tasks	生成与编辑	可靠视觉	数据与评测
+ced999689327d	tasks	3D 视觉	多模态视觉
+c54910e456a99	tasks	生成与编辑	多模态视觉
+c76a8cbca9ff5	tasks	分类与识别
+cbeddf0da7c3a	tasks	3D 视觉	多模态视觉	具身与驾驶
+c5ac1c134f874	tasks	成像与压缩	图像复原
+c0ef9c1d3940e	tasks	3D 视觉
+c62361decd6e7	tasks	图像复原	生成与编辑
+c545627337ff1	tasks	具身与驾驶	生成与编辑
+c67d39a018598	tasks	数据与评测	分类与识别
+c74e3c63853cb	tasks	多模态视觉	人体与姿态	视频	生成与编辑
+c8aa9b4ddf8b6	tasks	检测	生成与编辑	可靠视觉
+c0419650c30db	tasks	视频	多模态视觉	生成与编辑
+c0569b9f37f23	tasks	成像与压缩	图像匹配
+c0797bf740303	tasks	检测	生成与编辑	图像匹配	遥感
+c0979889801ee	tasks	图像匹配
+c0a714c52144f	tasks	多模态视觉	视觉检索
+c0aa158be83de	tasks	医学影像	3D 视觉	生成与编辑
+c0c697fddc718	tasks	数据与评测	视觉检索
+c0f0492d2a6b0	tasks	生成与编辑	视觉检索	可靠视觉
+c0f0c09742c64	tasks	医学影像	多模态视觉	数据与评测	分类与识别
+c0ffef05efc95	tasks	检测	3D 视觉	图像匹配
+c10fb43990dce	tasks	3D 视觉	图像匹配	视觉检索	视觉基础模型
+c13a34777d7cc	tasks	图像复原	场景文字与文档
+c13b6af9c4fe4	tasks	多模态视觉	可靠视觉
+c14d4f79ef05b	tasks	图像复原	视觉检索
+c17674f54842e	tasks	视觉检索	3D 视觉	分类与识别	数据与评测
+c181bd3a20286	tasks	视频	多模态视觉	生成与编辑
+c1838de2ba6c8	tasks	医学影像	多模态视觉
+c1853a8726c9e	tasks	场景文字与文档	多模态视觉	数据与评测
+c198bd9c48472	tasks	医学影像	多模态视觉	可靠视觉
+c1af542e1e65f	tasks	视觉检索	检测
+c1ea998953cbf	tasks	可靠视觉	人体与姿态	数据与评测
+c1ef1ea72a90a	tasks	检测	3D 视觉	图像匹配
+c22775b95554c	tasks	检测	遥感
+c24f81162e281	tasks	多模态视觉	具身与驾驶
+c2517bb3cb08c	tasks	视频	图像匹配	多模态视觉
+c282c389bc5e8	tasks	检测	遥感
+c28a0c5faa45c	tasks	视频	图像匹配	跟踪
+c29b715c6bbed	tasks	医学影像	多模态视觉
+c2b544e770532	tasks	医学影像	多模态视觉
+c2c0349a6429d	tasks	检测	可靠视觉	图像匹配	遥感
+c2c2d6d8abad9	tasks	检测	视觉表征	图像匹配	遥感
+c2d9e3bd9a559	tasks	生成与编辑	场景文字与文档	数据与评测
+c30c5bf4399d6	tasks	场景文字与文档	分类与识别
+c30ea1e59c586	tasks	医学影像	多模态视觉
+c3215b3b59006	tasks	图像匹配
+c37388491d203	tasks	生成与编辑	视觉表征	3D 视觉	图像匹配
+c37698d16532a	tasks	分割	图像匹配	3D 视觉
+c39025882ec40	tasks	医学影像	多模态视觉
+c3937488d4b23	tasks	场景文字与文档	视觉检索
+c3a5e16815355	tasks	视觉表征	图像匹配
+c3aa71c8433da	tasks	3D 视觉	图像匹配
+c3adf88e9b117	tasks	场景文字与文档	多模态视觉	数据与评测
+c3b84ed93ec3d	tasks	生成与编辑	人体与姿态	数据与评测	分类与识别
+c3ca1386ab2d6	tasks	场景文字与文档	视觉检索
+c3cff39252a3b	tasks	多模态视觉	视频
+c3e14869426dd	tasks	视频	多模态视觉	生成与编辑
+c3fadfd21fdad	tasks	视频	多模态视觉	视觉表征	人体与姿态
+c410f2e24de37	tasks	场景文字与文档	生成与编辑	可靠视觉
+c4395991e9d48	tasks	生成与编辑	场景文字与文档	数据与评测
+c43e2a0c269cc	tasks	视觉检索	场景文字与文档	多模态视觉
+c44013cec27c3	tasks	医学影像	3D 视觉	图像匹配
+c44c43a24fb9e	tasks	医学影像	多模态视觉
+c45c943c0363b	tasks	3D 视觉	视觉表征	图像匹配
+c461d74ce1b9b	tasks	医学影像	多模态视觉	数据与评测
+c46fcaade73c0	tasks	场景文字与文档	多模态视觉	数据与评测
+c476f4058cce2	tasks	医学影像	分类与识别
+c49b87d3b1206	tasks	成像与压缩	图像匹配
+c4f7bbdebafad	tasks	视觉检索	视觉表征	多模态视觉
+c53d9167d853b	tasks	场景文字与文档	分类与识别
+c551d0c6d69c1	tasks	视频	多模态视觉	人体与姿态
+c56e0e93a2443	tasks	医学影像	多模态视觉
+c5766906d5edf	tasks	生成与编辑	场景文字与文档
+c5cbc6c9ef1b2	tasks	3D 视觉	图像匹配	多模态视觉	视觉表征
+c5d8fd24086e4	tasks	视频	多模态视觉	生成与编辑
+c5f82cc7647d0	tasks	分类与识别	可靠视觉	人体与姿态
+c6044c8e2c8ce	tasks	生成与编辑	场景文字与文档
+c633d7ec7bab4	tasks	视觉检索	多模态视觉	人体与姿态
+c6b79b3912f8c	tasks	3D 视觉	图像匹配
+c6c796c034674	tasks	医学影像	图像匹配
+c6ee6a5bcc7b5	tasks	场景文字与文档	检测
+c724764444f52	tasks	3D 视觉	数据与评测	图像匹配
+c72e1ec4d9b81	tasks	场景文字与文档	多模态视觉
+c74741a3733ce	tasks	生成与编辑	场景文字与文档
+c7662703bfc73	tasks	分割	数据与评测
+c77826a787914	tasks	分类与识别	可靠视觉	成像与压缩	人体与姿态
+c78674b3fa582	tasks	场景文字与文档	多模态视觉
+c79e405cc30ad	tasks	3D 视觉	视觉表征	图像匹配
+c7a9bb281c964	tasks	场景文字与文档	检测	数据与评测
+c7bf26b883741	tasks	多模态视觉	视觉基础模型
+c7d75f4d1478b	tasks	视频	多模态视觉
+c7e2edaef6371	tasks	视频	多模态视觉
+c7ea792fd7e77	tasks	3D 视觉	视觉表征	图像匹配
+c82fd3db6adb8	tasks	生成与编辑	场景文字与文档	视觉表征
+c8354cf2c9fb1	tasks	医学影像	多模态视觉	3D 视觉	检测
+c86fad0d7841c	tasks	场景文字与文档	多模态视觉	可靠视觉
+c87b40e4f0057	tasks	医学影像	可靠视觉	分类与识别
+c8aee5b5dbb19	tasks	场景文字与文档	生成与编辑	视觉表征
+c8b5ff8019a31	tasks	医学影像	分类与识别	多模态视觉	视觉基础模型
+c8df949d72249	tasks	多模态视觉
+c908e85d6dcdd	tasks	医学影像	视觉表征	分类与识别
+c952709abc5dd	tasks	视频	多模态视觉	数据与评测
+c9535de66454e	tasks	医学影像	生成与编辑	数据与评测
+c9664322f551e	tasks	视频	多模态视觉	生成与编辑
+c9999cc05a3e8	tasks	视频	多模态视觉	生成与编辑
+c9b169e2e4785	tasks	视觉检索	分类与识别	可靠视觉	多模态视觉
+c9ce97e7fade7	tasks	医学影像	多模态视觉	可靠视觉	分类与识别
+c9d0205940872	tasks	医学影像	分割	检测	3D 视觉
+c9f564d47324c	tasks	场景文字与文档	生成与编辑	检测
+ca06f1e16ab9d	tasks	医学影像	3D 视觉	多模态视觉
+ca76f8bd2182d	tasks	3D 视觉	视频	跟踪
+cae726cb37ebf	tasks	多模态视觉
+caf623330d533	tasks	医学影像	多模态视觉
+cafce1ac50352	tasks	检测	3D 视觉	视觉表征	图像匹配
+caffd1d5ede34	tasks	场景文字与文档	分割	分类与识别
+cb1278d537312	tasks	场景文字与文档	多模态视觉
+cb1f6700d4bb1	tasks	场景文字与文档	多模态视觉	视觉表征
+cb829039d0e36	tasks	检测	视频
+cb940ad19e48c	tasks	检测	分割	视觉基础模型
+cba8e162a5836	tasks	场景文字与文档	数据与评测
+cbd2960ccaf53	tasks	生成与编辑	场景文字与文档	数据与评测
+cbdbe7062c7a8	tasks	视觉检索	检测	多模态视觉	视觉基础模型
+cbf7a3bb8abcf	tasks	检测	视觉表征
+cc816b8b95661	tasks	3D 视觉	图像匹配
+ccf22af815d78	tasks	视觉检索	多模态视觉
+cd11e7c024c38	tasks	医学影像	多模态视觉	检测	可靠视觉
+cd4aed066b653	tasks	场景文字与文档	视觉检索	多模态视觉
+cd69c7c9ee1e9	tasks	医学影像	多模态视觉
+cd83a86776956	tasks	医学影像	多模态视觉	数据与评测
+cd83bb6102e93	tasks	场景文字与文档	多模态视觉	视觉表征
+cd8bf0a4f8c72	tasks	场景文字与文档	分割	多模态视觉	检测
+cdb1e92c8c7c3	tasks	医学影像	分割	视觉表征
+cdbf2b7f2d46c	tasks	检测	遥感
+cddd776866036	tasks	多模态视觉
+cddf9e06cb1f2	tasks	3D 视觉	视觉表征	图像匹配
+cde7c0c0dd265	tasks	3D 视觉	图像匹配
+cdeda7140ee84	tasks	场景文字与文档	视觉检索	数据与评测
+cdfb49eb3a383	tasks	场景文字与文档	多模态视觉
+ce34d0a87f646	tasks	3D 视觉	视觉表征	图像匹配
+ce5e265d39752	tasks	视频	多模态视觉	生成与编辑
+cea5cd777fa4f	tasks	图像复原	场景文字与文档	生成与编辑	可靠视觉
+cea82f617bac8	tasks	场景文字与文档	分类与识别
+cef61bb013ad9	tasks	医学影像	分割	视频
+cf7dba02f8433	tasks	医学影像	分类与识别
+c73513feb63c2	tasks	医学影像	视觉基础模型
+ca6cd24166e25	tasks	成像与压缩	图像复原
+c818667c9177c	tasks	视觉表征	数据与评测
+cb3938c532208	tasks	视觉检索	多模态视觉	分类与识别
+cdcaa04f48467	tasks	3D 视觉	可靠视觉	视觉表征
+c5402cea6dc8d	tasks	视觉学习	分割	3D 视觉
+c636fe2a52d5e	omit	研究多文档文本和表格结构问答，正文及附录的检索实验未包含图像输入或视觉评估。https://arxiv.org/abs/2308.11730
+ccf1fd7802d07	omit	生成实验评测文本问答、常识推理和故事补全，相关工作提到图像生成。
+c0126f2e756c7	omit	ERA5 气象场预报，未见图像输入或视觉评测。
+c1b51544f0319	tasks	分类与识别	视觉学习
+c6d6f132d1845	tasks	多模态视觉	视觉表征
+c52e74ea2c33e	tasks	视觉学习
+cf02170377d32	tasks	医学影像	3D 视觉	多模态视觉
+c80982e11dd54	tasks	视频	成像与压缩	生成与编辑
+caba6d42ebae9	tasks	医学影像	图像复原	图像匹配
+cb567f448f4ee	tasks	多模态视觉	视频	视觉基础模型
+cb76d97d7a7ac	tasks	数据与评测	3D 视觉	视频
+c29b496d8d288	tasks	可靠视觉	多模态视觉
+cee2fabe26350	tasks	分割	医学影像

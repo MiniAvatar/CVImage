@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<script src="@@UI@@" defer></script>
+<script id="preload">@@PRELOAD@@</script>
+<meta name="description" content="浏览 @@COUNT@@ 张计算机视觉论文插图，按任务、会刊和年份查找方法主图、实验结果、会议海报与幻灯片。">
+<title>CVImage · 计算机视觉论文图库</title>
+<link rel="icon" href="@@ICON@@">
+<style>@@STYLE@@</style>
+<script id="library" type="application/json">@@CONFIG@@</script>
+</head>
+<body>
+<a class="skip" href="#content">跳到图库</a>
+<header id="header">
+<div class="wrap mast">
+<a href="#picks" class="brand" aria-label="CVImage 首页">@@LOGO@@<span>CVImage</span></a>
+<nav aria-label="浏览" id="tabs">
+<a href="#picks">精选</a><a href="#methods">方法主图</a><a href="#gallery">图库</a><a href="#posters">Poster</a><a href="#slides">PPT</a><a href="#frequency">频次</a>
+</nav>
+<label class="search" for="find">
+<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.1"/><path d="m16 16 5 5"/></svg>
+<input id="find" type="search" maxlength="120" autocomplete="off" placeholder="搜索论文、模型、数据集…" aria-label="搜索论文、模型、数据集、作者或图注"><kbd>/</kbd>
+</label>
+<button class="tool" id="compare" data-action="compare" title="对比" aria-label="对比"></button>
+</div>
+</header>
+<main class="wrap" id="content" tabindex="-1">
+<div class="toolbar" id="bar"></div>
+<div id="results"><noscript>请启用 JavaScript 浏览图库。</noscript></div>
+</main>
+<footer class="wrap" id="footer"><a href="https://github.com/MiniAvatar/CVImage" target="_blank" rel="noopener">CVImage · GitHub</a><span>论文插图、海报与幻灯片的版权归原权利人所有</span><a href="LICENSE.txt" target="_blank" rel="noopener">代码 MIT · MiniAvatar</a></footer>
+<dialog id="modal" aria-label="图片详情"></dialog>
+<div id="tray" hidden></div>
+<div id="notice" role="status" hidden></div>
+<button class="tool" id="backtop" data-action="top" aria-label="回到顶部" title="回到顶部" hidden></button>
+</body>
+</html>

@@ -1,0 +1,7 @@
+Pillow>=10
+numpy>=1.26
+PyMuPDF>=1.25
+pypdfium2>=4
+lxml>=5
+pyarrow>=14
+rapidfuzz>=3

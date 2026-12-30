@@ -1,0 +1,17 @@
+key	action	reason
+cb6b320b41b5d-2	reject	画面为多个第三方数据集图例，图注单独注明 JHU、Citystreet 等来源，未单独核实再发布许可。
+c99d689ff368b-4	keep	手术器械分割图含真实腔镜影像，图框完整，避免设为首页主图。
+c99d689ff368b-3	keep	消化道内镜图，图框完整，避免设为首页主图。
+c737b116273cb-3	keep	横向三分区，方法与图例完整，适合用作视频复原方法示例。
+cc94a79d8e2a0-2	keep	拼接完整，支持样本、查询、嵌入与原型匹配分区清晰，可用作少样本视频分类示例。
+c267245bfae31-2	keep	图号与正文相符，三阶段流程、箭头和下方图例完整。
+c86e9731a0f6c-5	keep	三维模型上的接触分布可见。
+c09bd97a76ba0-5	keep	图注的 adapted 指模型适配。
+c313f0a6c56a4-15	keep	图注说明复用同篇图 9 的局部并增加 SIRC+。建议和图 9 按系列合并展示。
+c4798d41aad7b-1	keep	图注明确标为本文作者数据集。超声影像，避免设为首页主图。
+ce0847d1d1fe2-2	keep	图注所述 extracted from 指从坐标提取的特征。
+ce0847d1d1fe2-14	reject	图注另引 AVATAR 视频帧，图源权利未核实。
+c8b2be8ae72f3-5	keep	图注的 adapted 指模型适配。
+c762dc9a8474c-5	keep	图注所述 extracted from 指特征提取。
+ce130cc93c732-10	keep	图注所述 extracted from 指人脸特征提取。
+cac8c091cfb09-3	keep	图注确为完整短句 Pipeline for TOLM，与出版方图 3 一致。

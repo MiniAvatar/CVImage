@@ -1,0 +1,135 @@
+id	venue	year	title	source	current_tasks	tasks	evidence	present
+c3fea7fd1b491	CVPR	2024	HashPoint: Accelerated Point Searching and Sampling for Neural Rendering	https://openaccess.thecvf.com/content/CVPR2024/html/Ma_HashPoint_Accelerated_Point_Searching_and_Sampling_for_Neural_Rendering_CVPR_2024_paper.html	视觉学习	3D 视觉	题名含 Neural Rendering	0
+cabd532d505e3	CVPR	2024	DeMatch: Deep Decomposition of Motion Field for Two-View Correspondence Learning	https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_DeMatch_Deep_Decomposition_of_Motion_Field_for_Two-View_Correspondence_Learning_CVPR_2024_paper.html	视觉学习	3D 视觉	题名含 Two-View Correspondence	0
+c2499cd523e27	CVPR	2025	Blood Flow Speed Estimation with Optical Coherence Tomography Angiography Images	https://openaccess.thecvf.com/content/CVPR2025/html/Cheng_Blood_Flow_Speed_Estimation_with_Optical_Coherence_Tomography_Angiography_Images_CVPR_2025_paper.html	视觉学习	医学影像	题名含 Optical Coherence Tomography	0
+c5fc76d6e3408	CVPR	2025	Hierarchical Adaptive Filtering Network for Text Image Specular Highlight Removal	https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_Hierarchical_Adaptive_Filtering_Network_for_Text_Image_Specular_Highlight_Removal_CVPR_2025_paper.html	视觉学习	多模态视觉	题名含 Text Image	0
+c90cc0e3c5e41	CVPR	2026	Quota-Calibrated Fine-Grained Alignment with Context-Aware Marginals for Text-based Person Retrieval	https://openaccess.thecvf.com/content/CVPR2026/html/Li_Quota-Calibrated_Fine-Grained_Alignment_with_Context-Aware_Marginals_for_Text-based_Person_Retrieval_CVPR_2026_paper.html	视觉学习	跟踪	题名含 Person Retrieval	1
+ce34d0a87f646	ICCV	2025	Epipolar Consistent Attention Aggregation Network for Unsupervised Light Field Disparity Estimation	https://openaccess.thecvf.com/content/ICCV2025/html/Gao_Epipolar_Consistent_Attention_Aggregation_Network_for_Unsupervised_Light_Field_Disparity_ICCV_2025_paper.html	视觉学习	3D 视觉	题名含 Light Field	1
+cd57a9aab1757	NeurIPS	2025	scSplit: Bringing Severity Cognizance to Image Decomposition in Fluorescence Microscopy	https://proceedings.neurips.cc/paper_files/paper/2025/hash/5d40003a9594a35cb0fe42e7aa3eb078-Abstract-Conference.html	视觉学习	医学影像	题名含 Microscopy	0
+c6f0a14260aff	NeurIPS	2026	Quadratic Bezier Splatting with Structural Initialization for Efficient Painting Rendering	https://neurips.cc/virtual/2026/poster/149749	视觉学习	3D 视觉	题名含 Splatting	0
+c3c7efeb6b900	ICML	2025	Efficient and Separate Authentication Image Steganography Network	https://proceedings.mlr.press/v267/zhou25p.html	视觉学习	成像与压缩	题名含 Image Steganography	0
+c37ad740f3eda	ICLR	2025	Learning Gain Map for Inverse Tone Mapping	https://proceedings.iclr.cc/paper_files/paper/2025/hash/43d2b7fbee8431f7cef0d0afed51c691-Abstract-Conference.html	视觉学习	成像与压缩	题名含 Inverse Tone Mapping	1
+c33ea1b0820a0	AAAI	2024	BCLNet: Bilateral Consensus Learning for Two-View Correspondence Pruning	https://ojs.aaai.org/index.php/AAAI/article/view/28218	视觉学习	3D 视觉	题名含 Two-View Correspondence	0
+c07e78746a587	AAAI	2024	CycleVTON: A Cycle Mapping Framework for Parser-Free Virtual Try-On	https://ojs.aaai.org/index.php/AAAI/article/view/27928	视觉学习	生成与编辑	题名含 Virtual Try-On	1
+c614e383b5bd9	AAAI	2024	Enhancing RAW-to-sRGB with Decoupled Style Structure in Fourier Domain	https://ojs.aaai.org/index.php/AAAI/article/view/27985	视觉学习	成像与压缩	题名含 RAW-to-sRGB	0
+c4bda99d96804	AAAI	2024	FRIH: Fine-Grained Region-Aware Image Harmonization	https://ojs.aaai.org/index.php/AAAI/article/view/28246	视觉学习	图像复原	题名含 Image Harmonization	0
+c90fe767fdd12	AAAI	2024	Painterly Image Harmonization by Learning from Painterly Objects	https://ojs.aaai.org/index.php/AAAI/article/view/28231	视觉学习	图像复原	题名含 Image Harmonization	0
+c349739d23f6f	AAAI	2024	Progressive Painterly Image Harmonization from Low-Level Styles to High-Level Styles	https://ojs.aaai.org/index.php/AAAI/article/view/28232	视觉学习	图像复原	题名含 Image Harmonization	0
+cc427d603620b	AAAI	2024	Spatial-Logic-Aware Weakly Supervised Learning for Flood Mapping on Earth Imagery	https://ojs.aaai.org/index.php/AAAI/article/view/30253	视觉学习	遥感	题名含 Earth Imagery	0
+c5afcbc2dc3ca	AAAI	2024	Towards Squeezing-Averse Virtual Try-On via Sequential Deformation	https://ojs.aaai.org/index.php/AAAI/article/view/28288	视觉学习	生成与编辑	题名含 Virtual Try-On	0
+ca4954d198dfb	AAAI	2025	A Trusted Lesion-assessment Network for Interpretable Diagnosis of Coronary Artery Disease in Coronary CT Angiography	https://ojs.aaai.org/index.php/AAAI/article/view/32642	视觉学习	医学影像	题名含 Lesion	0
+c7ae82af03a5c	AAAI	2025	Block-Based Multi-Scale Image Rescaling	https://ojs.aaai.org/index.php/AAAI/article/view/32503	视觉学习	图像复原	题名含 Image Rescaling	0
+c89ce52a4806e	AAAI	2025	DeMo: Deep Motion Field Consensus with Learnable Kernels for Two-view Correspondence Learning	https://ojs.aaai.org/index.php/AAAI/article/view/32622	视觉学习	3D 视觉	题名含 Two-view Correspondence	0
+cdf12691a6af7	AAAI	2025	Exploiting Continuous Motion Clues for Vision-Based Occupancy Prediction	https://ojs.aaai.org/index.php/AAAI/article/view/32958	视觉学习	3D 视觉	题名含 Occupancy Prediction	0
+ccfe285a1346c	AAAI	2025	FreeCap: Hybrid Calibration-Free Motion Capture in Open Environments	https://ojs.aaai.org/index.php/AAAI/article/view/32977	视觉学习	3D 视觉	题名含 Motion Capture	0
+c1ea59bbf8587	AAAI	2025	IMAGDressing-v1: Customizable Virtual Dressing	https://ojs.aaai.org/index.php/AAAI/article/view/32729	视觉学习	生成与编辑	题名含 Virtual Dressing	0
+c04cb6235a848	AAAI	2025	LDP: Generalizing to Multilingual Visual Information Extraction by Language Decoupled Pretraining	https://ojs.aaai.org/index.php/AAAI/article/view/32730	视觉学习	场景文字与文档	题名含 Visual Information Extraction	1
+cea087c6d6296	AAAI	2025	Optimizing Label Assignment for Weakly Supervised Person Search	https://ojs.aaai.org/index.php/AAAI/article/view/33189	视觉学习	跟踪	题名含 Person Search	0
+cf3c662d745f5	AAAI	2025	Plug-and-Play Tri-Branch Invertible Block for Image Rescaling	https://ojs.aaai.org/index.php/AAAI/article/view/32177	视觉学习	图像复原	题名含 Image Rescaling	0
+c1579181ace28	AAAI	2025	Spatial Annealing for Efficient Few-shot Neural Rendering	https://ojs.aaai.org/index.php/AAAI/article/view/32939	视觉学习	3D 视觉	题名含 Neural Rendering	0
+cc4daf4b9fbc0	AAAI	2025	Spatiotemporal-Aware Neural Fields for Dynamic CT Reconstruction	https://ojs.aaai.org/index.php/AAAI/article/view/33177	视觉学习	医学影像	题名含 Dynamic CT Reconstruction	0
+c2bfefd29d780	AAAI	2025	Text2Relight: Creative Portrait Relighting with Text Guidance	https://ojs.aaai.org/index.php/AAAI/article/view/32194	视觉学习	图像复原	题名含 Portrait Relighting	0
+ce2050acbf79f	AAAI	2025	Visual Perturbation for Text-Based Person Search	https://ojs.aaai.org/index.php/AAAI/article/view/33091	视觉学习	跟踪	题名含 Person Search	0
+c25d9d01cfa9a	AAAI	2025	DM-Adapter: Domain-Aware Mixture-of-Adapters for Text-Based Person Retrieval	https://ojs.aaai.org/index.php/AAAI/article/view/32608	视觉学习	跟踪	题名含 Person Retrieval	0
+c5114d8bb04fe	AAAI	2025	Leveraging Consistent Spatio-Temporal Correspondence for Robust Visual Odometry	https://ojs.aaai.org/index.php/AAAI/article/view/33125	视觉学习	3D 视觉	题名含 Visual Odometry	0
+cc1c886a659aa	AAAI	2026	Game Ground Bench: Probing the Limits of LVLMs in Complex Semantic Grounding Across Game Universes	https://ojs.aaai.org/index.php/AAAI/article/view/37800	视觉学习	多模态视觉	题名含 LVLMs	0
+c76d8bd8c5f8e	AAAI	2026	Graph-Semantic Guided Learning for Virtual Immunohistochemistry Staining on Consecutive Histology Sections	https://ojs.aaai.org/index.php/AAAI/article/view/37807	视觉学习	医学影像	题名含 Histology	0
+c76e7b6108199	AAAI	2026	Remember Me: Bridging the Long-Range Gap in LVLMs with Three-Step Inference-Only Decay Resilience Strategies	https://ojs.aaai.org/index.php/AAAI/article/view/42409	视觉学习	多模态视觉	题名含 LVLMs	0
+cc1d6d5dbce71	AAAI	2026	Aligning Cross-View Visual Geometries in LVLMs Through Human-Like Reasoning Learning	https://ojs.aaai.org/index.php/AAAI/article/view/39011	视觉学习	多模态视觉	题名含 LVLMs	0
+cd2a2bf9a674d	AAAI	2026	Text-based Aerial-Ground Person Retrieval	https://ojs.aaai.org/index.php/AAAI/article/view/40140	视觉学习	跟踪	题名含 Person Retrieval	0
+c3fadfd21fdad	AAAI	2027	FIND: Boosting Gloss-Free Sign Language Translation with Fine-Grained Action Descriptions	https://arxiv.org/abs/2612.18503v1	视觉学习	视频	题名含 Sign Language Translation	1
+caaf2016fe89c	IJCAI	2024	CoFInAl: Enhancing Action Quality Assessment with Coarse-to-Fine Instruction Alignment	https://ijcai.org/proceedings/2024/196	视觉学习	视频	题名含 Action Quality Assessment	1
+c079170359751	IJCAI	2024	Label-efficient Semantic Scene Completion with Scribble Annotations	https://ijcai.org/proceedings/2024/155	视觉学习	3D 视觉	题名含 Semantic Scene Completion	0
+cdd8ebdc8579b	IJCAI	2024	Multi-Granularity Graph-Convolution-Based Method for Weakly Supervised Person Search	https://ijcai.org/proceedings/2024/147	视觉学习	跟踪	题名含 Person Search	0
+ce95fc825f675	IJCAI	2024	OTOcc: Optimal Transport for Occupancy Prediction	https://ijcai.org/proceedings/2024/112	视觉学习	3D 视觉	题名含 Occupancy Prediction	1
+c2d2e7dc412b6	IJCAI	2024	Scene-Adaptive Person Search via Bilateral Modulations	https://ijcai.org/proceedings/2024/104	视觉学习	跟踪	题名含 Person Search	0
+cc9a1e6f095fe	IJCAI	2024	Who Looks like Me: Semantic Routed Image Harmonization	https://ijcai.org/proceedings/2024/145	视觉学习	图像复原	题名含 Image Harmonization	1
+c6e5ed6b3f8ee	IJCAI	2024	Learning Label Dependencies for Visual Information Extraction	https://ijcai.org/proceedings/2024/731	视觉学习	场景文字与文档	题名含 Visual Information Extraction	0
+c4b3c8210417f	IJCAI	2025	Boosting Visual Knowledge-Intensive Training for LVLMs Through Causality-Driven Visual Object Completion	https://ijcai.org/proceedings/2025/126	视觉学习	多模态视觉	题名含 LVLMs	0
+c4a4f38ce74e2	IJCAI	2025	Frequency-Aware Deep Depth from Focus	https://ijcai.org/proceedings/2025/241	视觉学习	3D 视觉	题名含 Depth from Focus	0
+c6b79b3912f8c	IJCAI	2026	BAG-Net: Bidirectional Receptive-Field Graph Network for Two-View Correspondence Pruning	https://ijcai.org/proceedings/2026/193	视觉学习	3D 视觉	题名含 Two-View Correspondence	1
+cded509a06934	ACM MM	2024	Prompting Continual Person Search	https://doi.org/10.1145/3664647.3681240	视觉学习	跟踪	题名含 Person Search	0
+c903b07781e60	ACM MM	2024	Shape-Guided Clothing Warping for Virtual Try-On	https://doi.org/10.1145/3664647.3680756	视觉学习	生成与编辑	题名含 Virtual Try-On	0
+cb060cfa5f427	ACM MM	2024	DiffHarmony++: Enhancing Image Harmonization with Harmony-VAE and Inverse Harmonization Model	https://doi.org/10.1145/3664647.3681466	视觉学习	图像复原	题名含 Image Harmonization	0
+cb26abf0dab02	ACM MM	2024	RefScale: Multi-temporal Assisted Image Rescaling in Repetitive Observation Scenarios	https://doi.org/10.1145/3664647.3681254	视觉学习	图像复原	题名含 Image Rescaling	0
+c08e30eb3428f	ACM MM	2024	ColVO: Colonoscopic Visual Odometry Considering Geometric and Photometric Consistency	https://doi.org/10.1145/3664647.3681286	视觉学习	医学影像	题名含 Colonoscopic Visual Odometry	0
+cedc1cb83433f	ACM MM	2024	Fine-grained Semantic Alignment with Transferred Person-SAM for Text-based Person Retrieval	https://doi.org/10.1145/3664647.3681553	视觉学习	跟踪	题名含 Person Retrieval	0
+c772b8115a1dc	ACM MM	2024	Superpixel-based Efficient Sampling for Learning Neural Fields from Large Input	https://doi.org/10.1145/3664647.3681299	视觉学习	3D 视觉	题名含 Neural Fields	0
+c9839f547c2d8	ACM MM	2025	EvRAW: Event-guided Structural and Color Modeling for RAW-to-sRGB Image Reconstruction	https://doi.org/10.1145/3746027.3754983	视觉学习	成像与压缩	题名含 RAW-to-sRGB	0
+c550c1e2e5437	ACM MM	2025	FACE: A Dual-Template and Adaptive Curriculum Framework for Unsupervised Text-Based Person Search	https://doi.org/10.1145/3746027.3755315	视觉学习	跟踪	题名含 Person Search	0
+cbaae4ed147b3	ACM MM	2025	Gloss Matters: Unlocking the Potential of Non-Autoregressive Sign Language Translation	https://doi.org/10.1145/3746027.3755319	视觉学习	视频	题名含 Sign Language Translation	0
+c33a58eb1fa38	ACM MM	2025	OpenMoCap: Rethinking Optical Motion Capture under Real-world Occlusion	https://doi.org/10.1145/3746027.3754932	视觉学习	3D 视觉	题名含 Motion Capture	1
+caa988fd4622d	ACM MM	2026	Coverless Image-in-Image Steganography with Enhanced Security for General Image Scenarios	https://doi.org/10.1145/3767308.3836015	视觉学习	成像与压缩	题名含 Image Steganography	0
+cf335b835ea28	TPAMI	2024	GiganticNVS: Gigapixel Large-Scale Neural Rendering With Implicit Meta-Deformed Manifold	https://doi.org/10.1109/tpami.2023.3323069	视觉学习	3D 视觉	题名含 Neural Rendering	0
+cc843ffa5f5c4	TPAMI	2025	Dynamic Scene Understanding Through Object-Centric Voxelization and Neural Rendering	https://doi.org/10.1109/tpami.2025.3539866	视觉学习	3D 视觉	题名含 Neural Rendering	0
+ce9b2fb7f4d6f	TPAMI	2025	Light Field Neural Rendering	https://doi.org/10.1109/tpami.2023.3316992	视觉学习	3D 视觉	题名含 Light Field	0
+c58366736dd34	TPAMI	2025	BokehMe++: Harmonious Fusion of Classical and Neural Rendering for Versatile Bokeh Creation	https://doi.org/10.1109/tpami.2024.3501739	视觉学习	生成与编辑	题名含 Bokeh Creation	0
+c7cad83384051	TPAMI	2025	Geo-NI: Geometry-Aware Neural Interpolation for Light Field Rendering	https://doi.org/10.1109/tpami.2025.3594705	视觉学习	3D 视觉	题名含 Light Field	0
+ce839411ea35b	TPAMI	2025	Human-Centric Fine-Grained Action Quality Assessment	https://doi.org/10.1109/tpami.2025.3556935	视觉学习	视频	题名含 Action Quality Assessment	0
+c7988189f03fb	TPAMI	2025	Neural Defocus Light Field Rendering	https://doi.org/10.1109/tpami.2025.3576638	视觉学习	3D 视觉	题名含 Light Field	0
+ca9aefba8e532	TPAMI	2026	Hierarchical Context Alignment With Disentangled Geometric and Temporal Modeling for Semantic Occupancy Prediction	https://doi.org/10.1109/tpami.2025.3650478	视觉学习	3D 视觉	题名含 Occupancy Prediction	0
+c8c987e4f0146	TPAMI	2026	Achieving Text-Based Person Retrieval With Any Granularity	https://doi.org/10.1109/tpami.2026.3708762	视觉学习	跟踪	题名含 Person Retrieval	0
+cd1f0bcd49b90	IJCV	2024	An Adaptive Correlation Filtering Method for Text-Based Person Search	https://doi.org/10.1007/s11263-024-02094-8	视觉学习	跟踪	题名含 Person Search	0
+cdd5b918a18c1	IJCV	2025	Fully Decoupled End-to-End Person Search: An Approach without Conflicting Objectives	https://doi.org/10.1007/s11263-025-02407-5	视觉学习	跟踪	题名含 Person Search	0
+c02b6d3ac44b4	IJCV	2025	2D Semantic-Guided Semantic Scene Completion	https://doi.org/10.1007/s11263-024-02244-y	视觉学习	3D 视觉	题名含 Semantic Scene Completion	0
+c27d07fe572c2	IJCV	2026	Knowing Where to Focus: Attention-Guided Alignment for Text-based Person Search	https://doi.org/10.1007/s11263-025-02717-8	视觉学习	跟踪	题名含 Person Search	0
+cfaa183cee878	IJCV	2026	A Multi-Granularity Scene-Aware Graph Convolution Method for Weakly Supervised Person Search	https://doi.org/10.1007/s11263-025-02665-3	视觉学习	跟踪	题名含 Person Search	0
+ca77a6779f27c	IJCV	2026	Wavelet-Based Adaptive Vision State Space Network for Image Harmonization	https://doi.org/10.1007/s11263-026-02981-2	视觉学习	图像复原	题名含 Image Harmonization	0
+cfbfb2c9167e8	IJCV	2026	Diverse Sign Language Translation	https://doi.org/10.1007/s11263-026-02900-5	视觉学习	视频	题名含 Sign Language Translation	0
+cc3b878cf70c3	IJCV	2026	Follow-Your-Emoji-Faster: Towards Efficient, Fine-Controllable, and Expressive Freestyle Portrait Animation	https://doi.org/10.1007/s11263-025-02685-z	视觉学习	生成与编辑	题名含 Portrait Animation	0
+cf953f1aacd2a	IJCV	2026	Flexible Focus Sampling for Depth from Focus	https://doi.org/10.1007/s11263-026-03104-7	视觉学习	3D 视觉	题名含 Depth from Focus	0
+c8209013c6185	IJCV	2026	Focus Depth Anything: Towards Robust Depth from Focus in the Wild	https://doi.org/10.1007/s11263-026-03006-8	视觉学习	3D 视觉	题名含 Depth from Focus	0
+c3f09de04a351	IJCV	2026	Variational Sign Language Translation	https://doi.org/10.1007/s11263-026-02978-x	视觉学习	视频	题名含 Sign Language Translation	0
+c6be7552a2b16	TIP	2024	Learning Diverse Tone Styles for Image Retouching	https://doi.org/10.1109/tip.2023.3340522	视觉学习	图像复原	题名含 Image Retouching	0
+ce3532a285c04	TMM	2024	A Two-Stage Personalized Virtual Try-On Framework With Shape Control and Texture Guidance	https://doi.org/10.1109/tmm.2024.3405718	视觉学习	生成与编辑	题名含 Virtual Try-On	0
+cc1db672c487e	TMM	2024	Limb-Aware Virtual Try-On Network With Progressive Clothing Warping	https://doi.org/10.1109/tmm.2023.3286278	视觉学习	生成与编辑	题名含 Virtual Try-On	0
+c9d7652a110dd	TMM	2024	PG-VTON: A Novel Image-Based Virtual Try-On Method via Progressive Inference Paradigm	https://doi.org/10.1109/tmm.2024.3354622	视觉学习	生成与编辑	题名含 Virtual Try-On	0
+c750d2f36632c	TDSC	2024	Robust Image Steganography Against General Downsampling Operations With Lossless Secret Recovery	https://doi.org/10.1109/tdsc.2023.3253691	视觉学习	成像与压缩	题名含 Image Steganography	0
+cf0add1372bc6	TIFS	2024	LiDiNet: A Lightweight Deep Invertible Network for Image-in-Image Steganography	https://doi.org/10.1109/tifs.2024.3463547	视觉学习	成像与压缩	题名含 Image Steganography	0
+c126aec78ebd0	TIP	2024	Comprehensive Attribute Prediction Learning for Person Search by Language	https://doi.org/10.1109/tip.2024.3372832	视觉学习	跟踪	题名含 Person Search	0
+c8cce7df3ab73	TMM	2024	Multi-Granularity Matching Transformer for Text-Based Person Search	https://doi.org/10.1109/tmm.2023.3321504	视觉学习	跟踪	题名含 Person Search	0
+c3d653cd8892e	TMM	2024	Provably Secure Robust Image Steganography	https://doi.org/10.1109/tmm.2023.3330098	视觉学习	成像与压缩	题名含 Image Steganography	0
+c49fbfe138c74	TMM	2024	iSCMIS:Spatial-Channel Attention Based Deep Invertible Network for Multi-Image Steganography	https://doi.org/10.1109/tmm.2023.3307970	视觉学习	成像与压缩	题名含 Image Steganography	0
+c0628c2a005cd	TOG	2024	Efficient Image-Space Shape Splatting for Monte Carlo Rendering	https://doi.org/10.1145/3687943	视觉学习	3D 视觉	题名含 Splatting	0
+c1baabf7280cb	TOG	2024	LightFormer: Light-Oriented Global Neural Rendering in Dynamic Scene	https://doi.org/10.1145/3658229	视觉学习	3D 视觉	题名含 Neural Rendering	0
+c74106154f99e	TVCG	2024	Building Coarse to Fine Convex Hulls With Auxiliary Vertices for Palette-Based Image Recoloring	https://doi.org/10.1109/tvcg.2023.3296386	视觉学习	图像复原	题名含 Image Recoloring	0
+c378436e45f8a	TIP	2024	VGSG: Vision-Guided Semantic-Group Network for Text-Based Person Search	https://doi.org/10.1109/tip.2023.3337653	视觉学习	跟踪	题名含 Person Search	0
+c510b56a6835b	TOG	2024	GFFE: G-buffer Free Frame Extrapolation for Low-latency Real-time Rendering	https://doi.org/10.1145/3687923	视觉学习	视频	题名含 Frame Extrapolation	0
+c42d8acf93065	TMM	2024	Learning Semantic Polymorphic Mapping for Text-Based Person Retrieval	https://doi.org/10.1109/tmm.2024.3410129	视觉学习	跟踪	题名含 Person Retrieval	0
+c57f94f7c148c	TVCG	2024	Berkeley Open Extended Reality Recordings 2023 (BOXRR-23): 4.7 Million Motion Capture Recordings from 105,000 XR Users	https://doi.org/10.1109/tvcg.2024.3372087	视觉学习	3D 视觉	题名含 Motion Capture	0
+c3e19954fcbe8	TVCG	2024	With or Without You: Effect of Contextual and Responsive Crowds on VR-based Crowd Motion Capture	https://doi.org/10.1109/tvcg.2024.3372038	视觉学习	3D 视觉	题名含 Motion Capture	0
+cbb66edf4070b	ACL	2025	Towards Text-Image Interleaved Retrieval	https://aclanthology.org/2025.acl-long.214/	视觉学习	多模态视觉	题名含 Text-Image	1
+cd85979904b86	TIP	2025	Semi-Supervised Text-Based Person Search	https://doi.org/10.1109/tip.2025.3607637	视觉学习	跟踪	题名含 Person Search	0
+cf11f6a43f501	TMM	2025	Hierarchical Cross-Attention Network for Virtual Try-On	https://doi.org/10.1109/tmm.2025.3548437	视觉学习	生成与编辑	题名含 Virtual Try-On	0
+cbf624fa4e9d0	TDSC	2025	Highly Robust and Diverse Coverless Image Steganography Against Passive and Active Steganalysis	https://doi.org/10.1109/tdsc.2024.3521424	视觉学习	成像与压缩	题名含 Image Steganography	0
+cc0a99c0ce101	TIFS	2025	Binarized Internal Fingerprint Reconstruction From Optical Coherence Tomography Based on Image Region Regression	https://doi.org/10.1109/tifs.2025.3631456	视觉学习	成像与压缩	题名含 Optical Coherence Tomography	0
+c5df9e9dd18a5	TIFS	2025	Learnable Prompts With Neighbor-Aware Correction for Text-Based Person Search	https://doi.org/10.1109/tifs.2025.3598619	视觉学习	跟踪	题名含 Person Search	0
+c7a5401dddfe8	TIP	2025	Visual Quality Assessment of Composite Images: A Compression-Oriented Database and Measurement	https://doi.org/10.1109/tip.2025.3550005	视觉学习	成像与压缩	题名含 Visual Quality	0
+cfc56cb0205d9	TMM	2025	Image Shooting Parameter-Guided Cascade Image Retouching Network: Think Like an Artist	https://doi.org/10.1109/tmm.2024.3521779	视觉学习	图像复原	题名含 Image Retouching	0
+c0fdddd9c4d64	TMM	2025	StegFlow: Flow-Based High-Frequency Distribution Mapping Network for Multi-Image Steganography	https://doi.org/10.1109/tmm.2025.3613124	视觉学习	成像与压缩	题名含 Image Steganography	0
+c54df26965557	TMM	2025	Structure-Aware Pre-Selected Neural Rendering for Light Field Reconstruction	https://doi.org/10.1109/tmm.2024.3521784	视觉学习	3D 视觉	题名含 Neural Rendering	0
+c8230ae9a47a0	TVCG	2025	Progressive Multi-Plane Images Construction for Light Field Occlusion Removal	https://doi.org/10.1109/tvcg.2025.3561374	视觉学习	3D 视觉	题名含 Light Field	0
+cb24f1d2dbbce	TVCG	2025	ViTon-GUN: Person-to-Person Virtual Try-on via Garment Unwrapping	https://doi.org/10.1109/tvcg.2025.3550776	视觉学习	生成与编辑	题名含 Virtual Try-on	0
+c3566d0863990	TIP	2025	PHI: Bridging Domain Shift in Long-Term Action Quality Assessment via Progressive Hierarchical Instruction	https://doi.org/10.1109/tip.2025.3574938	视觉学习	视频	题名含 Action Quality Assessment	0
+ca80330782edb	TOG	2025	DAMO: A Deep Solver for Arbitrary Marker Configuration in Optical Motion Capture	https://doi.org/10.1145/3695865	视觉学习	3D 视觉	题名含 Motion Capture	0
+c058758b66978	TMM	2025	Comprehensive Action Quality Assessment Through Multi-Branch Modeling	https://doi.org/10.1109/tmm.2025.3607713	视觉学习	视频	题名含 Action Quality Assessment	0
+ccacd9f7f836a	TOG	2025	Encoded Marker Clusters for Auto-Labeling in Optical Motion Capture	https://doi.org/10.1145/3716847	视觉学习	3D 视觉	题名含 Motion Capture	0
+ce0cb122b2831	ACL	2026	Think in Latent Thoughts: A New Paradigm for Gloss-Free Sign Language Translation	https://aclanthology.org/2026.acl-long.454/	视觉学习	视频	题名含 Sign Language Translation	0
+c0318adb63d59	TOG	2026	Learned Universal Interoperable Virtual Try-ON	https://doi.org/10.1145/3811307	视觉学习	生成与编辑	题名含 Virtual Try-ON	0
+c338ee75eb07a	TDSC	2026	U-StegNet: A Unified Deep Network for Image Steganography	https://doi.org/10.1109/tdsc.2026.3665501	视觉学习	成像与压缩	题名含 Image Steganography	0
+cff5e5f8754ac	TIP	2026	Overcoming Dual Incremental Challenges in Continual Person Search via Adapter and Prototype	https://doi.org/10.1109/tip.2026.3671581	视觉学习	跟踪	题名含 Person Search	0
+cebcf5a9c1934	TIP	2026	Robust Image-in-Image Steganography for Real-World Scenarios via Task Decoupled Learning	https://doi.org/10.1109/tip.2026.3756569	视觉学习	成像与压缩	题名含 Image Steganography	0
+cd2746a67fb96	TIP	2026	VC-VTON: Toward Across-View and Multi-Posture-Driven Virtual Try-On via Spatiotemporal-Aware View-Consistency Training	https://doi.org/10.1109/tip.2026.3700904	视觉学习	生成与编辑	题名含 Virtual Try-On	0
+cc48499b868db	TMM	2026	A Coverless Image Steganography Technique Based on Multi-Object Mapping Rules	https://doi.org/10.1109/tmm.2026.3654470	视觉学习	成像与压缩	题名含 Image Steganography	0
+cf6ddd98dca7b	TMM	2026	Attribute-Based Person Search via Noisy Graph-Enhanced Learning	https://doi.org/10.1109/tmm.2026.3689440	视觉学习	跟踪	题名含 Person Search	0
+cc0825d5badc3	TMM	2026	CDNet:Cascade Decoupled Network for End to End Person Search	https://doi.org/10.1109/tmm.2026.3721325	视觉学习	跟踪	题名含 Person Search	0
+ce90b74ac5c3d	TMM	2026	SEN: Semantic-Enhanced Network for Gloss-Free Sign Language Translation	https://doi.org/10.1109/tmm.2026.3724355	视觉学习	视频	题名含 Sign Language Translation	0
+cbf1d261c5e9e	TMM	2026	Who is a Better Dresser: Your Personal Quality Assessment Agent for Virtual Try-On Digital Humans	https://doi.org/10.1109/tmm.2026.3705165	视觉学习	生成与编辑	题名含 Virtual Try-On	0
+c39e474bbf714	TVCG	2026	Dual-Branch Aesthetic Image Retouching via Active Reinforcement Learning for Color Enhancement and Composition Optimization	https://doi.org/10.1109/tvcg.2026.3674534	视觉学习	图像复原	题名含 Image Retouching	0
+c463a7d4f21aa	ACL	2026	Revisit What You See: Revealing Visual Semantics in Vision Tokens to Guide LVLM Decoding	https://aclanthology.org/2026.acl-long.262/	视觉学习	多模态视觉	题名含 LVLM	0
+cb9c867b1c995	TIFS	2026	An Empirical Study of Validating Synthetic Data for Text-Based Person Retrieval	https://doi.org/10.1109/tifs.2026.3715117	视觉学习	跟踪	题名含 Person Retrieval	0
+c06549971564b	TIFS	2026	SA-Person: Text-Based Person Retrieval With Scene-Aware Re-Ranking	https://doi.org/10.1109/tifs.2026.3707789	视觉学习	跟踪	题名含 Person Retrieval	0
+c45ac78ffd797	TOG	2026	OmniHands: Robust Motion Capture of Interactive Hands via A Versatile Transformer	https://doi.org/10.1145/3807943	视觉学习	3D 视觉	题名含 Motion Capture	0
+c723aa97b3db6	SIGIR	2026	Unifying Granularity and Reliability: A Robust and Efficient Framework for Text-based Person Retrieval	https://doi.org/10.1145/3805712.3809718	视觉学习	跟踪	题名含 Person Retrieval	0
+c4e23f1680dc2	TIP	2026	FreeStyle: Toward Style-Inclusive Sketch-Based Person Retrieval	https://doi.org/10.1109/tip.2026.3660575	视觉学习	跟踪	题名含 Person Retrieval	0
+c68cd830800d0	TMM	2026	TFBF: Temporal-Frequency Bidirectional Fusion for Action Quality Assessment	https://doi.org/10.1109/tmm.2026.3712209	视觉学习	视频	题名含 Action Quality Assessment	0

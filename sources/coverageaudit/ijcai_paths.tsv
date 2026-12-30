@@ -1,0 +1,25 @@
+id	venue	year	number	title	source	pages	pattern_pdf
+c5d924d186746	IJCAI	2025	1120	FancyVideo: Towards Dynamic and Consistent Video Generation via Cross-frame Textual Guidance	https://doi.org/10.24963/ijcai.2025/1120	10081-10089	https://ijcai.org/proceedings/2025/1120.pdf
+c39f9e72b7d11	IJCAI	2024	849	Paintings and Drawings Aesthetics Assessment with Rich Attributes for Various Artistic Categories	https://www.ijcai.org/proceedings/2024/849	7672-7680	https://ijcai.org/proceedings/2024/0849.pdf
+c8f38d23f9ef8	IJCAI	2025	1138	Pay Attention to the Keys: Visual Piano Transcription Using Transformers	https://doi.org/10.24963/ijcai.2025/1138	10243-10251	https://ijcai.org/proceedings/2025/1138.pdf
+cf3e087abd79d	IJCAI	2025	1131	AdaptEdit: An Adaptive Correspondence Guidance Framework for Reference-Based Video Editing	https://doi.org/10.24963/ijcai.2025/1131	10180-10188	https://ijcai.org/proceedings/2025/1131.pdf
+c942d2643dd0d	IJCAI	2024	846	Diffutoon: High-Resolution Editable Toon Shading via Diffusion Models	https://www.ijcai.org/proceedings/2024/846	7645-7653	https://ijcai.org/proceedings/2024/0846.pdf
+c5c1ee02c66eb	IJCAI	2024	848	KALE: An Artwork Image Captioning System Augmented with Heterogeneous Graph	https://www.ijcai.org/proceedings/2024/848	7663-7671	https://ijcai.org/proceedings/2024/0848.pdf
+c6a929dc036a6	IJCAI	2024	845	Manipulating Embeddings of Stable Diffusion Prompts	https://www.ijcai.org/proceedings/2024/845	7636-7644	https://ijcai.org/proceedings/2024/0845.pdf
+c395797c163e6	IJCAI	2024	856	Disrupting Diffusion-based Inpainters with Semantic Digression	https://www.ijcai.org/proceedings/2024/856	7735-7743	https://ijcai.org/proceedings/2024/0856.pdf
+cad7a5f50f91e	IJCAI	2024	842	Re: Draw - Context Aware Translation as a Controllable Method for Artistic Production	https://www.ijcai.org/proceedings/2024/842	7609-7617	https://ijcai.org/proceedings/2024/0842.pdf
+c28ad4ec5fcad	IJCAI	2025	1122	SmartSpatial: Enhancing 3D Spatial Awareness in Stable Diffusion with a Novel Evaluation Framework	https://doi.org/10.24963/ijcai.2025/1122	10099-10107	https://ijcai.org/proceedings/2025/1122.pdf
+cdb1857996bad	IJCAI	2024	865	Towards Highly Realistic Artistic Style Transfer via Stable Diffusion with Step-aware and Layer-aware Prompt	https://www.ijcai.org/proceedings/2024/865	7814-7822	https://ijcai.org/proceedings/2024/0865.pdf
+cba0cffb7ce9a	IJCAI	2024	854	From Pixels to Metal: AI-Empowered Numismatic Art	https://www.ijcai.org/proceedings/2024/854	7717-7725	https://ijcai.org/proceedings/2024/0854.pdf
+c5dcd6fa235da	IJCAI	2024	840	Integrating View Conditions for Image Synthesis	https://www.ijcai.org/proceedings/2024/840	7591-7599	https://ijcai.org/proceedings/2024/0840.pdf
+c6bb538ff2589	IJCAI	2025	1121	Scan-and-Print: Patch-level Data Summarization and Augmentation for Content-aware Layout Generation in Poster Design	https://doi.org/10.24963/ijcai.2025/1121	10090-10098	https://ijcai.org/proceedings/2025/1121.pdf
+c385e5f61a327	IJCAI	2024	852	Inferring Iterated Function Systems Approximately from Fractal Images	https://www.ijcai.org/proceedings/2024/852	7699-7707	https://ijcai.org/proceedings/2024/0852.pdf
+c3b340c4d4ddb	IJCAI	2025	1118	ExVideo: Extending Video Diffusion Models via Parameter-Efficient Post-Tuning	https://doi.org/10.24963/ijcai.2025/1118	10063-10071	https://ijcai.org/proceedings/2025/1118.pdf
+c9b6c2dc71a81	IJCAI	2025	1117	A³-Net: Calibration-Free Multi-View 3D Hand Reconstruction for Enhanced Musical Instrument Learning	https://doi.org/10.24963/ijcai.2025/1117	10054-10062	https://ijcai.org/proceedings/2025/1117.pdf
+c471e8478a1ce	IJCAI	2025	1132	A Picture is Worth a Thousand Prompts? Efficacy of Iterative Human-Driven Prompt Refinement in Image Regeneration Tasks	https://doi.org/10.24963/ijcai.2025/1132	10189-10197	https://ijcai.org/proceedings/2025/1132.pdf
+ced43ee66d96a	IJCAI	2025	1137	Weakly-Supervised Movie Trailer Generation Driven by Multi-Modal Semantic Consistency	https://doi.org/10.24963/ijcai.2025/1137	10234-10242	https://ijcai.org/proceedings/2025/1137.pdf
+cf9b19244c4ed	IJCAI	2025	1119	FastBlend: Enhancing Video Stylization Consistency via Model-Free Patch Blending	https://doi.org/10.24963/ijcai.2025/1119	10072-10080	https://ijcai.org/proceedings/2025/1119.pdf
+c03a773a908c3	IJCAI	2024	861	GladCoder: Stylized QR Code Generation with Grayscale-Aware Denoising Process	https://www.ijcai.org/proceedings/2024/861	7780-7787	https://ijcai.org/proceedings/2024/0861.pdf
+c82ec1a78a322	IJCAI	2024	863	DP-Font: Chinese Calligraphy Font Generation Using Diffusion Model and Physical Information Neural Network	https://www.ijcai.org/proceedings/2024/863	7796-7804	https://ijcai.org/proceedings/2024/0863.pdf
+c8502b7d1c388	IJCAI	2025	1133	Hallucination-Aware Prompt Optimization for Text-to-Video Synthesis	https://doi.org/10.24963/ijcai.2025/1133	10198-10206	https://ijcai.org/proceedings/2025/1133.pdf
+c2bb9b728c98c	IJCAI	2025	1136	MagicTailor: Component-Controllable Personalization in Text-to-Image Diffusion Models	https://doi.org/10.24963/ijcai.2025/1136	10225-10233	https://ijcai.org/proceedings/2025/1136.pdf
