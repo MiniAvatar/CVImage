@@ -124,7 +124,7 @@ python tools/traffic.py --site publish/pages
 
 ## 对外发布
 
-验收 `publish/pages/` 后，可以直接发布它，也可以使用下方的首屏优化版。保留 `_headers` 和 `404.html`。每次访问重新验证入口 HTML，带版本的索引、WebP 和图包缓存一年。切版后老标签页若无法读取旧版分片，刷新网页即可加载当前版本。发布前核对[免费方案限制](https://developers.cloudflare.com/pages/platform/limits/)、目标仓库、域名、材料的使用条件和旧版回退点。无需服务端函数、数据库或对象存储。新版本上线后保留前一个已验证的部署，以便切回。
+验收 `publish/pages/` 后，可以直接发布它，也可以使用下方的首屏优化版。保留 `_headers` 和 `404.html`。默认构建每次访问重新验证入口 HTML，带版本的索引、WebP 和图包缓存一年。切版后老标签页若无法读取旧版分片，刷新网页即可加载当前版本。发布前核对[免费方案限制](https://developers.cloudflare.com/pages/platform/limits/)、目标仓库、域名、材料的使用条件和旧版回退点。无需服务端函数、数据库或对象存储。新版本上线后保留前一个已验证的部署，以便切回。
 
 ## 手机首屏
 
@@ -136,6 +136,8 @@ python preview.py --site publish/deploy --port 18943
 ```
 
 预览后只发布 `publish/deploy/`。在同一磁盘上使用新目录，原版和部署版通过硬链接共用静态资源。只有 `index.html` 和 `_headers` 独立生成，请一起发布并保留脚本哈希。离线包仍使用原版。
+
+浏览器可直接复用首页 5 分钟。接下来 1 小时内再次访问时，可先显示缓存页面并在后台检查更新。切换版本时保留上版的索引和脚本。
 
 ## English
 
@@ -152,3 +154,5 @@ Use the build commands above with a fresh output directory. The compact build pr
 Publish only the verified site root with `_headers` and `404.html`. Keep the previous deployment available. To switch the local preview, run `python tools/release.py restore versions/VERSION`. This saves the current preview first and leaves the working catalog and source evidence intact.
 
 For a faster mobile start, run `python tools/pages_entry.py publish/pages publish/deploy` after verification. Preview the new directory and deploy `publish/deploy/` with its updated HTML and CSP headers together. Use a fresh directory on the same volume. Both copies share unchanged files through hard links.
+
+Browsers can reuse the entry page for five minutes, then show it while checking for updates for up to an hour. Keep the previous scripts and indexes available during deployment.
